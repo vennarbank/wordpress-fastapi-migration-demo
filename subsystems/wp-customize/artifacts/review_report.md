@@ -1,0 +1,2 @@
+[ERROR] Review service unreachable or failed: Client error '429 Too Many Requests' for url 'http://reviewer:3000/api/review/sync'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429

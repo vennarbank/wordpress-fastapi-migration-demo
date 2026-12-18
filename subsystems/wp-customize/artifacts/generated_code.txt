@@ -1,0 +1,6 @@
+Edited files:
+- app.py (2 hunk(s))
+- test_app.py (1 hunk(s))
+
+Build: python -m compileall app.py db.py legacy.py
+Test: pytest -q

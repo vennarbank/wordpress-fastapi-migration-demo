@@ -1,0 +1,785 @@
+{
+ "job_id": "job-24de92e7",
+ "nodes": [
+  {
+   "id": "J:R1",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R10",
+   "kind": "verdict",
+   "label": "judge: met",
+   "data": {
+    "met": true
+   }
+  },
+  {
+   "id": "J:R11",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R2",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R3",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R4",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R5",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R6",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R7",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R8",
+   "kind": "verdict",
+   "label": "judge: met",
+   "data": {
+    "met": true
+   }
+  },
+  {
+   "id": "J:R9",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "R1",
+   "kind": "requirement",
+   "label": "Customizer initialization preserves all documented defaults, input precedence, validation, component selection, lifecycle callbacks, and disabled actions.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R10",
+   "kind": "requirement",
+   "label": "Protected API operations accept JWT Bearer authentication implemented with PyJWT/passlib and enforce role-based authorization including the edit_theme_options capability mapping.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R11",
+   "kind": "requirement",
+   "label": "All database access uses PostgreSQL and parameterized queries.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R2",
+   "kind": "requirement",
+   "label": "Navigation-menu initialization registers hooks and enforces the documented nonce and edit_theme_options authorization behavior.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R3",
+   "kind": "requirement",
+   "label": "Available-item requests validate inputs and return all documented post, taxonomy, prioritization, pagination, decoding, error, and filtering results.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R4",
+   "kind": "requirement",
+   "label": "Menu search rejects missing input, normalizes page and search values, and returns the documented empty and non-empty result responses.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R5",
+   "kind": "requirement",
+   "label": "Widget setting recognition, hook registration, selective-refresh mapping, discovery, deduplication, caching, and POST-value handling match the documented behavior.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R6",
+   "kind": "requirement",
+   "label": "Widget theme switching, option filtering, control initialization, and registration timing match the documented behavior.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R7",
+   "kind": "requirement",
+   "label": "Selective-refresh requests enforce all documented validation, authorization, rendering, error, cleanup, export, and setting-validation rules.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R8",
+   "kind": "requirement",
+   "label": "The service exposes the specified WordPress-compatible resources and the health endpoint.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R9",
+   "kind": "requirement",
+   "label": "All five detected route handlers are ported to FastAPI routing without changing verified public API signatures.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "design:context",
+   "kind": "design",
+   "label": "context_template",
+   "data": {}
+  },
+  {
+   "id": "design:integration",
+   "kind": "design",
+   "label": "integration_config",
+   "data": {}
+  },
+  {
+   "id": "design:prd",
+   "kind": "design",
+   "label": "requirements_artifact",
+   "data": {}
+  },
+  {
+   "id": "file:app.py",
+   "kind": "file",
+   "label": "app.py",
+   "data": {}
+  },
+  {
+   "id": "file:db.py",
+   "kind": "file",
+   "label": "db.py",
+   "data": {}
+  },
+  {
+   "id": "file:legacy.py",
+   "kind": "file",
+   "label": "legacy.py",
+   "data": {}
+  },
+  {
+   "id": "file:requirements.txt",
+   "kind": "file",
+   "label": "requirements.txt",
+   "data": {}
+  },
+  {
+   "id": "qa:1",
+   "kind": "qa_run",
+   "label": "qa: error",
+   "data": {
+    "status": "error"
+   }
+  },
+  {
+   "id": "review:1",
+   "kind": "review_finding",
+   "label": "review: error",
+   "data": {
+    "status": "error"
+   }
+  },
+  {
+   "id": "test:test_app.py",
+   "kind": "test",
+   "label": "test_app.py",
+   "data": {}
+  }
+ ],
+ "edges": [
+  {
+   "src": "R1",
+   "dst": "J:R1",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 customize_args represents defaults, components, callbacks, and disabled actions, but theme request values are used without unslashing, and component filtering/selection is not implemented."
+  },
+  {
+   "src": "R1",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: customizer, input, validation"
+  },
+  {
+   "src": "R1",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: customizer, initialization, preserves, documented, defaults, input"
+  },
+  {
+   "src": "R1",
+   "dst": "file:legacy.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: customizer, documented, defaults, input, precedence"
+  },
+  {
+   "src": "R1",
+   "dst": "test:test_app.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: customizer, preserves, defaults, input, precedence, validation"
+  },
+  {
+   "src": "R1",
+   "dst": "test:test_app.py",
+   "kind": "verified_by",
+   "confidence": "test-marker",
+   "evidence": "test_app.py declares covers: R1; the test suite passed"
+  },
+  {
+   "src": "R10",
+   "dst": "J:R10",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "met \u2014 legacy.py uses PyJWT and passlib, maps administrator/editor roles to edit_theme_options, and app.py enforces that capability through _theme_editor and the available-items authorization check."
+  },
+  {
+   "src": "R10",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: bearer, implemented, pyjwt, passlib"
+  },
+  {
+   "src": "R10",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: protected, operations, accept, bearer, authentication, implemented"
+  },
+  {
+   "src": "R10",
+   "dst": "file:app.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: operations, bearer, authentication"
+  },
+  {
+   "src": "R10",
+   "dst": "file:legacy.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: bearer, pyjwt, passlib"
+  },
+  {
+   "src": "R10",
+   "dst": "file:requirements.txt",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: pyjwt, passlib"
+  },
+  {
+   "src": "R10",
+   "dst": "test:test_app.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: protected, bearer, pyjwt, passlib"
+  },
+  {
+   "src": "R10",
+   "dst": "test:test_app.py",
+   "kind": "verified_by",
+   "confidence": "test-marker",
+   "evidence": "test_app.py declares covers: R10; the test suite passed"
+  },
+  {
+   "src": "R11",
+   "dst": "J:R11",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 The shown evidence tests rejection of SQLite and PostgreSQL engine selection, but provides no evidence that all database access uses PostgreSQL or that queries are parameterized."
+  },
+  {
+   "src": "R11",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: database, postgresql, parameterized"
+  },
+  {
+   "src": "R11",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: database, access, postgresql, parameterized, queries"
+  },
+  {
+   "src": "R11",
+   "dst": "test:test_app.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: database, postgresql"
+  },
+  {
+   "src": "R11",
+   "dst": "test:test_app.py",
+   "kind": "verified_by",
+   "confidence": "test-marker",
+   "evidence": "test_app.py declares covers: R11; the test suite passed"
+  },
+  {
+   "src": "R2",
+   "dst": "J:R2",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 the API endpoints check nonce and edit_theme_options, but no initialization or hook registration is shown, and nonce creation under the customize-menus key is not demonstrated."
+  },
+  {
+   "src": "R2",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: navigation, nonce, theme"
+  },
+  {
+   "src": "R2",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: navigation, initialization, documented, nonce, theme"
+  },
+  {
+   "src": "R2",
+   "dst": "file:app.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: documented, nonce, theme"
+  },
+  {
+   "src": "R2",
+   "dst": "file:legacy.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: documented, nonce, theme"
+  },
+  {
+   "src": "R2",
+   "dst": "test:test_app.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: nonce, theme"
+  },
+  {
+   "src": "R2",
+   "dst": "test:test_app.py",
+   "kind": "verified_by",
+   "confidence": "test-marker",
+   "evidence": "test_app.py declares covers: R2; the test suite passed"
+  },
+  {
+   "src": "R3",
+   "dst": "J:R3",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 available_items returns {\"items\": { ...: []}} for every valid request and does not implement post/taxonomy queries, prioritization, pagination, decoding, filtering, or query errors."
+  },
+  {
+   "src": "R3",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: available, requests, validate, return, taxonomy"
+  },
+  {
+   "src": "R3",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: available, requests, validate, return, documented, taxonomy"
+  },
+  {
+   "src": "R3",
+   "dst": "file:app.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: available, return, documented"
+  },
+  {
+   "src": "R3",
+   "dst": "file:legacy.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: validate, inputs, return, documented"
+  },
+  {
+   "src": "R3",
+   "dst": "test:test_app.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: available, requests"
+  },
+  {
+   "src": "R3",
+   "dst": "test:test_app.py",
+   "kind": "verified_by",
+   "confidence": "test-marker",
+   "evidence": "test_app.py declares covers: R3; the test suite passed"
+  },
+  {
+   "src": "R4",
+   "dst": "J:R4",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 missing input is rejected and menu_search_values normalizes values, but menu_search unconditionally raises 404 No results found. for every non-empty search instead of returning documented result responses."
+  },
+  {
+   "src": "R4",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: search, missing, input, values, returns"
+  },
+  {
+   "src": "R4",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: search, missing, input, values, documented"
+  },
+  {
+   "src": "R4",
+   "dst": "file:app.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: search, missing, values, documented"
+  },
+  {
+   "src": "R4",
+   "dst": "file:legacy.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: search, rejects, input, values, documented"
+  },
+  {
+   "src": "R4",
+   "dst": "test:test_app.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: search, missing, input, values"
+  },
+  {
+   "src": "R4",
+   "dst": "test:test_app.py",
+   "kind": "verified_by",
+   "confidence": "test-marker",
+   "evidence": "test_app.py declares covers: R4; the test suite passed"
+  },
+  {
+   "src": "R5",
+   "dst": "J:R5",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 Only basic widget pattern recognition, discovery, deduplication, and recursive POST unslashing are shown; hook registration, selective-refresh mapping, and caching are missing."
+  },
+  {
+   "src": "R5",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: widget, setting, selective, refresh, mapping"
+  },
+  {
+   "src": "R5",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: widget, setting, recognition, registration, selective, refresh"
+  },
+  {
+   "src": "R5",
+   "dst": "file:legacy.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: widget, setting, selective, refresh, mapping"
+  },
+  {
+   "src": "R5",
+   "dst": "test:test_app.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: widget, setting, recognition, mapping"
+  },
+  {
+   "src": "R5",
+   "dst": "test:test_app.py",
+   "kind": "verified_by",
+   "confidence": "test-marker",
+   "evidence": "test_app.py declares covers: R5; the test suite passed"
+  },
+  {
+   "src": "R6",
+   "dst": "J:R6",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 No implementation or tests for widget theme switching, option filtering, control initialization, or registration timing are shown."
+  },
+  {
+   "src": "R6",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: widget, theme, option"
+  },
+  {
+   "src": "R6",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: widget, theme, switching, option, filtering, control"
+  },
+  {
+   "src": "R6",
+   "dst": "file:app.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: widget, theme, option"
+  },
+  {
+   "src": "R6",
+   "dst": "file:legacy.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: widget, theme, option, control"
+  },
+  {
+   "src": "R6",
+   "dst": "test:test_app.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: widget, theme, option"
+  },
+  {
+   "src": "R7",
+   "dst": "J:R7",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 The diff provides no selective-refresh request handler or evidence for rendering, cleanup, export, or setting-validation rules."
+  },
+  {
+   "src": "R7",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: selective, refresh, requests, validation, authorization"
+  },
+  {
+   "src": "R7",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: selective, refresh, requests, enforce, documented, validation"
+  },
+  {
+   "src": "R7",
+   "dst": "file:app.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: documented, authorization"
+  },
+  {
+   "src": "R7",
+   "dst": "file:legacy.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: selective, refresh, documented, authorization"
+  },
+  {
+   "src": "R7",
+   "dst": "test:test_app.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: requests, validation"
+  },
+  {
+   "src": "R8",
+   "dst": "J:R8",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "met \u2014 app.py defines /health and WordPress-compatible resource routes for posts, pages, users, comments, categories, tags, media, widgets, and options under both /wp-json/wp/v2/... and /wp/v2/...."
+  },
+  {
+   "src": "R8",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: service, wordpress, compatible, health, endpoint"
+  },
+  {
+   "src": "R8",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: service, specified, wordpress, compatible, resources, health"
+  },
+  {
+   "src": "R8",
+   "dst": "file:app.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: exposes, health"
+  },
+  {
+   "src": "R8",
+   "dst": "test:test_app.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: health, endpoint"
+  },
+  {
+   "src": "R8",
+   "dst": "test:test_app.py",
+   "kind": "verified_by",
+   "confidence": "test-marker",
+   "evidence": "test_app.py declares covers: R8; the test suite passed"
+  },
+  {
+   "src": "R9",
+   "dst": "J:R9",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 The shown diff demonstrates only the available_items and menu_search handlers; it does not demonstrate all five detected handlers."
+  },
+  {
+   "src": "R9",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: route, handlers, ported"
+  },
+  {
+   "src": "R9",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: detected, route, handlers, ported, fastapi, without"
+  },
+  {
+   "src": "R9",
+   "dst": "file:app.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: route, fastapi, without"
+  },
+  {
+   "src": "review:1",
+   "dst": "file:app.py",
+   "kind": "reviewed_by",
+   "confidence": "path",
+   "evidence": "app.py"
+  },
+  {
+   "src": "review:1",
+   "dst": "file:db.py",
+   "kind": "reviewed_by",
+   "confidence": "path",
+   "evidence": "db.py"
+  },
+  {
+   "src": "review:1",
+   "dst": "file:legacy.py",
+   "kind": "reviewed_by",
+   "confidence": "path",
+   "evidence": "legacy.py"
+  },
+  {
+   "src": "review:1",
+   "dst": "test:test_app.py",
+   "kind": "reviewed_by",
+   "confidence": "path",
+   "evidence": "test_app.py"
+  }
+ ],
+ "summary": {
+  "nodes": 32,
+  "edges": 72,
+  "requirements": 11,
+  "covered": 2,
+  "uncovered": [
+   "Customizer initialization preserves all documented defaults, input precedence, validation, component selection, lifecycle callbacks, and disabled actions.",
+   "All database access uses PostgreSQL and parameterized queries.",
+   "Navigation-menu initialization registers hooks and enforces the documented nonce and edit_theme_options authorization behavior.",
+   "Available-item requests validate inputs and return all documented post, taxonomy, prioritization, pagination, decoding, error, and filtering results.",
+   "Menu search rejects missing input, normalizes page and search values, and returns the documented empty and non-empty result responses.",
+   "Widget setting recognition, hook registration, selective-refresh mapping, discovery, deduplication, caching, and POST-value handling match the documented behavi",
+   "Widget theme switching, option filtering, control initialization, and registration timing match the documented behavior.",
+   "Selective-refresh requests enforce all documented validation, authorization, rendering, error, cleanup, export, and setting-validation rules.",
+   "All five detected route handlers are ported to FastAPI routing without changing verified public API signatures."
+  ],
+  "gate_passed": false,
+  "levels": {
+   "refuted": 9,
+   "verified": 2
+  },
+  "unproven": [
+   "Customizer initialization preserves all documented defaults, input precedence, validation, component selection, lifecycle callbacks, and disabled actions.",
+   "All database access uses PostgreSQL and parameterized queries.",
+   "Navigation-menu initialization registers hooks and enforces the documented nonce and edit_theme_options authorization behavior.",
+   "Available-item requests validate inputs and return all documented post, taxonomy, prioritization, pagination, decoding, error, and filtering results.",
+   "Menu search rejects missing input, normalizes page and search values, and returns the documented empty and non-empty result responses.",
+   "Widget setting recognition, hook registration, selective-refresh mapping, discovery, deduplication, caching, and POST-value handling match the documented behavi",
+   "Widget theme switching, option filtering, control initialization, and registration timing match the documented behavior.",
+   "Selective-refresh requests enforce all documented validation, authorization, rendering, error, cleanup, export, and setting-validation rules.",
+   "All five detected route handlers are ported to FastAPI routing without changing verified public API signatures."
+  ],
+  "verified_gate_passed": false
+ }
+}

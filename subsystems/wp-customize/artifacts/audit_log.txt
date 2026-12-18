@@ -1,0 +1,938 @@
+[15:48:10] [INIT] Legacy Migration Job job-24de92e7 created. Starting Phase 1...
+[AGENTS] instructions applied (574 chars)
+[15:49:14] [Phase1_RequirementAnalysis] completed in 64s
+[15:49:14] [__interrupt__] completed in 0s
+[15:49:15] [HITL] Paused before Gate0. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 1. Feedback: 'HITL detected failure in Phase 1 (attempt 1). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+stage_verification failed: {"passed": false, "checks": [{"name": "analysis produced and well-formed", "passed": true, "detail": "8 question(s), 4 assumption(s)"}, {"name": "no blocking ambiguity", "passed": false, "detail": "What existing functionality must be preserved or delivered, and what are the required user-facing/API workflows?; What does \"Standard Auth\" mean here: local username/password, an existing identity provider, OAuth/OIDC, API keys, or another mechanism; and what roles or permissions are required?; What legacy data exists, what must be migrated into PostgreSQL, who owns it, and what are the retention,"}], "note": "blocked on open questions"}'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[15:49:30] [Gate0] completed in 0s
+[15:50:06] [Phase1_RequirementAnalysis] completed in 36s
+[15:50:06] [__interrupt__] completed in 0s
+[15:50:07] [HITL] Paused before Gate0. Awaiting human approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[15:50:16] [Gate0] completed in 0s
+[15:52:44] [Phase1_Context] completed in 148s
+[15:52:45] [__interrupt__] completed in 0s
+[15:52:45] [HITL] Paused before Gate1. Awaiting human approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[15:52:53] [Gate1] completed in 0s
+[15:56:28] [Phase2_Discovery] completed in 214s
+[15:56:28] [__interrupt__] completed in 0s
+[15:56:28] [HITL] Paused before Gate2. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 2. Feedback: 'HITL detected failure in Phase 3 (attempt 1). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+stage_verification failed: {"passed": false, "checks": [{"name": "PRD non-empty", "passed": true, "detail": "16475 chars"}, {"name": "not an LLM-failure sentinel", "passed": true, "detail": ""}, {"name": "mandated sections present", "passed": true, "detail": "all 6 sections"}, {"name": "machine envelope present", "passed": false, "detail": "no prd-envelope block \u2014 criteria cannot seed the trace graph"}, {"name": "every Replace row reflected", "passed": true, "detail": "all Replace rows covered"}, {"name": "egm goldfish spec audit", "passed": false, "detail": "13 blocking Goldfish finding(s)"}, {"name": "no blocking open question", "passed": true, "detail": "nothing blocking is unanswered"}], "note": "0 open question(s)"}'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[15:56:40] [Gate2] completed in 0s
+[16:01:38] [Phase2_Discovery] completed in 298s
+[16:01:40] [__interrupt__] completed in 2s
+[16:01:41] [HITL] Paused before Gate2. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 2. Feedback: 'HITL detected failure in Phase 3 (attempt 2). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+stage_verification failed: {"passed": false, "checks": [{"name": "PRD non-empty", "passed": true, "detail": "28524 chars"}, {"name": "not an LLM-failure sentinel", "passed": true, "detail": ""}, {"name": "mandated sections present", "passed": true, "detail": "all 6 sections"}, {"name": "machine envelope present", "passed": true, "detail": "criteria/open-questions block found"}, {"name": "every Replace row reflected", "passed": true, "detail": "all Replace rows covered"}, {"name": "egm goldfish spec audit", "passed": false, "detail": "24 blocking Goldfish finding(s)"}, {"name": "no blocking open question", "passed": true, "detail": "nothing blocking is unanswered"}, {"name": "no fabricated citations", "passed": false, "detail": "cites something that does not exist: ['The service exposes the specified WordPress-compat'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[16:01:51] [Gate2] completed in 0s
+[16:05:08] [Phase2_Discovery] completed in 196s
+[16:05:09] [__interrupt__] completed in 0s
+[16:05:10] [HITL] Paused before Gate2. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 2. Feedback: 'HITL detected failure in Phase 3 (attempt 3). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+stage_verification failed: {"passed": false, "checks": [{"name": "PRD non-empty", "passed": true, "detail": "17558 chars"}, {"name": "not an LLM-failure sentinel", "passed": true, "detail": ""}, {"name": "mandated sections present", "passed": true, "detail": "all 6 sections"}, {"name": "machine envelope present", "passed": true, "detail": "criteria/open-questions block found"}, {"name": "every Replace row reflected", "passed": true, "detail": "all Replace rows covered"}, {"name": "egm goldfish spec audit", "passed": false, "detail": "12 blocking Goldfish finding(s)"}, {"name": "no blocking open question", "passed": true, "detail": "nothing blocking is unanswered"}, {"name": "no fabricated citations", "passed": false, "detail": "cites something that does not exist: ['The service exposes the specified WordPress-compat'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[16:05:20] [Gate2] completed in 0s
+[16:09:49] [Phase2_Discovery] completed in 268s
+[16:09:50] [__interrupt__] completed in 0s
+[16:09:50] [HITL] Paused before Gate2. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 2. Feedback: 'HITL detected failure in Phase 3 (attempt 4). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+stage_verification failed: {"passed": false, "checks": [{"name": "PRD non-empty", "passed": true, "detail": "19052 chars"}, {"name": "not an LLM-failure sentinel", "passed": true, "detail": ""}, {"name": "mandated sections present", "passed": true, "detail": "all 6 sections"}, {"name": "machine envelope present", "passed": true, "detail": "criteria/open-questions block found"}, {"name": "every Replace row reflected", "passed": true, "detail": "all Replace rows covered"}, {"name": "egm goldfish spec audit", "passed": false, "detail": "16 blocking Goldfish finding(s)"}, {"name": "no blocking open question", "passed": true, "detail": "nothing blocking is unanswered"}, {"name": "no fabricated citations", "passed": false, "detail": "cites something that does not exist: ['The service exposes the specified WordPress-compat'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[16:10:08] [Gate2] completed in 0s
+[16:13:58] [Phase2_Discovery] completed in 230s
+[16:13:58] [__interrupt__] completed in 0s
+[16:13:58] [HITL] Paused before Gate2. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 2. Feedback: 'HITL detected failure in Phase 3 (attempt 5). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+stage_verification failed: {"passed": false, "checks": [{"name": "PRD non-empty", "passed": true, "detail": "20377 chars"}, {"name": "not an LLM-failure sentinel", "passed": true, "detail": ""}, {"name": "mandated sections present", "passed": true, "detail": "all 6 sections"}, {"name": "machine envelope present", "passed": true, "detail": "criteria/open-questions block found"}, {"name": "every Replace row reflected", "passed": true, "detail": "all Replace rows covered"}, {"name": "egm goldfish spec audit", "passed": false, "detail": "9 blocking Goldfish finding(s)"}, {"name": "no blocking open question", "passed": true, "detail": "nothing blocking is unanswered"}, {"name": "no fabricated citations", "passed": false, "detail": "cites something that does not exist: ['The service exposes the specified WordPress-compati'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[16:14:17] [Gate2] completed in 0s
+[16:18:26] [Phase2_Discovery] completed in 249s
+[16:18:27] [__interrupt__] completed in 0s
+[16:18:27] [HITL] Paused before Gate2. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 2. Feedback: 'HITL detected failure in Phase 3 (attempt 6). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+stage_verification failed: {"passed": false, "checks": [{"name": "PRD non-empty", "passed": true, "detail": "19252 chars"}, {"name": "not an LLM-failure sentinel", "passed": true, "detail": ""}, {"name": "mandated sections present", "passed": true, "detail": "all 6 sections"}, {"name": "machine envelope present", "passed": true, "detail": "criteria/open-questions block found"}, {"name": "every Replace row reflected", "passed": true, "detail": "all Replace rows covered"}, {"name": "egm goldfish spec audit", "passed": false, "detail": "14 blocking Goldfish finding(s)"}, {"name": "no blocking open question", "passed": true, "detail": "nothing blocking is unanswered"}, {"name": "no fabricated citations", "passed": false, "detail": "cites something that does not exist: ['The service exposes the specified WordPress-compat'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[16:18:35] [Gate2] completed in 0s
+[16:22:28] [Phase2_Discovery] completed in 233s
+[16:22:29] [__interrupt__] completed in 0s
+[16:22:29] [HITL] Paused before Gate2. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 2. Feedback: 'HITL detected failure in Phase 3 (attempt 7). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+stage_verification failed: {"passed": false, "checks": [{"name": "PRD non-empty", "passed": true, "detail": "20066 chars"}, {"name": "not an LLM-failure sentinel", "passed": true, "detail": ""}, {"name": "mandated sections present", "passed": true, "detail": "all 6 sections"}, {"name": "machine envelope present", "passed": true, "detail": "criteria/open-questions block found"}, {"name": "every Replace row reflected", "passed": true, "detail": "all Replace rows covered"}, {"name": "egm goldfish spec audit", "passed": false, "detail": "14 blocking Goldfish finding(s)"}, {"name": "no blocking open question", "passed": true, "detail": "nothing blocking is unanswered"}, {"name": "no fabricated citations", "passed": false, "detail": "cites something that does not exist: ['The service exposes the specified WordPress-compat'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[16:22:47] [Gate2] completed in 0s
+[16:26:45] [Phase2_Discovery] completed in 237s
+[16:26:45] [__interrupt__] completed in 0s
+[16:26:45] [HITL] Paused before Gate2. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 2. Feedback: 'HITL detected failure in Phase 3 (attempt 8). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+stage_verification failed: {"passed": false, "checks": [{"name": "PRD non-empty", "passed": true, "detail": "18470 chars"}, {"name": "not an LLM-failure sentinel", "passed": true, "detail": ""}, {"name": "mandated sections present", "passed": true, "detail": "all 6 sections"}, {"name": "machine envelope present", "passed": true, "detail": "criteria/open-questions block found"}, {"name": "every Replace row reflected", "passed": true, "detail": "all Replace rows covered"}, {"name": "egm goldfish spec audit", "passed": false, "detail": "11 blocking Goldfish finding(s)"}, {"name": "no blocking open question", "passed": true, "detail": "nothing blocking is unanswered"}, {"name": "no fabricated citations", "passed": false, "detail": "cites something that does not exist: ['The service exposes the specified WordPress-compat'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[16:26:58] [Gate2] completed in 0s
+[16:30:46] [Phase2_Discovery] completed in 228s
+[16:30:46] [__interrupt__] completed in 0s
+[16:30:46] [HITL] Paused before Gate2. Awaiting human approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[16:31:01] [Gate2] completed in 0s
+[16:31:12] [Phase2b_UIPreview] completed in 11s
+[16:43:39] [Phase3_OneShot] completed in 747s
+[16:43:40] [__interrupt__] completed in 0s
+[16:43:40] [HITL] Paused before Gate3. Awaiting human approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[16:43:53] [Gate3] completed in 0s
+[16:44:19] [Phase4_Integration] completed in 26s
+[16:44:20] [__interrupt__] completed in 0s
+[16:44:21] [HITL] Paused before Gate4. Awaiting human approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[16:44:36] [Gate4] completed in 0s
+[16:49:09] [Phase5_Review] completed in 273s
+[16:49:09] [__interrupt__] completed in 0s
+[16:49:10] [HITL] Paused before Gate5. Awaiting human approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[16:49:19] [Gate5] completed in 0s
+[16:49:20] [LoopBackToCodegen] completed in 0s
+[16:55:37] [Phase3_OneShot] completed in 377s
+[16:55:37] [__interrupt__] completed in 0s
+[16:55:37] [HITL] Paused before Gate3. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 3. Feedback: 'HITL detected failure in Phase 4 (attempt 1). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+stage_verification failed: {"passed": false, "checks": [{"name": "build_status == passed", "passed": true, "detail": "passed"}, {"name": "workspace has source files", "passed": true, "detail": "5 files"}, {"name": "a test actually ran and passed", "passed": true, "detail": "ok"}, {"name": "every import resolves", "passed": true, "detail": "every import resolves to a declared requirement, the stdlib, or a module in the tree"}, {"name": "app listens on $PORT", "passed": false, "detail": "port 8000 is outside FACTORY_SERVE_PORT_RANGE=20000-20999, the ports the sandbox serves on and the QA agent may reach (item 281): the app hardcodes it. Make the app listen on the port the PORT environment variable names instead of a literal"}, {"name": "no endpoints outside the spec", "passed": true, "detail": "ok"}, {"name": "require'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[16:55:53] [Gate3] completed in 0s
+[16:58:49] [Phase3_OneShot] completed in 175s
+[16:58:49] [__interrupt__] completed in 0s
+[16:58:49] [HITL] Paused before Gate3. Awaiting human approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[16:59:07] [Gate3] completed in 0s
+[17:00:16] [Phase4_Integration] completed in 68s
+[17:00:16] [__interrupt__] completed in 0s
+[17:00:16] [HITL] Paused before Gate4. Awaiting human approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[17:00:23] [Gate4] completed in 0s
+[17:07:35] [Phase5_Review] completed in 432s
+[17:07:35] [__interrupt__] completed in 0s
+[17:07:35] [HITL] Paused before Gate5. Awaiting human approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[17:07:51] [Gate5] completed in 0s
+[17:07:51] [LoopBackToCodegen] completed in 0s
+[17:11:34] [Phase3_OneShot] completed in 223s
+[17:11:35] [__interrupt__] completed in 0s
+[17:11:35] [HITL] Paused before Gate3. Awaiting human approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[17:11:51] [Gate3] completed in 0s
+[17:12:13] [Phase4_Integration] completed in 22s
+[17:12:13] [__interrupt__] completed in 0s
+[17:12:14] [HITL] Paused before Gate4. Awaiting human approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[17:12:28] [Gate4] completed in 0s
+[17:21:15] [Phase5_Review] completed in 527s
+[17:21:16] [__interrupt__] completed in 0s
+[17:21:16] [HITL] Paused before Gate5. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 5. Feedback: 'HITL detected failure in Phase 6 (attempt 1). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+stage_verification failed: {"passed": false, "checks": [{"name": "verdict is a real review outcome", "passed": false, "detail": "status='error' is not a verified review outcome"}, {"name": "review report present", "passed": true, "detail": ""}], "note": ""}
+review_status=error: e key identity confusion
+- [SAST] requirements.txt:1 — PyJWT@2.12.0: GHSA-xgmm-8j9v-c9wx — PyJWT: Public-key JWK accepted as HMAC secret enables forged HS256 tokens when mixed families are allowed
+- [SAST] requirements.txt:1 — PyJWT@2.12.0: PYSEC-2026-175
+- [SAST] requirements.txt:1 — PyJWT@2.12.0: PYSEC-2026-176
+- [SAST] requirements.txt:1 — PyJWT@2.12.0: PYSEC-2026-177
+- [SAST] requirements.txt:1 — PyJWT@2.12.0: PYSEC-2026-178
+
+## Remediation round
+Fix pass build: passed after 2 attempt(s). Findings 41 -> 0. Files changed: app.py, legacy.py, requirements.txt, test_app.py.
+
+[ERROR] Review service unreachable or failed: Client error '429 Too Many Requests' for url 'http://reviewer:3000/api/review/sync'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[17:21:25] [Gate5] completed in 0s
+[17:21:44] [Phase5_Review] completed in 19s
+[17:21:44] [__interrupt__] completed in 0s
+[17:21:45] [HITL] Paused before Gate5. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 5. Feedback: 'HITL detected failure in Phase 6 (attempt 2). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+stage_verification failed: {"passed": false, "checks": [{"name": "verdict is a real review outcome", "passed": false, "detail": "status='error' is not a verified review outcome"}, {"name": "review report present", "passed": true, "detail": ""}], "note": ""}
+review_status=error: [ERROR] Review service unreachable or failed: Client error '429 Too Many Requests' for url 'http://reviewer:3000/api/review/sync'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[17:22:03] [Gate5] completed in 0s
+[17:22:10] [Phase5_Review] completed in 7s
+[17:22:10] [__interrupt__] completed in 0s
+[17:22:11] [HITL] Paused before Gate5. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 5. Feedback: 'HITL detected failure in Phase 6 (attempt 3). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+stage_verification failed: {"passed": false, "checks": [{"name": "verdict is a real review outcome", "passed": false, "detail": "status='error' is not a verified review outcome"}, {"name": "review report present", "passed": true, "detail": ""}], "note": ""}
+review_status=error: [ERROR] Review service unreachable or failed: Client error '429 Too Many Requests' for url 'http://reviewer:3000/api/review/sync'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[17:22:43] [Gate5] completed in 2s
+[17:23:05] [Phase5_Review] completed in 21s
+[17:23:07] [__interrupt__] completed in 1s
+[17:23:08] [HITL] Paused before Gate5. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 5. Feedback: 'HITL detected failure in Phase 6 (attempt 4). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+stage_verification failed: {"passed": false, "checks": [{"name": "verdict is a real review outcome", "passed": false, "detail": "status='error' is not a verified review outcome"}, {"name": "review report present", "passed": true, "detail": ""}], "note": ""}
+review_status=error: [ERROR] Review service unreachable or failed: Client error '429 Too Many Requests' for url 'http://reviewer:3000/api/review/sync'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+
+## Gate budget
+gate reject budget (FACTORY_MAX_GATE_ROUNDS) spent at round 3; verdict is error, so no further fix pass runs — operator decides'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[17:23:26] [Gate5] completed in 0s
+[17:23:47] [Phase5_Review] completed in 21s
+[17:23:49] [__interrupt__] completed in 1s
+[17:23:49] [HITL] Paused before Gate5. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 5. Feedback: 'HITL detected failure in Phase 6 (attempt 5). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+stage_verification failed: {"passed": false, "checks": [{"name": "verdict is a real review outcome", "passed": false, "detail": "status='error' is not a verified review outcome"}, {"name": "review report present", "passed": true, "detail": ""}], "note": ""}
+review_status=error: [ERROR] Review service unreachable or failed: Client error '429 Too Many Requests' for url 'http://reviewer:3000/api/review/sync'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+
+## Gate budget
+gate reject budget (FACTORY_MAX_GATE_ROUNDS) spent at round 4; verdict is error, so no further fix pass runs — operator decides'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[17:24:11] [Gate5] completed in 0s
+[17:24:26] [Phase5_Review] completed in 14s
+[17:24:26] [__interrupt__] completed in 0s
+[17:24:26] [HITL] Paused before Gate5. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 5. Feedback: 'HITL detected failure in Phase 6 (attempt 6). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+stage_verification failed: {"passed": false, "checks": [{"name": "verdict is a real review outcome", "passed": false, "detail": "status='error' is not a verified review outcome"}, {"name": "review report present", "passed": true, "detail": ""}], "note": ""}
+review_status=error: [ERROR] Review service unreachable or failed: Client error '429 Too Many Requests' for url 'http://reviewer:3000/api/review/sync'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+
+## Gate budget
+gate reject budget (FACTORY_MAX_GATE_ROUNDS) spent at round 5; verdict is error, so no further fix pass runs — operator decides'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[17:24:37] [Gate5] completed in 0s
+[17:25:27] [Phase5_Review] completed in 50s
+[17:25:28] [__interrupt__] completed in 0s
+[17:25:28] [HITL] Paused before Gate5. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 5. Feedback: 'HITL detected failure in Phase 6 (attempt 7). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+stage_verification failed: {"passed": false, "checks": [{"name": "verdict is a real review outcome", "passed": false, "detail": "status='error' is not a verified review outcome"}, {"name": "review report present", "passed": true, "detail": ""}], "note": ""}
+review_status=error: [ERROR] Review service unreachable or failed: Client error '429 Too Many Requests' for url 'http://reviewer:3000/api/review/sync'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+
+## Gate budget
+gate reject budget (FACTORY_MAX_GATE_ROUNDS) spent at round 6; verdict is error, so no further fix pass runs — operator decides'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[17:25:40] [Gate5] completed in 0s
+[17:26:00] [Phase5_Review] completed in 19s
+[17:26:00] [__interrupt__] completed in 0s
+[17:26:01] [HITL] Paused before Gate5. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 5. Feedback: 'HITL detected failure in Phase 6 (attempt 8). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+stage_verification failed: {"passed": false, "checks": [{"name": "verdict is a real review outcome", "passed": false, "detail": "status='error' is not a verified review outcome"}, {"name": "review report present", "passed": true, "detail": ""}], "note": ""}
+review_status=error: [ERROR] Review service unreachable or failed: Client error '429 Too Many Requests' for url 'http://reviewer:3000/api/review/sync'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+
+## Gate budget
+gate reject budget (FACTORY_MAX_GATE_ROUNDS) spent at round 7; verdict is error, so no further fix pass runs — operator decides'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[17:26:18] [Gate5] completed in 0s
+[17:26:42] [Phase5_Review] completed in 23s
+[17:26:43] [__interrupt__] completed in 0s
+[17:26:43] [HITL] Paused before Gate5. Awaiting human approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[17:26:56] [Gate5] completed in 0s
+[17:26:56] [LoopBackToCodegen] completed in 0s
+[17:29:59] [Phase3_OneShot] completed in 182s
+[17:29:59] [__interrupt__] completed in 0s
+[17:29:59] [HITL] Paused before Gate3. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 3. Feedback: 'HITL detected failure in Phase 4 (attempt 2). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+review_status=error: [ERROR] Review service unreachable or failed: Client error '429 Too Many Requests' for url 'http://reviewer:3000/api/review/sync'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+
+## Gate budget
+gate reject budget (FACTORY_MAX_GATE_ROUNDS) spent at round 8; verdict is error, so no further fix pass runs — operator decides'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[17:30:13] [Gate3] completed in 0s
+[17:33:57] [Phase3_OneShot] completed in 223s
+[17:33:57] [__interrupt__] completed in 0s
+[17:33:57] [HITL] Paused before Gate3. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 3. Feedback: 'HITL detected failure in Phase 4 (attempt 3). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+review_status=error: [ERROR] Review service unreachable or failed: Client error '429 Too Many Requests' for url 'http://reviewer:3000/api/review/sync'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+
+## Gate budget
+gate reject budget (FACTORY_MAX_GATE_ROUNDS) spent at round 8; verdict is error, so no further fix pass runs — operator decides'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[17:34:07] [Gate3] completed in 0s
+[17:38:31] [Phase3_OneShot] completed in 264s
+[17:38:32] [__interrupt__] completed in 0s
+[17:38:32] [HITL] Paused before Gate3. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 3. Feedback: 'HITL detected failure in Phase 4 (attempt 4). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+review_status=error: [ERROR] Review service unreachable or failed: Client error '429 Too Many Requests' for url 'http://reviewer:3000/api/review/sync'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+
+## Gate budget
+gate reject budget (FACTORY_MAX_GATE_ROUNDS) spent at round 8; verdict is error, so no further fix pass runs — operator decides'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[17:38:40] [Gate3] completed in 0s
+[17:44:20] [Phase3_OneShot] completed in 339s
+[17:44:20] [__interrupt__] completed in 0s
+[17:44:21] [HITL] Paused before Gate3. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 3. Feedback: 'HITL detected failure in Phase 4 (attempt 5). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+stage_verification failed: {"passed": false, "checks": [{"name": "build_status == passed", "passed": true, "detail": "passed"}, {"name": "workspace has source files", "passed": true, "detail": "5 files"}, {"name": "a test actually ran and passed", "passed": true, "detail": "ok"}, {"name": "every import resolves", "passed": true, "detail": "every import resolves to a declared requirement, the stdlib, or a module in the tree"}, {"name": "app listens on $PORT", "passed": false, "detail": "port 8000 is outside FACTORY_SERVE_PORT_RANGE=20000-20999, the ports the sandbox serves on and the QA agent may reach (item 281): the app hardcodes it. Make the app listen on the port the PORT environment variable names instead of a literal"}, {"name": "no endpoints outside the spec", "passed": true, "detail": "ok"}, {"name": "require
+review_status=error: [ERROR] Review service unreachable or failed: Client error '429 Too Many Requests' for url 'http://reviewer:3000/api/review/sync'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+
+## Gate budget
+gate reject budget (FACTORY_MAX_GATE_ROUNDS) spent at round 8; verdict is error, so no further fix pass runs — operator decides'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[17:44:27] [Gate3] completed in 0s
+[17:47:22] [Phase3_OneShot] completed in 175s
+[17:47:22] [__interrupt__] completed in 0s
+[17:47:22] [HITL] Paused before Gate3. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 3. Feedback: 'HITL detected failure in Phase 4 (attempt 6). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+review_status=error: [ERROR] Review service unreachable or failed: Client error '429 Too Many Requests' for url 'http://reviewer:3000/api/review/sync'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+
+## Gate budget
+gate reject budget (FACTORY_MAX_GATE_ROUNDS) spent at round 8; verdict is error, so no further fix pass runs — operator decides'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[17:47:34] [Gate3] completed in 0s
+[17:50:40] [Phase3_OneShot] completed in 186s
+[17:50:40] [__interrupt__] completed in 0s
+[17:50:40] [HITL] Paused before Gate3. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 3. Feedback: 'HITL detected failure in Phase 4 (attempt 7). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+review_status=error: [ERROR] Review service unreachable or failed: Client error '429 Too Many Requests' for url 'http://reviewer:3000/api/review/sync'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+
+## Gate budget
+gate reject budget (FACTORY_MAX_GATE_ROUNDS) spent at round 8; verdict is error, so no further fix pass runs — operator decides'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[17:50:53] [Gate3] completed in 0s
+[17:53:59] [Phase3_OneShot] completed in 186s
+[17:54:00] [__interrupt__] completed in 0s
+[17:54:00] [HITL] Paused before Gate3. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 3. Feedback: 'HITL detected failure in Phase 4 (attempt 8). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+review_status=error: [ERROR] Review service unreachable or failed: Client error '429 Too Many Requests' for url 'http://reviewer:3000/api/review/sync'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+
+## Gate budget
+gate reject budget (FACTORY_MAX_GATE_ROUNDS) spent at round 8; verdict is error, so no further fix pass runs — operator decides'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[17:54:12] [Gate3] completed in 0s
+[17:57:46] [Phase3_OneShot] completed in 213s
+[17:57:46] [__interrupt__] completed in 0s
+[17:57:46] [HITL] Paused before Gate3. Awaiting human approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[17:57:50] [Gate3] completed in 0s
+[17:58:50] [Phase4_Integration] completed in 60s
+[17:58:50] [__interrupt__] completed in 0s
+[17:58:51] [HITL] Paused before Gate4. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 4. Feedback: 'HITL detected failure in Phase 5 (attempt 1). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+review_status=error: [ERROR] Review service unreachable or failed: Client error '429 Too Many Requests' for url 'http://reviewer:3000/api/review/sync'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+
+## Gate budget
+gate reject budget (FACTORY_MAX_GATE_ROUNDS) spent at round 8; verdict is error, so no further fix pass runs — operator decides'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[17:59:03] [Gate4] completed in 0s
+[18:00:27] [Phase4_Integration] completed in 84s
+[18:00:27] [__interrupt__] completed in 0s
+[18:00:28] [HITL] Paused before Gate4. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 4. Feedback: 'HITL detected failure in Phase 5 (attempt 2). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+review_status=error: [ERROR] Review service unreachable or failed: Client error '429 Too Many Requests' for url 'http://reviewer:3000/api/review/sync'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+
+## Gate budget
+gate reject budget (FACTORY_MAX_GATE_ROUNDS) spent at round 8; verdict is error, so no further fix pass runs — operator decides'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[18:00:43] [Gate4] completed in 0s
+[18:01:29] [Phase4_Integration] completed in 45s
+[18:01:29] [__interrupt__] completed in 0s
+[18:01:29] [HITL] Paused before Gate4. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 4. Feedback: 'HITL detected failure in Phase 5 (attempt 3). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+review_status=error: [ERROR] Review service unreachable or failed: Client error '429 Too Many Requests' for url 'http://reviewer:3000/api/review/sync'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+
+## Gate budget
+gate reject budget (FACTORY_MAX_GATE_ROUNDS) spent at round 8; verdict is error, so no further fix pass runs — operator decides'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[18:01:44] [Gate4] completed in 0s
+[18:02:43] [Phase4_Integration] completed in 58s
+[18:02:43] [__interrupt__] completed in 0s
+[18:02:43] [HITL] Paused before Gate4. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 4. Feedback: 'HITL detected failure in Phase 5 (attempt 4). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+review_status=error: [ERROR] Review service unreachable or failed: Client error '429 Too Many Requests' for url 'http://reviewer:3000/api/review/sync'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+
+## Gate budget
+gate reject budget (FACTORY_MAX_GATE_ROUNDS) spent at round 8; verdict is error, so no further fix pass runs — operator decides'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[18:02:59] [Gate4] completed in 0s
+[18:03:48] [Phase4_Integration] completed in 49s
+[18:03:48] [__interrupt__] completed in 0s
+[18:03:49] [HITL] Paused before Gate4. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 4. Feedback: 'HITL detected failure in Phase 5 (attempt 5). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+review_status=error: [ERROR] Review service unreachable or failed: Client error '429 Too Many Requests' for url 'http://reviewer:3000/api/review/sync'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+
+## Gate budget
+gate reject budget (FACTORY_MAX_GATE_ROUNDS) spent at round 8; verdict is error, so no further fix pass runs — operator decides'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[18:04:00] [Gate4] completed in 0s
+[18:05:24] [Phase4_Integration] completed in 84s
+[18:05:25] [__interrupt__] completed in 0s
+[18:05:25] [HITL] Paused before Gate4. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 4. Feedback: 'HITL detected failure in Phase 5 (attempt 6). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+review_status=error: [ERROR] Review service unreachable or failed: Client error '429 Too Many Requests' for url 'http://reviewer:3000/api/review/sync'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+
+## Gate budget
+gate reject budget (FACTORY_MAX_GATE_ROUNDS) spent at round 8; verdict is error, so no further fix pass runs — operator decides'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[18:05:40] [Gate4] completed in 0s
+[18:06:48] [Phase4_Integration] completed in 68s
+[18:06:49] [__interrupt__] completed in 0s
+[18:06:49] [HITL] Paused before Gate4. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 4. Feedback: 'HITL detected failure in Phase 5 (attempt 7). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+review_status=error: [ERROR] Review service unreachable or failed: Client error '429 Too Many Requests' for url 'http://reviewer:3000/api/review/sync'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+
+## Gate budget
+gate reject budget (FACTORY_MAX_GATE_ROUNDS) spent at round 8; verdict is error, so no further fix pass runs — operator decides'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[18:07:07] [Gate4] completed in 0s
+[18:08:03] [Phase4_Integration] completed in 55s
+[18:08:03] [__interrupt__] completed in 0s
+[18:08:03] [HITL] Paused before Gate4. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 4. Feedback: 'HITL detected failure in Phase 5 (attempt 8). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+review_status=error: [ERROR] Review service unreachable or failed: Client error '429 Too Many Requests' for url 'http://reviewer:3000/api/review/sync'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+
+## Gate budget
+gate reject budget (FACTORY_MAX_GATE_ROUNDS) spent at round 8; verdict is error, so no further fix pass runs — operator decides'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[18:08:09] [Gate4] completed in 0s
+[18:09:36] [Phase4_Integration] completed in 87s
+[18:09:37] [__interrupt__] completed in 0s
+[18:09:37] [HITL] Paused before Gate4. Awaiting human approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[18:09:45] [Gate4] completed in 0s
+[18:10:12] [Phase5_Review] completed in 26s
+[18:10:12] [__interrupt__] completed in 0s
+[18:10:12] [HITL] Paused before Gate5. Awaiting human approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[18:10:20] [Gate5] completed in 0s
+[18:10:58] [Phase6_QA] completed in 38s
+[18:10:58] [__interrupt__] completed in 0s
+[18:10:58] [HITL] Paused before Gate6. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 6. Feedback: 'HITL detected failure in Phase 7 (attempt 1). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+stage_verification failed: {"passed": false, "checks": [{"name": "qa produced a matrix", "passed": true, "detail": "551 chars"}, {"name": "a real test ran (not a fallback template)", "passed": false, "detail": "qa errored"}, {"name": "qa did not error", "passed": false, "detail": "error"}], "note": ""}
+qa_status=error: [ERROR] QA run failed: Server error '503 Service Unavailable' for url 'http://qa-agent:3000/api/run'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503 :: {"error":"QA_SPEC_SANDBOX=auto but SANDBOX_BACKEND is local, so there is no container runtime to isolate the spec in. Set SANDBOX_BACKEND=docker (or podman), or set QA_SPEC_SANDBOX=off to accept host execution deliberately."}
+
+## Two-origin behavior diff
+Two-origin behavior diff: NOT RUN — legacy origin: no serve command declared or derivable from the tree
+review_status=error: [ERROR] Review service unreachable or failed: Client error '429 Too Many Requests' for url 'http://reviewer:3000/api/review/sync'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[18:11:10] [Gate6] completed in 0s
+[18:11:52] [Phase6_QA] completed in 42s
+[18:11:52] [__interrupt__] completed in 0s
+[18:11:52] [HITL] Paused before Gate6. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 6. Feedback: 'HITL detected failure in Phase 7 (attempt 2). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+stage_verification failed: {"passed": false, "checks": [{"name": "qa produced a matrix", "passed": true, "detail": "551 chars"}, {"name": "a real test ran (not a fallback template)", "passed": false, "detail": "qa errored"}, {"name": "qa did not error", "passed": false, "detail": "error"}], "note": ""}
+qa_status=error: [ERROR] QA run failed: Server error '503 Service Unavailable' for url 'http://qa-agent:3000/api/run'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503 :: {"error":"QA_SPEC_SANDBOX=auto but SANDBOX_BACKEND is local, so there is no container runtime to isolate the spec in. Set SANDBOX_BACKEND=docker (or podman), or set QA_SPEC_SANDBOX=off to accept host execution deliberately."}
+
+## Two-origin behavior diff
+Two-origin behavior diff: NOT RUN — legacy origin: no serve command declared or derivable from the tree
+review_status=error: [ERROR] Review service unreachable or failed: Client error '429 Too Many Requests' for url 'http://reviewer:3000/api/review/sync'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[18:11:59] [Gate6] completed in 0s
+[18:12:35] [Phase6_QA] completed in 35s
+[18:12:35] [__interrupt__] completed in 0s
+[18:12:35] [HITL] Paused before Gate6. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 6. Feedback: 'HITL detected failure in Phase 7 (attempt 3). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+stage_verification failed: {"passed": false, "checks": [{"name": "qa produced a matrix", "passed": true, "detail": "551 chars"}, {"name": "a real test ran (not a fallback template)", "passed": false, "detail": "qa errored"}, {"name": "qa did not error", "passed": false, "detail": "error"}], "note": ""}
+qa_status=error: [ERROR] QA run failed: Server error '503 Service Unavailable' for url 'http://qa-agent:3000/api/run'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503 :: {"error":"QA_SPEC_SANDBOX=auto but SANDBOX_BACKEND is local, so there is no container runtime to isolate the spec in. Set SANDBOX_BACKEND=docker (or podman), or set QA_SPEC_SANDBOX=off to accept host execution deliberately."}
+
+## Two-origin behavior diff
+Two-origin behavior diff: NOT RUN — legacy origin: no serve command declared or derivable from the tree
+review_status=error: [ERROR] Review service unreachable or failed: Client error '429 Too Many Requests' for url 'http://reviewer:3000/api/review/sync'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[18:12:50] [Gate6] completed in 0s
+[18:14:22] [Phase6_QA] completed in 91s
+[18:14:22] [__interrupt__] completed in 0s
+[18:14:22] [HITL] Paused before Gate6. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 6. Feedback: 'HITL detected failure in Phase 7 (attempt 4). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+stage_verification failed: {"passed": false, "checks": [{"name": "qa produced a matrix", "passed": true, "detail": "695 chars"}, {"name": "a real test ran (not a fallback template)", "passed": false, "detail": "qa errored"}, {"name": "qa did not error", "passed": false, "detail": "error"}], "note": ""}
+qa_status=error: [ERROR] QA run failed: Server error '503 Service Unavailable' for url 'http://qa-agent:3000/api/run'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503 :: {"error":"QA_SPEC_SANDBOX=auto but SANDBOX_BACKEND is local, so there is no container runtime to isolate the spec in. Set SANDBOX_BACKEND=docker (or podman), or set QA_SPEC_SANDBOX=off to accept host execution deliberately."}
+
+## Gate budget
+gate reject budget (FACTORY_MAX_GATE_ROUNDS) spent at round 3; verdict is error, so no further fix pass runs — operator decides
+
+## Two-origin behavior diff
+Two-origin behavior diff: NOT RUN — legacy origin: no serve command declared or derivable from the tree
+review_status=error: [ERROR] Review service unreachable or failed: Client error '429 Too Many Requests' for url 'http://reviewer:3000/api/review/sync'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[18:14:30] [Gate6] completed in 0s
+[18:15:16] [Phase6_QA] completed in 45s
+[18:15:16] [__interrupt__] completed in 0s
+[18:15:16] [HITL] Paused before Gate6. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 6. Feedback: 'HITL detected failure in Phase 7 (attempt 5). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+stage_verification failed: {"passed": false, "checks": [{"name": "qa produced a matrix", "passed": true, "detail": "695 chars"}, {"name": "a real test ran (not a fallback template)", "passed": false, "detail": "qa errored"}, {"name": "qa did not error", "passed": false, "detail": "error"}], "note": ""}
+qa_status=error: [ERROR] QA run failed: Server error '503 Service Unavailable' for url 'http://qa-agent:3000/api/run'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503 :: {"error":"QA_SPEC_SANDBOX=auto but SANDBOX_BACKEND is local, so there is no container runtime to isolate the spec in. Set SANDBOX_BACKEND=docker (or podman), or set QA_SPEC_SANDBOX=off to accept host execution deliberately."}
+
+## Gate budget
+gate reject budget (FACTORY_MAX_GATE_ROUNDS) spent at round 4; verdict is error, so no further fix pass runs — operator decides
+
+## Two-origin behavior diff
+Two-origin behavior diff: NOT RUN — legacy origin: no serve command declared or derivable from the tree
+review_status=error: [ERROR] Review service unreachable or failed: Client error '429 Too Many Requests' for url 'http://reviewer:3000/api/review/sync'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[18:15:32] [Gate6] completed in 0s
+[18:16:14] [Phase6_QA] completed in 42s
+[18:16:14] [__interrupt__] completed in 0s
+[18:16:14] [HITL] Paused before Gate6. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 6. Feedback: 'HITL detected failure in Phase 7 (attempt 6). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+stage_verification failed: {"passed": false, "checks": [{"name": "qa produced a matrix", "passed": true, "detail": "695 chars"}, {"name": "a real test ran (not a fallback template)", "passed": false, "detail": "qa errored"}, {"name": "qa did not error", "passed": false, "detail": "error"}], "note": ""}
+qa_status=error: [ERROR] QA run failed: Server error '503 Service Unavailable' for url 'http://qa-agent:3000/api/run'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503 :: {"error":"QA_SPEC_SANDBOX=auto but SANDBOX_BACKEND is local, so there is no container runtime to isolate the spec in. Set SANDBOX_BACKEND=docker (or podman), or set QA_SPEC_SANDBOX=off to accept host execution deliberately."}
+
+## Gate budget
+gate reject budget (FACTORY_MAX_GATE_ROUNDS) spent at round 5; verdict is error, so no further fix pass runs — operator decides
+
+## Two-origin behavior diff
+Two-origin behavior diff: NOT RUN — legacy origin: no serve command declared or derivable from the tree
+review_status=error: [ERROR] Review service unreachable or failed: Client error '429 Too Many Requests' for url 'http://reviewer:3000/api/review/sync'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[18:16:21] [Gate6] completed in 0s
+[18:17:18] [Phase6_QA] completed in 57s
+[18:17:19] [__interrupt__] completed in 0s
+[18:17:19] [HITL] Paused before Gate6. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 6. Feedback: 'HITL detected failure in Phase 7 (attempt 7). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+stage_verification failed: {"passed": false, "checks": [{"name": "qa produced a matrix", "passed": true, "detail": "695 chars"}, {"name": "a real test ran (not a fallback template)", "passed": false, "detail": "qa errored"}, {"name": "qa did not error", "passed": false, "detail": "error"}], "note": ""}
+qa_status=error: [ERROR] QA run failed: Server error '503 Service Unavailable' for url 'http://qa-agent:3000/api/run'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503 :: {"error":"QA_SPEC_SANDBOX=auto but SANDBOX_BACKEND is local, so there is no container runtime to isolate the spec in. Set SANDBOX_BACKEND=docker (or podman), or set QA_SPEC_SANDBOX=off to accept host execution deliberately."}
+
+## Gate budget
+gate reject budget (FACTORY_MAX_GATE_ROUNDS) spent at round 6; verdict is error, so no further fix pass runs — operator decides
+
+## Two-origin behavior diff
+Two-origin behavior diff: NOT RUN — legacy origin: no serve command declared or derivable from the tree
+review_status=error: [ERROR] Review service unreachable or failed: Client error '429 Too Many Requests' for url 'http://reviewer:3000/api/review/sync'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[18:17:34] [Gate6] completed in 0s
+[18:18:10] [Phase6_QA] completed in 35s
+[18:18:10] [__interrupt__] completed in 0s
+[18:18:11] [HITL] Paused before Gate6. Awaiting human approval.
+[HUMAN REJECTED] Re-running Phase 6. Feedback: 'HITL detected failure in Phase 7 (attempt 8). Fix all errors, resolve open questions using the HITL decisions below, and re-run:
+
+HITL Decisions & Clarifications:
+1. Migration Scope: Build a clean Python 3.11 + FastAPI + PostgreSQL REST API service implementing core WordPress domain entities (posts, pages, users, comments, categories, tags, media, widgets, options) with /wp-json/wp/v2/* compatible routes plus /health.
+2. Database: Use PostgreSQL exclusively (replace MySQL/wpdb with SQLAlchemy + psycopg/asyncpg on PostgreSQL).
+3. Authentication: Replace legacy WordPress cookie/nonce auth with JWT Bearer authentication (PyJWT/passlib) and role-based access control.
+4. Citations: Only cite files, functions, and endpoints that actually exist in the analyzed repository or are explicitly defined in the target design — do not fabricate unverified handler details.
+
+Failure details:
+stage_verification failed: {"passed": false, "checks": [{"name": "qa produced a matrix", "passed": true, "detail": "695 chars"}, {"name": "a real test ran (not a fallback template)", "passed": false, "detail": "qa errored"}, {"name": "qa did not error", "passed": false, "detail": "error"}], "note": ""}
+qa_status=error: [ERROR] QA run failed: Server error '503 Service Unavailable' for url 'http://qa-agent:3000/api/run'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503 :: {"error":"QA_SPEC_SANDBOX=auto but SANDBOX_BACKEND is local, so there is no container runtime to isolate the spec in. Set SANDBOX_BACKEND=docker (or podman), or set QA_SPEC_SANDBOX=off to accept host execution deliberately."}
+
+## Gate budget
+gate reject budget (FACTORY_MAX_GATE_ROUNDS) spent at round 7; verdict is error, so no further fix pass runs — operator decides
+
+## Two-origin behavior diff
+Two-origin behavior diff: NOT RUN — legacy origin: no serve command declared or derivable from the tree
+review_status=error: [ERROR] Review service unreachable or failed: Client error '429 Too Many Requests' for url 'http://reviewer:3000/api/review/sync'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429'. Awaiting re-approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[18:18:23] [Gate6] completed in 0s
+[18:19:09] [Phase6_QA] completed in 45s
+[18:19:09] [__interrupt__] completed in 0s
+[18:19:09] [HITL] Paused before Gate6. Awaiting human approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[18:19:22] [Gate6] completed in 0s
+[18:26:15] [Phase7_Deploy] completed in 412s
+[18:26:15] [__interrupt__] completed in 0s
+[18:26:15] [HITL] Paused before Gate7. Awaiting human approval.
+[HUMAN] Approved. Resuming orchestrator...
+[AGENTS] instructions applied (574 chars)
+[18:28:02] [Gate7] completed in 0s
+[18:28:02] [BLOCKED] The final phase did not deliver: NON-CONFORMANT

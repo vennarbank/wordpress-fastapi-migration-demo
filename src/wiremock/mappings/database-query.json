@@ -1,0 +1,15 @@
+{
+  "request": {
+    "method": "POST",
+    "urlPath": "/db/query"
+  },
+  "response": {
+    "status": 200,
+    "jsonBody": {
+      "rows": []
+    },
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+}

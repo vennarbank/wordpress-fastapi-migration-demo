@@ -1,0 +1,6 @@
+[install]
+[sandbox: sandboxed image=python:3.12-bookworm network=bridge via the egress proxy; NO cgroup limits: the container runtime runs without cgroups (rootless, no systemd), so --memory/--cpus/--pids-limit are accepted and not enforced]
+docker: Error response from daemon: error while creating mount source path '/app/workspace/workspace_job-273bdebd/src': mkdir /app/workspace/workspace_job-273bdebd: permission denied.
+
+
+[RETRY-UNUSABLE] the follow-up reply was not applied: [EDIT-ERROR] EditError: api/customizer/header_images.py: edit 1: 'search' text not found — it must match the file byte for byte, including indentation. First line looked for: '    items.sort(key=lambda item: item.get("timestamp", 0), reverse=True)'; EditError: tests/test_api.py: edit 2: 'search' text not found — it must match the file byte for byte, including indentation. First line looked for: '    engine = create_engine("sqlite://")'; EditError: tests/test_persistence.py: edit 1: 'search' text not found — it must match the file byte for byte, including indentation. First line looked for: '            with Session(engine) as session:'

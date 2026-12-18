@@ -1,0 +1,12 @@
+Edited files:
+- app/customizer/header_images.py (1 hunk(s))
+- api/customizer/header_images.py (1 hunk(s))
+- migrations/001_initial.sql (1 hunk(s))
+- app/main.py (3 hunk(s))
+- tests/test_api.py (2 hunk(s))
+- tests/test_persistence.py (1 hunk(s))
+
+Build: python -m compileall app api tests
+Test: pytest
+
+NOTE: these edits ARE on disk from an earlier attempt — the final retry's reply could not be used, so the build result refers to the state described here.

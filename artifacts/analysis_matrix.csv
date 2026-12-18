@@ -1,0 +1,8 @@
+Area,Item/File/End point/Interface,Replace or keep it,Comments
+Tech Stack,"PHP (1945), JavaScript (464)",Replace,Detected from source. Build tools: npm/yarn. Target: Python 3.11 + FastAPI + PostgreSQL
+Database,MySQL,Keep,"Detected via source calls — keep schema, upgrade driver."
+Dependencies,0 detected,Review,Top: none
+API Endpoints,81 route handlers,Port,Port to target framework routing. By framework — PHP (file-routed): 81.
+Endpoints (PHP (file-routed)),81 route handlers,Port,Lexical PHP (file-routed) pattern match — confirm dynamic routes by hand.
+Authentication,See source,Replace,Modernize auth layer. Target: 
+Files,4847 files,'-,"Total files walked; 600 code files parsed, scan truncated by caps."

@@ -1,0 +1,2877 @@
+{
+ "job_id": "job-273bdebd",
+ "nodes": [
+  {
+   "id": "J:R1",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R10",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R11",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R12",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R13",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R14",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R15",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R16",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R17",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R18",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R19",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R2",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R20",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R21",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R22",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R23",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R24",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R25",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R26",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R27",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R28",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R29",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R3",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R30",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R31",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R32",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R4",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R5",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R6",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R7",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R8",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R9",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "R1",
+   "kind": "requirement",
+   "label": "Widgets list permission passes if the sidebar or any sidebar is show_in_rest, or permissions_check passes.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R10",
+   "kind": "requirement",
+   "label": "Model metadata lookup prefers explicit metadata, raises on unknown ids, queries only unchecked explicit ids and caches the provider list for 86400 s under the versioned key.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R11",
+   "kind": "requirement",
+   "label": "A provider counts as configured only if listing model metadata succeeds, and any exception yields false.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R12",
+   "kind": "requirement",
+   "label": "Abilities list and categories pagination computes max_pages by ceiling, sends string headers and clamps the prev link.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R13",
+   "kind": "requirement",
+   "label": "Category slugs match the lowercase hyphenated pattern and category reads require the read capability.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R14",
+   "kind": "requirement",
+   "label": "Abilities list always forces meta.show_in_rest and returns 404 rest_ability_not_found for hidden abilities.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R15",
+   "kind": "requirement",
+   "label": "Abilities list schema is readonly, with description, required_capabilities, input_schema, output_schema and meta limited to view and edit contexts.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R16",
+   "kind": "requirement",
+   "label": "Ability run enforces the HTTP method by annotation, returning 405 rest_ability_invalid_method otherwise.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R17",
+   "kind": "requirement",
+   "label": "Ability run rejects input in the wrong location with 400 rest_ability_invalid_input_location.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R18",
+   "kind": "requirement",
+   "label": "Ability run permission failures return rest_ability_cannot_execute with 401 when logged out and 403 when logged in.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R19",
+   "kind": "requirement",
+   "label": "Ability run results keep empty objects as objects after output-schema preparation.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R2",
+   "kind": "requirement",
+   "label": "Widgets get_items returns empty for HEAD, filters sidebar strictly and skips widgets whose preparation errors.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R20",
+   "kind": "requirement",
+   "label": "Application password routes accept user_id as digits or me and check per-action capabilities (including the uuid for read and edit) with the documented error codes.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R21",
+   "kind": "requirement",
+   "label": "Creating an application password returns 201 with a Location header and exposes new_password only in that response.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R22",
+   "kind": "requirement",
+   "label": "Deleting all application passwords returns deleted true and the count.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R23",
+   "kind": "requirement",
+   "label": "Attachment sideload validates image_size against sizes registered at request time and records files in _wp_sideloaded_file.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R24",
+   "kind": "requirement",
+   "label": "Attachment finalize accepts at most 100 sub_sizes with the documented entry fields.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R25",
+   "kind": "requirement",
+   "label": "Attachment create with an invalid or private url returns 400 rest_invalid_url.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R26",
+   "kind": "requirement",
+   "label": "Autosave create updates the parent directly only for an author's unlocked draft, otherwise it creates a per-user autosave revision.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R27",
+   "kind": "requirement",
+   "label": "Autosave revisions are created only when content or revisioned meta differs, and one autosave per author is overwritten.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R28",
+   "kind": "requirement",
+   "label": "Autosave reads return 404 rest_post_invalid_id or rest_post_no_autosave as documented.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R29",
+   "kind": "requirement",
+   "label": "Block directory search requires both install_plugins and activate_plugins.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R3",
+   "kind": "requirement",
+   "label": "Widgets get_item and delete_item return 404 rest_widget_not_found when the widget is in no sidebar.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R30",
+   "kind": "requirement",
+   "label": "The Tech Stack item PHP (1945), JavaScript (464) is replaced by Python 3.11 + FastAPI + PostgreSQL.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R31",
+   "kind": "requirement",
+   "label": "The 81 file-routed PHP route handlers are ported to FastAPI routing.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R32",
+   "kind": "requirement",
+   "label": "All database access uses parameterised queries and public API signatures stay unchanged.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R4",
+   "kind": "requirement",
+   "label": "Widgets create_item responds 201 with context=edit after saving into the requested sidebar, returning the save error on failure.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R5",
+   "kind": "requirement",
+   "label": "Widgets update_item runs the batch workaround, returns the save error on failure and reassigns the sidebar only when the param is present and different.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R6",
+   "kind": "requirement",
+   "label": "Widgets forced delete builds the response first, fires delete_widget and calls the widget update callback.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R7",
+   "kind": "requirement",
+   "label": "ImageModel destroy, save and shouldBeCropped follow the dossier rules.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R8",
+   "kind": "requirement",
+   "label": "ChoiceList initialize applies the type and data defaults, protocol stripping, random-current handling, defaultName by index, filename choice and url-match selection.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R9",
+   "kind": "requirement",
+   "label": "ChoiceList orders newest first, handles the random choice and removes older duplicate crops.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "debt::missing_functionality::0e5848236e7b8583",
+   "kind": "debt",
+   "label": "medium: the plan was rewritten mid-job: rewrote 5 unfinished issue(s) into 6; added fastapi-runtime-and-authentication, postgres",
+   "data": {
+    "type": "missing_functionality",
+    "severity": "medium",
+    "source": "replanner",
+    "detail": "the plan was rewritten mid-job: rewrote 5 unfinished issue(s) into 6; added fastapi-runtime-and-authentication, postgresql-runtime-and-schema; dropped fastapi-postgresql-foundation",
+    "justification": "the advisor escalated: the plan itself is wrong for this work",
+    "blocks_delivery": false,
+    "created_at": 1797578975.7896864
+   }
+  },
+  {
+   "id": "debt::missing_functionality::1bfbf821d18d12ce",
+   "kind": "debt",
+   "label": "high: advisor chose ESCALATE after the build could not be made green",
+   "data": {
+    "type": "missing_functionality",
+    "severity": "high",
+    "source": "postgresql-runtime-and-schema",
+    "detail": "advisor chose ESCALATE after the build could not be made green",
+    "justification": "The build fails before installation or project code runs: the sandbox cannot create its workspace mount due to a permission error. This is an environment issue, not a code criterion that can be safely relaxed; repair the runner's workspace permissions and rerun the build.",
+    "blocks_delivery": true,
+    "created_at": 1797579260.4177492
+   }
+  },
+  {
+   "id": "debt::missing_functionality::849c86af4a91cfd3",
+   "kind": "debt",
+   "label": "high: advisor chose ESCALATE after the build could not be made green",
+   "data": {
+    "type": "missing_functionality",
+    "severity": "high",
+    "source": "fastapi-postgresql-foundation",
+    "detail": "advisor chose ESCALATE after the build could not be made green",
+    "justification": "The build fails before installation or tests because the runner cannot create the Docker bind-mount source directory. This is an infrastructure permission failure, not evidence that the implementation or acceptance criteria are wrong; the runner configuration must be fixed before the build can provide useful feedback.",
+    "blocks_delivery": true,
+    "created_at": 1797578949.9438634
+   }
+  },
+  {
+   "id": "debt::missing_functionality::8e0e4e30218dea64",
+   "kind": "debt",
+   "label": "high: issue 'autosaves-and-block-directory' (Implement Autosaves and Block Directory) was dropped by a replan while pending; c",
+   "data": {
+    "type": "missing_functionality",
+    "severity": "high",
+    "source": "replanner",
+    "detail": "issue 'autosaves-and-block-directory' (Implement Autosaves and Block Directory) was dropped by a replan while pending; criteria not carried: Clients can create and retrieve autosaves using the established request and response formats.; Autosave operations validate input and enforce resource ownership or authorization.; Clients can retrieve the block directory using the established API behavior.; A runnable check covers autosave creation, retrieval, authorization, and block-directory responses.",
+    "justification": "the advisor escalated: the plan itself is wrong for this work",
+    "blocks_delivery": true,
+    "created_at": 1797579305.0765834
+   }
+  },
+  {
+   "id": "debt::missing_functionality::9a4d9cd0c6a83826",
+   "kind": "debt",
+   "label": "medium: the plan was rewritten mid-job: rewrote 6 unfinished issue(s) into 11; added ai-client-providers, application-passwords,",
+   "data": {
+    "type": "missing_functionality",
+    "severity": "medium",
+    "source": "replanner",
+    "detail": "the plan was rewritten mid-job: rewrote 6 unfinished issue(s) into 11; added ai-client-providers, application-passwords, attachment-operations, autosaves-api, block-directory-api, customizer-header-images, postgres-connection-and-config, postgres-core-schema, widgets-api; dropped application-passwords-and-attachments, autosaves-and-block-directory, postgresql-runtime-and-schema, widgets-customizer-ai-client",
+    "justification": "the advisor escalated: the plan itself is wrong for this work",
+    "blocks_delivery": false,
+    "created_at": 1797579305.0033937
+   }
+  },
+  {
+   "id": "debt::missing_functionality::9d7f156e32bda661",
+   "kind": "debt",
+   "label": "high: issue 'postgresql-runtime-and-schema' (Establish PostgreSQL Runtime and Persistence) was dropped by a replan while faile",
+   "data": {
+    "type": "missing_functionality",
+    "severity": "high",
+    "source": "replanner",
+    "detail": "issue 'postgresql-runtime-and-schema' (Establish PostgreSQL Runtime and Persistence) was dropped by a replan while failed; criteria not carried: The service can connect to PostgreSQL using the existing project configuration conventions.; Required schema changes are applied through the project's existing migration mechanism.; Database access uses parameterized queries and does not interpolate untrusted values into SQL.; A runnable check verifies the persistence path against PostgreSQL.",
+    "justification": "the advisor escalated: the plan itself is wrong for this work",
+    "blocks_delivery": true,
+    "created_at": 1797579305.0338228
+   }
+  },
+  {
+   "id": "debt::missing_functionality::ad7e4b8d45e9e7f3",
+   "kind": "debt",
+   "label": "high: issue 'application-passwords-and-attachments' (Implement Application Passwords and Attachment Operations) was dropped by",
+   "data": {
+    "type": "missing_functionality",
+    "severity": "high",
+    "source": "replanner",
+    "detail": "issue 'application-passwords-and-attachments' (Implement Application Passwords and Attachment Operations) was dropped by a replan while pending; criteria not carried: Authorized clients can create, list, revoke, and authenticate with application passwords using the established API behavior.; Application passwords are not stored or returned in plaintext after creation.; Attachment operations support the established request and response formats and reject unauthorized access.; Attachment input is validated and failures do not leave partial or orphaned data.; A runnable check covers password lifecycle, authentication, and authorized and unauthorized attachment operations.",
+    "justification": "the advisor escalated: the plan itself is wrong for this work",
+    "blocks_delivery": true,
+    "created_at": 1797579305.053788
+   }
+  },
+  {
+   "id": "debt::missing_functionality::bba8a35566259882",
+   "kind": "debt",
+   "label": "high: advisor chose ESCALATE after the build could not be made green",
+   "data": {
+    "type": "missing_functionality",
+    "severity": "high",
+    "source": "Phase5_Review",
+    "detail": "advisor chose ESCALATE after the build could not be made green",
+    "justification": "The build still permits administrator impersonation and unauthorized access to private content, and the same critical security blockers have persisted through multiple review rounds. Do not accept these as debt; require a security-focused remediation and review before proceeding.",
+    "blocks_delivery": true,
+    "created_at": 1797587516.902548
+   }
+  },
+  {
+   "id": "debt::missing_functionality::bc4d20dc2f08a65a",
+   "kind": "debt",
+   "label": "high: issue 'fastapi-postgresql-foundation' (FastAPI, PostgreSQL, Authentication, and Core API Foundation) was dropped by a re",
+   "data": {
+    "type": "missing_functionality",
+    "severity": "high",
+    "source": "replanner",
+    "detail": "issue 'fastapi-postgresql-foundation' (FastAPI, PostgreSQL, Authentication, and Core API Foundation) was dropped by a replan while failed; criteria not carried: The repository builds and its full test suite passes on Python 3.11 with FastAPI and PostgreSQL as the sole database.; Database access uses SQLAlchemy with psycopg or asyncpg and parameterized queries.; The service exposes /health and the specified core entity route families under /wp-json/wp/v2/.; JWT Bearer authentication and role-based access control replace WordPress cookie/nonce authentication.; Legacy PHP and JavaScript code that prevents the target stack from compiling or running is removed or replaced in this epic.",
+    "justification": "the advisor escalated: the plan itself is wrong for this work",
+    "blocks_delivery": true,
+    "created_at": 1797578975.8147047
+   }
+  },
+  {
+   "id": "debt::missing_functionality::ef9c68ab695fe686",
+   "kind": "debt",
+   "label": "high: issue 'widgets-customizer-ai-client' (Implement Widgets, Customizer Header Images, and AI Client Providers) was dropped ",
+   "data": {
+    "type": "missing_functionality",
+    "severity": "high",
+    "source": "replanner",
+    "detail": "issue 'widgets-customizer-ai-client' (Implement Widgets, Customizer Header Images, and AI Client Providers) was dropped by a replan while pending; criteria not carried: Widget operations preserve the established API request and response behavior.; Customizer header-image operations validate inputs and enforce authorization.; AI client provider operations preserve established API behavior and do not expose provider credentials in responses or logs.; A runnable check covers the widget, header-image, and AI provider API behaviors, including relevant invalid or unauthorized requests.",
+    "justification": "the advisor escalated: the plan itself is wrong for this work",
+    "blocks_delivery": true,
+    "created_at": 1797579305.1227033
+   }
+  },
+  {
+   "id": "debt::missing_functionality::fdcccea605601723",
+   "kind": "debt",
+   "label": "high: advisor chose ESCALATE after the build could not be made green",
+   "data": {
+    "type": "missing_functionality",
+    "severity": "high",
+    "source": "customizer-header-images",
+    "detail": "advisor chose ESCALATE after the build could not be made green",
+    "justification": "The build is blocked by a sandbox filesystem permission failure before installation, and the proposed edits also target text that is absent from the current files. This requires environment remediation and a fresh inspection of the repository rather than another retry.",
+    "blocks_delivery": true,
+    "created_at": 1797588880.2159386
+   }
+  },
+  {
+   "id": "debt::unmet_criterion::02ad700d03533ade",
+   "kind": "debt",
+   "label": "high: the advisor's reply did not parse (Expecting property name enclosed in double quotes: line 1 column 2 (char 1))",
+   "data": {
+    "type": "unmet_criterion",
+    "severity": "high",
+    "source": "widgets-api",
+    "detail": "the advisor's reply did not parse (Expecting property name enclosed in double quotes: line 1 column 2 (char 1))",
+    "justification": "the advisor's reply did not parse (Expecting property name enclosed in double quotes: line 1 column 2 (char 1))",
+    "blocks_delivery": true,
+    "created_at": 1797579676.0157678
+   }
+  },
+  {
+   "id": "debt::unmet_criterion::16fd1c37fa49b1cc",
+   "kind": "debt",
+   "label": "high: the advisor's reply did not parse (Expecting property name enclosed in double quotes: line 1 column 2 (char 1))",
+   "data": {
+    "type": "unmet_criterion",
+    "severity": "high",
+    "source": "postgres-core-schema",
+    "detail": "the advisor's reply did not parse (Expecting property name enclosed in double quotes: line 1 column 2 (char 1))",
+    "justification": "the advisor's reply did not parse (Expecting property name enclosed in double quotes: line 1 column 2 (char 1))",
+    "blocks_delivery": true,
+    "created_at": 1797579423.400466
+   }
+  },
+  {
+   "id": "debt::unmet_criterion::2a193829d2c63a6b",
+   "kind": "debt",
+   "label": "high: the advisor's reply did not parse (Expecting property name enclosed in double quotes: line 1 column 2 (char 1))",
+   "data": {
+    "type": "unmet_criterion",
+    "severity": "high",
+    "source": "fastapi-runtime-and-authentication",
+    "detail": "the advisor's reply did not parse (Expecting property name enclosed in double quotes: line 1 column 2 (char 1))",
+    "justification": "the advisor's reply did not parse (Expecting property name enclosed in double quotes: line 1 column 2 (char 1))",
+    "blocks_delivery": true,
+    "created_at": 1797579469.3429842
+   }
+  },
+  {
+   "id": "debt::unmet_criterion::38385d62825dfab1",
+   "kind": "debt",
+   "label": "high: the advisor's reply did not parse (Expecting property name enclosed in double quotes: line 1 column 2 (char 1))",
+   "data": {
+    "type": "unmet_criterion",
+    "severity": "high",
+    "source": "block-directory-api",
+    "detail": "the advisor's reply did not parse (Expecting property name enclosed in double quotes: line 1 column 2 (char 1))",
+    "justification": "the advisor's reply did not parse (Expecting property name enclosed in double quotes: line 1 column 2 (char 1))",
+    "blocks_delivery": true,
+    "created_at": 1797579660.3586316
+   }
+  },
+  {
+   "id": "debt::unmet_criterion::405d0247e54a8c18",
+   "kind": "debt",
+   "label": "high: the advisor's reply did not parse (Expecting property name enclosed in double quotes: line 1 column 2 (char 1))",
+   "data": {
+    "type": "unmet_criterion",
+    "severity": "high",
+    "source": "attachment-operations",
+    "detail": "the advisor's reply did not parse (Expecting property name enclosed in double quotes: line 1 column 2 (char 1))",
+    "justification": "the advisor's reply did not parse (Expecting property name enclosed in double quotes: line 1 column 2 (char 1))",
+    "blocks_delivery": true,
+    "created_at": 1797579598.474502
+   }
+  },
+  {
+   "id": "debt::unmet_criterion::41e4eda08b50a3f0",
+   "kind": "debt",
+   "label": "high: the advisor's reply did not parse (Expecting property name enclosed in double quotes: line 1 column 2 (char 1))",
+   "data": {
+    "type": "unmet_criterion",
+    "severity": "high",
+    "source": "customizer-header-images",
+    "detail": "the advisor's reply did not parse (Expecting property name enclosed in double quotes: line 1 column 2 (char 1))",
+    "justification": "the advisor's reply did not parse (Expecting property name enclosed in double quotes: line 1 column 2 (char 1))",
+    "blocks_delivery": true,
+    "created_at": 1797579704.791641
+   }
+  },
+  {
+   "id": "debt::unmet_criterion::4f1020dbcb5cf3a3",
+   "kind": "debt",
+   "label": "high: the advisor's reply did not parse (Expecting property name enclosed in double quotes: line 1 column 2 (char 1))",
+   "data": {
+    "type": "unmet_criterion",
+    "severity": "high",
+    "source": "application-passwords",
+    "detail": "the advisor's reply did not parse (Expecting property name enclosed in double quotes: line 1 column 2 (char 1))",
+    "justification": "the advisor's reply did not parse (Expecting property name enclosed in double quotes: line 1 column 2 (char 1))",
+    "blocks_delivery": true,
+    "created_at": 1797579583.1181664
+   }
+  },
+  {
+   "id": "debt::unmet_criterion::85e913b42e3bf460",
+   "kind": "debt",
+   "label": "high: The blocking findings are concrete, fixable security defects, not a reason to accept debt or change the plan. Use a secu",
+   "data": {
+    "type": "unmet_criterion",
+    "severity": "high",
+    "source": "Phase5_Review",
+    "detail": "The blocking findings are concrete, fixable security defects, not a reason to accept debt or change the plan. Use a security-first remediation pass that removes public privilege escalation and private-content exposure before addressing advisory review comments.",
+    "justification": "The blocking findings are concrete, fixable security defects, not a reason to accept debt or change the plan. Use a security-first remediation pass that removes public privilege escalation and private-content exposure before addressing advisory review comments.",
+    "blocks_delivery": true,
+    "created_at": 1797587293.2989237
+   }
+  },
+  {
+   "id": "debt::unmet_criterion::8ed726643abef97c",
+   "kind": "debt",
+   "label": "high: the advisor's reply did not parse (Expecting property name enclosed in double quotes: line 1 column 2 (char 1))",
+   "data": {
+    "type": "unmet_criterion",
+    "severity": "high",
+    "source": "postgres-connection-and-config",
+    "detail": "the advisor's reply did not parse (Expecting property name enclosed in double quotes: line 1 column 2 (char 1))",
+    "justification": "the advisor's reply did not parse (Expecting property name enclosed in double quotes: line 1 column 2 (char 1))",
+    "blocks_delivery": true,
+    "created_at": 1797579380.3856282
+   }
+  },
+  {
+   "id": "debt::unmet_criterion::a97682789b0837b3",
+   "kind": "debt",
+   "label": "high: the advisor's reply did not parse (Expecting property name enclosed in double quotes: line 1 column 2 (char 1))",
+   "data": {
+    "type": "unmet_criterion",
+    "severity": "high",
+    "source": "abilities-rest-api",
+    "detail": "the advisor's reply did not parse (Expecting property name enclosed in double quotes: line 1 column 2 (char 1))",
+    "justification": "the advisor's reply did not parse (Expecting property name enclosed in double quotes: line 1 column 2 (char 1))",
+    "blocks_delivery": true,
+    "created_at": 1797579484.7674172
+   }
+  },
+  {
+   "id": "debt::unmet_criterion::ab08c6e9abac9216",
+   "kind": "debt",
+   "label": "high: The blocking findings are concrete security defects, not a reason to abandon the plan: administrator creation and privat",
+   "data": {
+    "type": "unmet_criterion",
+    "severity": "high",
+    "source": "Phase5_Review",
+    "detail": "The blocking findings are concrete security defects, not a reason to abandon the plan: administrator creation and private-content exposure must be closed before approval. Replace hardcoded secrets and credentials with fail-closed deployment configuration, enforce authorization at the route boundary, and address the review\u2019s test and migration issues in the same focused pass.",
+    "justification": "The blocking findings are concrete security defects, not a reason to abandon the plan: administrator creation and private-content exposure must be closed before approval. Replace hardcoded secrets and credentials with fail-closed deployment configuration, enforce authorization at the route boundary, and address the review\u2019s test and migration issues in the same focused pass.",
+    "blocks_delivery": true,
+    "created_at": 1797587248.2973986
+   }
+  },
+  {
+   "id": "debt::unmet_criterion::b80af7e4307f12b2",
+   "kind": "debt",
+   "label": "high: the advisor's reply did not parse (Expecting property name enclosed in double quotes: line 1 column 2 (char 1))",
+   "data": {
+    "type": "unmet_criterion",
+    "severity": "high",
+    "source": "autosaves-api",
+    "detail": "the advisor's reply did not parse (Expecting property name enclosed in double quotes: line 1 column 2 (char 1))",
+    "justification": "the advisor's reply did not parse (Expecting property name enclosed in double quotes: line 1 column 2 (char 1))",
+    "blocks_delivery": true,
+    "created_at": 1797579626.5624883
+   }
+  },
+  {
+   "id": "debt::unmet_criterion::d7b49487dd7bddef",
+   "kind": "debt",
+   "label": "high: the advisor's reply did not parse (Expecting property name enclosed in double quotes: line 1 column 2 (char 1))",
+   "data": {
+    "type": "unmet_criterion",
+    "severity": "high",
+    "source": "ai-client-providers",
+    "detail": "the advisor's reply did not parse (Expecting property name enclosed in double quotes: line 1 column 2 (char 1))",
+    "justification": "the advisor's reply did not parse (Expecting property name enclosed in double quotes: line 1 column 2 (char 1))",
+    "blocks_delivery": true,
+    "created_at": 1797579536.8536384
+   }
+  },
+  {
+   "id": "design:context",
+   "kind": "design",
+   "label": "context_template",
+   "data": {}
+  },
+  {
+   "id": "design:integration",
+   "kind": "design",
+   "label": "integration_config",
+   "data": {}
+  },
+  {
+   "id": "design:prd",
+   "kind": "design",
+   "label": "requirements_artifact",
+   "data": {}
+  },
+  {
+   "id": "file:alembic.ini",
+   "kind": "file",
+   "label": "alembic.ini",
+   "data": {}
+  },
+  {
+   "id": "file:api/customizer/header_images.py",
+   "kind": "file",
+   "label": "api/customizer/header_images.py",
+   "data": {}
+  },
+  {
+   "id": "file:app/__init__.py",
+   "kind": "file",
+   "label": "app/__init__.py",
+   "data": {}
+  },
+  {
+   "id": "file:app/auth.py",
+   "kind": "file",
+   "label": "app/auth.py",
+   "data": {}
+  },
+  {
+   "id": "file:app/customizer/header_images.py",
+   "kind": "file",
+   "label": "app/customizer/header_images.py",
+   "data": {}
+  },
+  {
+   "id": "file:app/db.py",
+   "kind": "file",
+   "label": "app/db.py",
+   "data": {}
+  },
+  {
+   "id": "file:app/main.py",
+   "kind": "file",
+   "label": "app/main.py",
+   "data": {}
+  },
+  {
+   "id": "file:app/models.py",
+   "kind": "file",
+   "label": "app/models.py",
+   "data": {}
+  },
+  {
+   "id": "file:migrations/001_initial.sql",
+   "kind": "file",
+   "label": "migrations/001_initial.sql",
+   "data": {}
+  },
+  {
+   "id": "file:migrations/env.py",
+   "kind": "file",
+   "label": "migrations/env.py",
+   "data": {}
+  },
+  {
+   "id": "file:migrations/script.py.mako",
+   "kind": "file",
+   "label": "migrations/script.py.mako",
+   "data": {}
+  },
+  {
+   "id": "file:migrations/versions/0001_initial.py",
+   "kind": "file",
+   "label": "migrations/versions/0001_initial.py",
+   "data": {}
+  },
+  {
+   "id": "file:requirements.txt",
+   "kind": "file",
+   "label": "requirements.txt",
+   "data": {}
+  },
+  {
+   "id": "file:wiremock/mappings/database-query.json",
+   "kind": "file",
+   "label": "wiremock/mappings/database-query.json",
+   "data": {}
+  },
+  {
+   "id": "issue::abilities-rest-api",
+   "kind": "issue",
+   "label": "Implement the Abilities REST API",
+   "data": {
+    "name": "abilities-rest-api",
+    "title": "Implement the Abilities REST API",
+    "description": "Implement the abilities endpoints against the established runtime and persistence layer. Keep route behavior and payloads compatible with the expected public API; do not add an ability framework or general-purpose abstraction beyond what these endpoints require.",
+    "acceptance_criteria": [
+     "The abilities REST endpoints return the expected status codes and response shapes.",
+     "Requests are authenticated and authorization failures are handled without exposing protected data.",
+     "Ability data is read from the established persistence layer using parameterised queries.",
+     "A runnable check covers successful retrieval, missing resources, and denied access."
+    ],
+    "depends_on": [
+     "fastapi-runtime-and-authentication"
+    ],
+    "provides": [],
+    "files_to_create": [],
+    "files_to_modify": [],
+    "focus_paths": [
+     "api/abilities/",
+     "app/",
+     "tests/"
+    ],
+    "needs_deeper_qa": true,
+    "risk_rationale": "",
+    "status": "failed",
+    "level": 3,
+    "build_attempts": 3,
+    "build_status": "failed"
+   }
+  },
+  {
+   "id": "issue::ai-client-providers",
+   "kind": "issue",
+   "label": "Implement AI Client Provider Compatibility",
+   "data": {
+    "name": "ai-client-providers",
+    "title": "Implement AI Client Provider Compatibility",
+    "description": "Implement only the provider selection and client behavior required by the existing public API. Reuse installed dependencies and existing configuration; do not add provider abstractions or new dependencies without a concrete requirement. Validate provider inputs and avoid logging credentials or sensitive prompts.",
+    "acceptance_criteria": [
+     "Supported AI client providers can be selected through the expected configuration and API behavior.",
+     "Unsupported or invalid provider configuration fails clearly without exposing credentials.",
+     "Provider requests and failures preserve the expected public response behavior.",
+     "A runnable check covers provider selection, invalid configuration, and a handled provider failure."
+    ],
+    "depends_on": [
+     "fastapi-runtime-and-authentication"
+    ],
+    "provides": [],
+    "files_to_create": [],
+    "files_to_modify": [],
+    "focus_paths": [
+     "ai/",
+     "config/",
+     "tests/"
+    ],
+    "needs_deeper_qa": true,
+    "risk_rationale": "",
+    "status": "failed",
+    "level": 3,
+    "build_attempts": 3,
+    "build_status": "failed"
+   }
+  },
+  {
+   "id": "issue::application-passwords",
+   "kind": "issue",
+   "label": "Implement Application Password Operations",
+   "data": {
+    "name": "application-passwords",
+    "title": "Implement Application Password Operations",
+    "description": "Add application-password operations using the existing authentication and persistence mechanisms. Store credentials in a form that cannot be recovered from the database, validate inputs at the API boundary, and preserve the expected public API behavior.",
+    "acceptance_criteria": [
+     "Supported application-password operations return the expected status codes and response shapes.",
+     "Application passwords are never stored or returned in recoverable plaintext after creation.",
+     "Requests enforce the required authentication and authorization checks.",
+     "Invalid input and attempts to access another user's credentials are rejected safely.",
+     "A runnable check covers creation, authentication or validation, and unauthorized access."
+    ],
+    "depends_on": [
+     "fastapi-runtime-and-authentication"
+    ],
+    "provides": [],
+    "files_to_create": [],
+    "files_to_modify": [],
+    "focus_paths": [
+     "api/application_passwords/",
+     "auth/",
+     "database/",
+     "tests/"
+    ],
+    "needs_deeper_qa": true,
+    "risk_rationale": "",
+    "status": "failed",
+    "level": 3,
+    "build_attempts": 3,
+    "build_status": "failed"
+   }
+  },
+  {
+   "id": "issue::application-passwords-and-attachments",
+   "kind": "issue",
+   "label": "Implement Application Passwords and Attachment Operations",
+   "data": {
+    "name": "application-passwords-and-attachments",
+    "title": "Implement Application Passwords and Attachment Operations",
+    "description": "Implement application-password management and attachment operations as separate resource behaviors on the new API runtime. Store and verify credentials securely, preserve existing public API signatures, and constrain attachment access to authorized users.",
+    "acceptance_criteria": [
+     "Authorized clients can create, list, revoke, and authenticate with application passwords using the established API behavior.",
+     "Application passwords are not stored or returned in plaintext after creation.",
+     "Attachment operations support the established request and response formats and reject unauthorized access.",
+     "Attachment input is validated and failures do not leave partial or orphaned data.",
+     "A runnable check covers password lifecycle, authentication, and authorized and unauthorized attachment operations."
+    ],
+    "depends_on": [
+     "fastapi-runtime-and-authentication",
+     "postgresql-runtime-and-schema"
+    ],
+    "provides": [],
+    "files_to_create": [],
+    "files_to_modify": [],
+    "focus_paths": [
+     "app/application_passwords/",
+     "app/attachments/",
+     "app/api/",
+     "tests/"
+    ],
+    "needs_deeper_qa": true,
+    "risk_rationale": "",
+    "status": "pending",
+    "level": 2,
+    "superseded": true
+   }
+  },
+  {
+   "id": "issue::attachment-operations",
+   "kind": "issue",
+   "label": "Implement Attachment Operations",
+   "data": {
+    "name": "attachment-operations",
+    "title": "Implement Attachment Operations",
+    "description": "Implement the required attachment API operations using the repository's existing storage approach. Validate uploaded content and metadata at the trust boundary, enforce ownership and authorization, and avoid introducing a new storage service unless the existing implementation cannot support the required behavior.",
+    "acceptance_criteria": [
+     "Supported attachment operations return the expected status codes and response shapes.",
+     "Attachment input and metadata are validated before persistence.",
+     "Only authorized callers can access or modify protected attachments.",
+     "Database queries use parameterised statements and failed operations do not leave partial records or files.",
+     "A runnable check covers a valid operation, invalid input, and denied access."
+    ],
+    "depends_on": [
+     "fastapi-runtime-and-authentication",
+     "postgres-core-schema"
+    ],
+    "provides": [],
+    "files_to_create": [],
+    "files_to_modify": [],
+    "focus_paths": [
+     "api/attachments/",
+     "storage/",
+     "database/",
+     "tests/"
+    ],
+    "needs_deeper_qa": true,
+    "risk_rationale": "",
+    "status": "failed",
+    "level": 3,
+    "build_attempts": 3,
+    "build_status": "failed"
+   }
+  },
+  {
+   "id": "issue::autosaves-and-block-directory",
+   "kind": "issue",
+   "label": "Implement Autosaves and Block Directory",
+   "data": {
+    "name": "autosaves-and-block-directory",
+    "title": "Implement Autosaves and Block Directory",
+    "description": "Implement autosave and block-directory endpoints on the new API runtime, retaining established API behavior and ensuring autosave reads and writes are scoped to authorized users and resources.",
+    "acceptance_criteria": [
+     "Clients can create and retrieve autosaves using the established request and response formats.",
+     "Autosave operations validate input and enforce resource ownership or authorization.",
+     "Clients can retrieve the block directory using the established API behavior.",
+     "A runnable check covers autosave creation, retrieval, authorization, and block-directory responses."
+    ],
+    "depends_on": [
+     "fastapi-runtime-and-authentication",
+     "postgresql-runtime-and-schema"
+    ],
+    "provides": [],
+    "files_to_create": [],
+    "files_to_modify": [],
+    "focus_paths": [
+     "app/autosaves/",
+     "app/blocks/",
+     "app/api/",
+     "tests/"
+    ],
+    "needs_deeper_qa": true,
+    "risk_rationale": "",
+    "status": "pending",
+    "level": 2,
+    "superseded": true
+   }
+  },
+  {
+   "id": "issue::autosaves-api",
+   "kind": "issue",
+   "label": "Implement Autosave Operations",
+   "data": {
+    "name": "autosaves-api",
+    "title": "Implement Autosave Operations",
+    "description": "Implement autosave operations as a focused API slice. Preserve the expected payload and response behavior, validate ownership and input, and use the core schema rather than adding a generic revision system.",
+    "acceptance_criteria": [
+     "Supported autosave operations return the expected status codes and response shapes.",
+     "Autosaves are scoped to the correct user and resource, and unauthorized access is rejected.",
+     "Input is validated and persistence uses parameterised queries.",
+     "A runnable check covers creating or updating an autosave, retrieving it, and denied access."
+    ],
+    "depends_on": [
+     "fastapi-runtime-and-authentication",
+     "postgres-core-schema"
+    ],
+    "provides": [],
+    "files_to_create": [],
+    "files_to_modify": [],
+    "focus_paths": [
+     "api/autosaves/",
+     "database/",
+     "tests/"
+    ],
+    "needs_deeper_qa": true,
+    "risk_rationale": "",
+    "status": "failed",
+    "level": 3,
+    "build_attempts": 3,
+    "build_status": "failed"
+   }
+  },
+  {
+   "id": "issue::block-directory-api",
+   "kind": "issue",
+   "label": "Implement the Block Directory API",
+   "data": {
+    "name": "block-directory-api",
+    "title": "Implement the Block Directory API",
+    "description": "Implement the block-directory endpoints and expected filtering behavior. Use existing data sources and framework facilities; do not create a separate indexing or caching subsystem for this work.",
+    "acceptance_criteria": [
+     "Block-directory endpoints return the expected status codes and response shapes.",
+     "Supported filters are validated and produce the expected results.",
+     "Queries use parameterised statements and handle empty results consistently.",
+     "A runnable check covers filtered results, empty results, and invalid filters."
+    ],
+    "depends_on": [
+     "fastapi-runtime-and-authentication"
+    ],
+    "provides": [],
+    "files_to_create": [],
+    "files_to_modify": [],
+    "focus_paths": [
+     "api/block_directory/",
+     "tests/"
+    ],
+    "needs_deeper_qa": false,
+    "risk_rationale": "",
+    "status": "failed",
+    "level": 3,
+    "build_attempts": 3,
+    "build_status": "failed"
+   }
+  },
+  {
+   "id": "issue::customizer-header-images",
+   "kind": "issue",
+   "label": "Implement Customizer Header Image Operations",
+   "data": {
+    "name": "customizer-header-images",
+    "title": "Implement Customizer Header Image Operations",
+    "description": "Implement the required customizer header-image behavior using the existing attachment and storage paths. Reuse attachment validation and authorization instead of creating a parallel upload mechanism.",
+    "acceptance_criteria": [
+     "Supported customizer header-image operations return the expected status codes and response shapes.",
+     "Header-image references are validated and authorized using the existing attachment rules.",
+     "Invalid or inaccessible images are rejected without changing persisted settings.",
+     "A runnable check covers a valid reference, an invalid reference, and denied access."
+    ],
+    "depends_on": [
+     "attachment-operations"
+    ],
+    "provides": [],
+    "files_to_create": [],
+    "files_to_modify": [],
+    "focus_paths": [
+     "api/customizer/",
+     "api/attachments/",
+     "tests/"
+    ],
+    "needs_deeper_qa": true,
+    "risk_rationale": "",
+    "status": "failed",
+    "level": 4,
+    "build_attempts": 3,
+    "build_status": "failed"
+   }
+  },
+  {
+   "id": "issue::fastapi-postgresql-foundation",
+   "kind": "issue",
+   "label": "FastAPI, PostgreSQL, Authentication, and Core API Foundation",
+   "data": {
+    "name": "fastapi-postgresql-foundation",
+    "title": "FastAPI, PostgreSQL, Authentication, and Core API Foundation",
+    "description": "",
+    "acceptance_criteria": [
+     "The repository builds and its full test suite passes on Python 3.11 with FastAPI and PostgreSQL as the sole database.",
+     "Database access uses SQLAlchemy with psycopg or asyncpg and parameterized queries.",
+     "The service exposes /health and the specified core entity route families under /wp-json/wp/v2/.",
+     "JWT Bearer authentication and role-based access control replace WordPress cookie/nonce authentication.",
+     "Legacy PHP and JavaScript code that prevents the target stack from compiling or running is removed or replaced in this epic."
+    ],
+    "depends_on": [],
+    "provides": [],
+    "files_to_create": [],
+    "files_to_modify": [],
+    "focus_paths": [],
+    "needs_deeper_qa": true,
+    "risk_rationale": "This establishes externally visible routing, authentication, and database behavior, and is the prerequisite for every migration epic.",
+    "status": "failed",
+    "level": 0,
+    "build_attempts": 3,
+    "build_status": "failed",
+    "superseded": true
+   }
+  },
+  {
+   "id": "issue::fastapi-runtime-and-authentication",
+   "kind": "issue",
+   "label": "Add FastAPI Runtime and Authentication Compatibility",
+   "data": {
+    "name": "fastapi-runtime-and-authentication",
+    "title": "Add FastAPI Runtime and Authentication Compatibility",
+    "description": "Establish the FastAPI application entry point and preserve the expected public request and response behavior. Implement only the authentication compatibility needed by the remaining API work, using the configured persistence layer and keeping credentials out of logs and responses.",
+    "acceptance_criteria": [
+     "The FastAPI application starts and exposes the expected API routes.",
+     "Authentication accepts the supported credentials and rejects invalid or missing credentials with the expected status and response shape.",
+     "Public API signatures and existing response conventions remain stable.",
+     "Authentication failures do not disclose secrets or sensitive account data.",
+     "A runnable check covers application startup and both accepted and rejected authentication."
+    ],
+    "depends_on": [
+     "postgres-core-schema"
+    ],
+    "provides": [],
+    "files_to_create": [],
+    "files_to_modify": [],
+    "focus_paths": [
+     "app/",
+     "api/",
+     "auth/",
+     "tests/"
+    ],
+    "needs_deeper_qa": true,
+    "risk_rationale": "",
+    "status": "failed",
+    "level": 2,
+    "build_attempts": 3,
+    "build_status": "failed"
+   }
+  },
+  {
+   "id": "issue::postgres-connection-and-config",
+   "kind": "issue",
+   "label": "Add PostgreSQL Connection Configuration",
+   "data": {
+    "name": "postgres-connection-and-config",
+    "title": "Add PostgreSQL Connection Configuration",
+    "description": "Replace the failed all-in-one persistence setup with a minimal PostgreSQL connection path. Read connection settings from the existing configuration mechanism, validate required values, and provide a small check that proves the application can connect and report connection failures without exposing credentials. Do not introduce a new database abstraction or dependency.",
+    "acceptance_criteria": [
+     "The application can establish a PostgreSQL connection using configured connection settings.",
+     "Missing or invalid connection settings produce a clear startup or health-check failure without leaking secrets.",
+     "All SQL statements use parameterised queries.",
+     "A runnable check verifies successful connection handling and a connection failure case."
+    ],
+    "depends_on": [],
+    "provides": [],
+    "files_to_create": [],
+    "files_to_modify": [],
+    "focus_paths": [
+     "config/",
+     "database/",
+     "tests/"
+    ],
+    "needs_deeper_qa": true,
+    "risk_rationale": "",
+    "status": "failed",
+    "level": 0,
+    "build_attempts": 3,
+    "build_status": "failed"
+   }
+  },
+  {
+   "id": "issue::postgres-core-schema",
+   "kind": "issue",
+   "label": "Create the Minimum PostgreSQL Core Schema",
+   "data": {
+    "name": "postgres-core-schema",
+    "title": "Create the Minimum PostgreSQL Core Schema",
+    "description": "Add only the tables and constraints required by the API work that follows, using the repository's existing migration mechanism if present. Keep schema changes separate from connection setup; avoid speculative tables and application-side checks where database constraints suffice.",
+    "acceptance_criteria": [
+     "The required core tables can be created on a clean PostgreSQL database.",
+     "Schema changes are repeatable and can be applied without losing existing data.",
+     "Database constraints enforce required uniqueness and referential integrity.",
+     "All SQL statements use parameterised queries."
+    ],
+    "depends_on": [
+     "postgres-connection-and-config"
+    ],
+    "provides": [],
+    "files_to_create": [],
+    "files_to_modify": [],
+    "focus_paths": [
+     "database/",
+     "migrations/",
+     "tests/"
+    ],
+    "needs_deeper_qa": true,
+    "risk_rationale": "",
+    "status": "failed",
+    "level": 1,
+    "build_attempts": 3,
+    "build_status": "failed"
+   }
+  },
+  {
+   "id": "issue::postgresql-runtime-and-schema",
+   "kind": "issue",
+   "label": "Establish PostgreSQL Runtime and Persistence",
+   "data": {
+    "name": "postgresql-runtime-and-schema",
+    "title": "Establish PostgreSQL Runtime and Persistence",
+    "description": "Replace the failed all-in-one foundation with a minimal PostgreSQL runtime and persistence layer for the migrated API. Keep existing public API signatures stable and use parameterized queries for all database access.",
+    "acceptance_criteria": [
+     "The service can connect to PostgreSQL using the existing project configuration conventions.",
+     "Required schema changes are applied through the project's existing migration mechanism.",
+     "Database access uses parameterized queries and does not interpolate untrusted values into SQL.",
+     "A runnable check verifies the persistence path against PostgreSQL."
+    ],
+    "depends_on": [],
+    "provides": [],
+    "files_to_create": [],
+    "files_to_modify": [],
+    "focus_paths": [
+     "app/db/",
+     "migrations/",
+     "tests/"
+    ],
+    "needs_deeper_qa": true,
+    "risk_rationale": "",
+    "status": "failed",
+    "level": 0,
+    "build_attempts": 3,
+    "build_status": "failed",
+    "superseded": true
+   }
+  },
+  {
+   "id": "issue::widgets-api",
+   "kind": "issue",
+   "label": "Implement Widget Operations",
+   "data": {
+    "name": "widgets-api",
+    "title": "Implement Widget Operations",
+    "description": "Implement the required widget endpoints using the established API conventions and persistence. Keep this limited to the operations required by the public API rather than introducing a broader widget framework.",
+    "acceptance_criteria": [
+     "Supported widget operations return the expected status codes and response shapes.",
+     "Authentication and authorization are enforced for protected operations.",
+     "Input is validated and persistence uses parameterised queries.",
+     "A runnable check covers a successful operation, invalid input, and denied access."
+    ],
+    "depends_on": [
+     "fastapi-runtime-and-authentication",
+     "postgres-core-schema"
+    ],
+    "provides": [],
+    "files_to_create": [],
+    "files_to_modify": [],
+    "focus_paths": [
+     "api/widgets/",
+     "database/",
+     "tests/"
+    ],
+    "needs_deeper_qa": true,
+    "risk_rationale": "",
+    "status": "failed",
+    "level": 3,
+    "build_attempts": 3,
+    "build_status": "failed"
+   }
+  },
+  {
+   "id": "issue::widgets-customizer-ai-client",
+   "kind": "issue",
+   "label": "Implement Widgets, Customizer Header Images, and AI Client Providers",
+   "data": {
+    "name": "widgets-customizer-ai-client",
+    "title": "Implement Widgets, Customizer Header Images, and AI Client Providers",
+    "description": "Implement the remaining widget, Customizer header-image, and AI client provider API behavior. Keep the existing public API signatures stable, validate external input, and avoid adding provider abstractions beyond what the existing integrations require.",
+    "acceptance_criteria": [
+     "Widget operations preserve the established API request and response behavior.",
+     "Customizer header-image operations validate inputs and enforce authorization.",
+     "AI client provider operations preserve established API behavior and do not expose provider credentials in responses or logs.",
+     "A runnable check covers the widget, header-image, and AI provider API behaviors, including relevant invalid or unauthorized requests."
+    ],
+    "depends_on": [
+     "fastapi-runtime-and-authentication"
+    ],
+    "provides": [],
+    "files_to_create": [],
+    "files_to_modify": [],
+    "focus_paths": [
+     "app/widgets/",
+     "app/customizer/",
+     "app/ai/",
+     "app/api/",
+     "tests/"
+    ],
+    "needs_deeper_qa": true,
+    "risk_rationale": "",
+    "status": "pending",
+    "level": 2,
+    "superseded": true
+   }
+  },
+  {
+   "id": "qa:1",
+   "kind": "qa_run",
+   "label": "qa: error",
+   "data": {
+    "status": "error"
+   }
+  },
+  {
+   "id": "review:1",
+   "kind": "review_finding",
+   "label": "review: changes_requested",
+   "data": {
+    "status": "changes_requested"
+   }
+  },
+  {
+   "id": "test:tests/test_api.py",
+   "kind": "test",
+   "label": "tests/test_api.py",
+   "data": {}
+  },
+  {
+   "id": "test:tests/test_db.py",
+   "kind": "test",
+   "label": "tests/test_db.py",
+   "data": {}
+  },
+  {
+   "id": "test:tests/test_persistence.py",
+   "kind": "test",
+   "label": "tests/test_persistence.py",
+   "data": {}
+  }
+ ],
+ "edges": [
+  {
+   "src": "R1",
+   "dst": "J:R1",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 the shown widgets routes use the generic editor/administrator role dependency; there is no sidebar visibility or permissions_check logic."
+  },
+  {
+   "src": "R1",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: widgets, permission, passes, sidebar, permissions, check"
+  },
+  {
+   "src": "R10",
+   "dst": "J:R10",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 No model metadata lookup or provider-list cache implementation is shown."
+  },
+  {
+   "src": "R10",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: model, explicit"
+  },
+  {
+   "src": "R10",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: model, metadata, lookup, explicit, raises, unknown"
+  },
+  {
+   "src": "R10",
+   "dst": "file:app/db.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: model, metadata"
+  },
+  {
+   "src": "R10",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: model, metadata, explicit"
+  },
+  {
+   "src": "R10",
+   "dst": "file:migrations/env.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: model, metadata"
+  },
+  {
+   "src": "R10",
+   "dst": "test:tests/test_api.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: model, metadata"
+  },
+  {
+   "src": "R10",
+   "dst": "test:tests/test_db.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: model, metadata"
+  },
+  {
+   "src": "R11",
+   "dst": "J:R11",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 No provider configuration check based on listing model metadata is shown."
+  },
+  {
+   "src": "R11",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: counts, model"
+  },
+  {
+   "src": "R11",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: provider, configured, listing, model, metadata, succeeds"
+  },
+  {
+   "src": "R11",
+   "dst": "file:app/auth.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: configured, exception"
+  },
+  {
+   "src": "R11",
+   "dst": "file:app/customizer/header_images.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: model, exception"
+  },
+  {
+   "src": "R11",
+   "dst": "file:app/db.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: model, metadata"
+  },
+  {
+   "src": "R11",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: listing, model, metadata, exception"
+  },
+  {
+   "src": "R11",
+   "dst": "file:migrations/env.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: model, metadata"
+  },
+  {
+   "src": "R11",
+   "dst": "test:tests/test_api.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: model, metadata"
+  },
+  {
+   "src": "R11",
+   "dst": "test:tests/test_db.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: model, metadata"
+  },
+  {
+   "src": "R12",
+   "dst": "J:R12",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 No abilities or categories pagination implementation is shown."
+  },
+  {
+   "src": "R12",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: abilities, categories, pages, string"
+  },
+  {
+   "src": "R12",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: abilities, categories, pagination, pages, sends, string"
+  },
+  {
+   "src": "R12",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: categories, pages"
+  },
+  {
+   "src": "R13",
+   "dst": "J:R13",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 the shown category routes are generic entity routes with no slug validation or read-capability check."
+  },
+  {
+   "src": "R13",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: match, require"
+  },
+  {
+   "src": "R13",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: category, match, pattern, reads, require"
+  },
+  {
+   "src": "R14",
+   "dst": "J:R14",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 no abilities list or hidden-ability handling is shown."
+  },
+  {
+   "src": "R14",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: abilities, returns, found"
+  },
+  {
+   "src": "R14",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: abilities, forces, returns, ability, found, hidden"
+  },
+  {
+   "src": "R15",
+   "dst": "J:R15",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 no abilities schema is shown."
+  },
+  {
+   "src": "R15",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: abilities, schema, required"
+  },
+  {
+   "src": "R15",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: abilities, schema, readonly, description, required, capabilities"
+  },
+  {
+   "src": "R16",
+   "dst": "J:R16",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 no ability run route or method enforcement is shown."
+  },
+  {
+   "src": "R16",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: method, otherwise"
+  },
+  {
+   "src": "R16",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: ability, method, annotation, returning, invalid, otherwise"
+  },
+  {
+   "src": "R16",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: method, invalid"
+  },
+  {
+   "src": "R17",
+   "dst": "J:R17",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 No ability-run endpoint or validation for input location is shown."
+  },
+  {
+   "src": "R17",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: input, invalid"
+  },
+  {
+   "src": "R17",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: ability, input, wrong, location, invalid"
+  },
+  {
+   "src": "R17",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: input, invalid"
+  },
+  {
+   "src": "R18",
+   "dst": "J:R18",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 The shown endpoints use generic bearer authentication and role errors, with no ability-run error code."
+  },
+  {
+   "src": "R18",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: return, cannot"
+  },
+  {
+   "src": "R18",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: ability, permission, return, cannot, execute, logged"
+  },
+  {
+   "src": "R19",
+   "dst": "J:R19",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 No ability-run output-schema preparation is shown."
+  },
+  {
+   "src": "R19",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: empty, objects, schema"
+  },
+  {
+   "src": "R19",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: ability, results, empty, objects, output, schema"
+  },
+  {
+   "src": "R2",
+   "dst": "J:R2",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 the shown generic listing does not handle HEAD, filter by sidebar, or skip preparation errors."
+  },
+  {
+   "src": "R2",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: widgets, returns, empty"
+  },
+  {
+   "src": "R2",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: widgets, items, returns, empty, filters, sidebar"
+  },
+  {
+   "src": "R20",
+   "dst": "J:R20",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 No application-password routes, user_id handling, capability checks, UUID handling, or documented error codes are shown."
+  },
+  {
+   "src": "R20",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: application, password, routes"
+  },
+  {
+   "src": "R20",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: application, password, routes, accept, digits, check"
+  },
+  {
+   "src": "R20",
+   "dst": "file:app/auth.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: application, password, check"
+  },
+  {
+   "src": "R20",
+   "dst": "test:tests/test_api.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: routes, check"
+  },
+  {
+   "src": "R21",
+   "dst": "J:R21",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 No application-password creation route or response containing Location/new_password is shown."
+  },
+  {
+   "src": "R21",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: application, password, returns, header, response"
+  },
+  {
+   "src": "R21",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: creating, application, password, returns, location, header"
+  },
+  {
+   "src": "R21",
+   "dst": "file:app/auth.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: application, password, header"
+  },
+  {
+   "src": "R21",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: password, header, response"
+  },
+  {
+   "src": "R21",
+   "dst": "file:wiremock/mappings/database-query.json",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: application, header, response"
+  },
+  {
+   "src": "R21",
+   "dst": "test:tests/test_api.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: header, response"
+  },
+  {
+   "src": "R22",
+   "dst": "J:R22",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 No application-password deletion route or deletion-count response is shown."
+  },
+  {
+   "src": "R22",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: application, passwords, returns, count"
+  },
+  {
+   "src": "R22",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: application, passwords, returns, deleted, count"
+  },
+  {
+   "src": "R22",
+   "dst": "file:app/auth.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: application, passwords"
+  },
+  {
+   "src": "R23",
+   "dst": "J:R23",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 No attachment sideload implementation, request-time image-size validation, or _wp_sideloaded_file recording is shown."
+  },
+  {
+   "src": "R23",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: attachment, image, against, request"
+  },
+  {
+   "src": "R23",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: attachment, sideload, image, against, sizes, registered"
+  },
+  {
+   "src": "R23",
+   "dst": "file:api/customizer/header_images.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: attachment, image"
+  },
+  {
+   "src": "R23",
+   "dst": "file:app/customizer/header_images.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: attachment, image"
+  },
+  {
+   "src": "R23",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: attachment, image, request"
+  },
+  {
+   "src": "R23",
+   "dst": "test:tests/test_api.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: attachment, image"
+  },
+  {
+   "src": "R24",
+   "dst": "J:R24",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 No attachment finalize endpoint, sub_sizes validation, or limit of 100 is shown."
+  },
+  {
+   "src": "R24",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: attachment, fields"
+  },
+  {
+   "src": "R24",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: attachment, finalize, accepts, sizes, entry, fields"
+  },
+  {
+   "src": "R24",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: attachment, fields"
+  },
+  {
+   "src": "R25",
+   "dst": "J:R25",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 No attachment-specific create handler or URL validation returning rest_invalid_url is shown."
+  },
+  {
+   "src": "R25",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: attachment, returns"
+  },
+  {
+   "src": "R25",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: attachment, create, invalid, private, returns"
+  },
+  {
+   "src": "R25",
+   "dst": "file:app/auth.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: create, invalid"
+  },
+  {
+   "src": "R25",
+   "dst": "file:app/customizer/header_images.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: attachment, invalid"
+  },
+  {
+   "src": "R25",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: attachment, create, invalid"
+  },
+  {
+   "src": "R25",
+   "dst": "test:tests/test_api.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: attachment, create, invalid"
+  },
+  {
+   "src": "R26",
+   "dst": "J:R26",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 No autosave endpoint or logic for author, lock, draft, or revision handling is shown."
+  },
+  {
+   "src": "R26",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: autosave, author, draft"
+  },
+  {
+   "src": "R26",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: autosave, create, parent, directly, author, draft"
+  },
+  {
+   "src": "R26",
+   "dst": "file:app/auth.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: create, author"
+  },
+  {
+   "src": "R26",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: create, author, draft"
+  },
+  {
+   "src": "R26",
+   "dst": "file:app/models.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: create, draft"
+  },
+  {
+   "src": "R26",
+   "dst": "file:migrations/001_initial.sql",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: create, draft"
+  },
+  {
+   "src": "R26",
+   "dst": "test:tests/test_api.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: create, author"
+  },
+  {
+   "src": "R26",
+   "dst": "test:tests/test_persistence.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: create, draft"
+  },
+  {
+   "src": "R27",
+   "dst": "J:R27",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 No autosave revision model, comparison logic, or per-author overwrite behavior is shown."
+  },
+  {
+   "src": "R27",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: autosave, content, author"
+  },
+  {
+   "src": "R27",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: autosave, revisions, created, revisioned, differs, author"
+  },
+  {
+   "src": "R27",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: content, author"
+  },
+  {
+   "src": "R27",
+   "dst": "file:app/models.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: created, content"
+  },
+  {
+   "src": "R27",
+   "dst": "file:migrations/001_initial.sql",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: created, content"
+  },
+  {
+   "src": "R27",
+   "dst": "file:migrations/versions/0001_initial.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: created, content"
+  },
+  {
+   "src": "R27",
+   "dst": "test:tests/test_api.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: content, author"
+  },
+  {
+   "src": "R28",
+   "dst": "J:R28",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 No autosave routes or documented error responses are shown."
+  },
+  {
+   "src": "R28",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: autosave, return"
+  },
+  {
+   "src": "R28",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: autosave, reads, return, invalid"
+  },
+  {
+   "src": "R28",
+   "dst": "file:app/auth.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: return, invalid"
+  },
+  {
+   "src": "R28",
+   "dst": "file:app/customizer/header_images.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: return, invalid"
+  },
+  {
+   "src": "R28",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: return, invalid"
+  },
+  {
+   "src": "R29",
+   "dst": "J:R29",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 No evidence of block directory search or either capability check is shown."
+  },
+  {
+   "src": "R29",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: block, directory, search, install, plugins, activate"
+  },
+  {
+   "src": "R29",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: block, directory, search, requires, install, plugins"
+  },
+  {
+   "src": "R3",
+   "dst": "J:R3",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 generic retrieval and deletion only return a generic \u201cNot found\u201d for missing content and do not check sidebar membership."
+  },
+  {
+   "src": "R3",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: widgets, delete, return, widget, found"
+  },
+  {
+   "src": "R3",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: widgets, delete, return, widget, found, sidebar"
+  },
+  {
+   "src": "R3",
+   "dst": "file:app/customizer/header_images.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: return, found"
+  },
+  {
+   "src": "R3",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: widgets, delete, return, widget, found"
+  },
+  {
+   "src": "R30",
+   "dst": "J:R30",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 FastAPI and PostgreSQL configuration are shown, but no Tech Stack item replacement or Python 3.11 evidence is shown."
+  },
+  {
+   "src": "R30",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: python, postgresql"
+  },
+  {
+   "src": "R30",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: stack, javascript, python, fastapi, postgresql"
+  },
+  {
+   "src": "R31",
+   "dst": "J:R31",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 The evidence shows generic routes for eight entity kinds, not 81 ported PHP handlers."
+  },
+  {
+   "src": "R31",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: route, handlers, ported"
+  },
+  {
+   "src": "R31",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: routed, route, handlers, ported, fastapi, routing"
+  },
+  {
+   "src": "R31",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: route, fastapi"
+  },
+  {
+   "src": "R31",
+   "dst": "test:tests/test_api.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: route, fastapi"
+  },
+  {
+   "src": "R32",
+   "dst": "J:R32",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 SQLAlchemy queries appear parameterised, but unchanged public API signatures are not demonstrated."
+  },
+  {
+   "src": "R32",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: database, access"
+  },
+  {
+   "src": "R32",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: database, access, parameterised, queries, public, signatures"
+  },
+  {
+   "src": "R32",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: database, access, public"
+  },
+  {
+   "src": "R4",
+   "dst": "J:R4",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 generic creation returns content without sidebar assignment or context handling, and does not show save-error handling."
+  },
+  {
+   "src": "R4",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: widgets, context"
+  },
+  {
+   "src": "R4",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: widgets, create, responds, context, requested, sidebar"
+  },
+  {
+   "src": "R4",
+   "dst": "file:app/auth.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: create, context"
+  },
+  {
+   "src": "R4",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: widgets, create"
+  },
+  {
+   "src": "R5",
+   "dst": "J:R5",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 The widgets route is generic CRUD; no batch workaround, save-error handling, or conditional sidebar reassignment is shown."
+  },
+  {
+   "src": "R5",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: widgets, update, returns, error"
+  },
+  {
+   "src": "R5",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: widgets, update, batch, workaround, returns, error"
+  },
+  {
+   "src": "R5",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: widgets, update, error"
+  },
+  {
+   "src": "R6",
+   "dst": "J:R6",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 The delete route performs generic database deletion; none of the required widget behavior is shown."
+  },
+  {
+   "src": "R6",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: widgets, delete, response, widget"
+  },
+  {
+   "src": "R6",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: widgets, forced, delete, builds, response, first"
+  },
+  {
+   "src": "R6",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: widgets, delete, response, widget"
+  },
+  {
+   "src": "R7",
+   "dst": "J:R7",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 No ImageModel destroy implementation is shown; the Python helpers do not demonstrate destroy behavior."
+  },
+  {
+   "src": "R7",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: follow, dossier"
+  },
+  {
+   "src": "R7",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: imagemodel, destroy, shouldbecropped, dossier, rules"
+  },
+  {
+   "src": "R8",
+   "dst": "J:R8",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 initialize_choices shows protocol stripping, random-current handling, defaults, filename choice, and URL-match selection, but does not apply the supplied type to choices or otherwise establish the required type and data defaults."
+  },
+  {
+   "src": "R8",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: defaults, protocol"
+  },
+  {
+   "src": "R8",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: choicelist, initialize, applies, defaults, protocol, random"
+  },
+  {
+   "src": "R8",
+   "dst": "file:api/customizer/header_images.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: initialize, defaults, protocol, random, current"
+  },
+  {
+   "src": "R9",
+   "dst": "J:R9",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 Choices are sorted and duplicate attachment IDs are removed, but the random choice is appended and no handling of duplicate crops is shown."
+  },
+  {
+   "src": "R9",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: choicelist, newest, first, random, choice, removes"
+  },
+  {
+   "src": "R9",
+   "dst": "file:api/customizer/header_images.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: random, choice"
+  },
+  {
+   "src": "issue::attachment-operations",
+   "dst": "issue::customizer-header-images",
+   "kind": "depends_on",
+   "confidence": "declared",
+   "evidence": ""
+  },
+  {
+   "src": "issue::fastapi-postgresql-foundation",
+   "dst": "issue::abilities-rest-api",
+   "kind": "depends_on",
+   "confidence": "declared",
+   "evidence": ""
+  },
+  {
+   "src": "issue::fastapi-postgresql-foundation",
+   "dst": "issue::application-passwords-and-attachments",
+   "kind": "depends_on",
+   "confidence": "declared",
+   "evidence": ""
+  },
+  {
+   "src": "issue::fastapi-postgresql-foundation",
+   "dst": "issue::autosaves-and-block-directory",
+   "kind": "depends_on",
+   "confidence": "declared",
+   "evidence": ""
+  },
+  {
+   "src": "issue::fastapi-postgresql-foundation",
+   "dst": "issue::widgets-customizer-ai-client",
+   "kind": "depends_on",
+   "confidence": "declared",
+   "evidence": ""
+  },
+  {
+   "src": "issue::fastapi-runtime-and-authentication",
+   "dst": "issue::abilities-rest-api",
+   "kind": "depends_on",
+   "confidence": "declared",
+   "evidence": ""
+  },
+  {
+   "src": "issue::fastapi-runtime-and-authentication",
+   "dst": "issue::ai-client-providers",
+   "kind": "depends_on",
+   "confidence": "declared",
+   "evidence": ""
+  },
+  {
+   "src": "issue::fastapi-runtime-and-authentication",
+   "dst": "issue::application-passwords",
+   "kind": "depends_on",
+   "confidence": "declared",
+   "evidence": ""
+  },
+  {
+   "src": "issue::fastapi-runtime-and-authentication",
+   "dst": "issue::application-passwords-and-attachments",
+   "kind": "depends_on",
+   "confidence": "declared",
+   "evidence": ""
+  },
+  {
+   "src": "issue::fastapi-runtime-and-authentication",
+   "dst": "issue::attachment-operations",
+   "kind": "depends_on",
+   "confidence": "declared",
+   "evidence": ""
+  },
+  {
+   "src": "issue::fastapi-runtime-and-authentication",
+   "dst": "issue::autosaves-and-block-directory",
+   "kind": "depends_on",
+   "confidence": "declared",
+   "evidence": ""
+  },
+  {
+   "src": "issue::fastapi-runtime-and-authentication",
+   "dst": "issue::autosaves-api",
+   "kind": "depends_on",
+   "confidence": "declared",
+   "evidence": ""
+  },
+  {
+   "src": "issue::fastapi-runtime-and-authentication",
+   "dst": "issue::block-directory-api",
+   "kind": "depends_on",
+   "confidence": "declared",
+   "evidence": ""
+  },
+  {
+   "src": "issue::fastapi-runtime-and-authentication",
+   "dst": "issue::widgets-api",
+   "kind": "depends_on",
+   "confidence": "declared",
+   "evidence": ""
+  },
+  {
+   "src": "issue::fastapi-runtime-and-authentication",
+   "dst": "issue::widgets-customizer-ai-client",
+   "kind": "depends_on",
+   "confidence": "declared",
+   "evidence": ""
+  },
+  {
+   "src": "issue::postgres-connection-and-config",
+   "dst": "issue::postgres-core-schema",
+   "kind": "depends_on",
+   "confidence": "declared",
+   "evidence": ""
+  },
+  {
+   "src": "issue::postgres-core-schema",
+   "dst": "issue::attachment-operations",
+   "kind": "depends_on",
+   "confidence": "declared",
+   "evidence": ""
+  },
+  {
+   "src": "issue::postgres-core-schema",
+   "dst": "issue::autosaves-api",
+   "kind": "depends_on",
+   "confidence": "declared",
+   "evidence": ""
+  },
+  {
+   "src": "issue::postgres-core-schema",
+   "dst": "issue::fastapi-runtime-and-authentication",
+   "kind": "depends_on",
+   "confidence": "declared",
+   "evidence": ""
+  },
+  {
+   "src": "issue::postgres-core-schema",
+   "dst": "issue::widgets-api",
+   "kind": "depends_on",
+   "confidence": "declared",
+   "evidence": ""
+  },
+  {
+   "src": "issue::postgresql-runtime-and-schema",
+   "dst": "issue::application-passwords-and-attachments",
+   "kind": "depends_on",
+   "confidence": "declared",
+   "evidence": ""
+  },
+  {
+   "src": "issue::postgresql-runtime-and-schema",
+   "dst": "issue::autosaves-and-block-directory",
+   "kind": "depends_on",
+   "confidence": "declared",
+   "evidence": ""
+  },
+  {
+   "src": "issue::postgresql-runtime-and-schema",
+   "dst": "issue::fastapi-runtime-and-authentication",
+   "kind": "depends_on",
+   "confidence": "declared",
+   "evidence": ""
+  },
+  {
+   "src": "review:1",
+   "dst": "file:api/customizer/header_images.py",
+   "kind": "reviewed_by",
+   "confidence": "path",
+   "evidence": "api/customizer/header_images.py"
+  },
+  {
+   "src": "review:1",
+   "dst": "file:app/auth.py",
+   "kind": "reviewed_by",
+   "confidence": "path",
+   "evidence": "app/auth.py"
+  },
+  {
+   "src": "review:1",
+   "dst": "file:app/customizer/header_images.py",
+   "kind": "reviewed_by",
+   "confidence": "path",
+   "evidence": "app/customizer/header_images.py"
+  },
+  {
+   "src": "review:1",
+   "dst": "file:app/db.py",
+   "kind": "reviewed_by",
+   "confidence": "path",
+   "evidence": "app/db.py"
+  },
+  {
+   "src": "review:1",
+   "dst": "file:app/main.py",
+   "kind": "reviewed_by",
+   "confidence": "path",
+   "evidence": "app/main.py"
+  },
+  {
+   "src": "review:1",
+   "dst": "file:migrations/versions/0001_initial.py",
+   "kind": "reviewed_by",
+   "confidence": "path",
+   "evidence": "migrations/versions/0001_initial.py"
+  },
+  {
+   "src": "review:1",
+   "dst": "test:tests/test_api.py",
+   "kind": "reviewed_by",
+   "confidence": "path",
+   "evidence": "tests/test_api.py"
+  },
+  {
+   "src": "review:1",
+   "dst": "test:tests/test_db.py",
+   "kind": "reviewed_by",
+   "confidence": "path",
+   "evidence": "tests/test_db.py"
+  },
+  {
+   "src": "review:1",
+   "dst": "test:tests/test_persistence.py",
+   "kind": "reviewed_by",
+   "confidence": "path",
+   "evidence": "tests/test_persistence.py"
+  }
+ ],
+ "summary": {
+  "nodes": 126,
+  "edges": 182,
+  "requirements": 32,
+  "covered": 0,
+  "uncovered": [
+   "Widgets list permission passes if the sidebar or any sidebar is show_in_rest, or permissions_check passes.",
+   "Model metadata lookup prefers explicit metadata, raises on unknown ids, queries only unchecked explicit ids and caches the provider list for 86400 s under the v",
+   "A provider counts as configured only if listing model metadata succeeds, and any exception yields false.",
+   "Abilities list and categories pagination computes max_pages by ceiling, sends string headers and clamps the prev link.",
+   "Category slugs match the lowercase hyphenated pattern and category reads require the read capability.",
+   "Abilities list always forces meta.show_in_rest and returns 404 rest_ability_not_found for hidden abilities.",
+   "Abilities list schema is readonly, with description, required_capabilities, input_schema, output_schema and meta limited to view and edit contexts.",
+   "Ability run enforces the HTTP method by annotation, returning 405 rest_ability_invalid_method otherwise.",
+   "Ability run rejects input in the wrong location with 400 rest_ability_invalid_input_location.",
+   "Ability run permission failures return rest_ability_cannot_execute with 401 when logged out and 403 when logged in.",
+   "Ability run results keep empty objects as objects after output-schema preparation.",
+   "Widgets get_items returns empty for HEAD, filters sidebar strictly and skips widgets whose preparation errors.",
+   "Application password routes accept user_id as digits or me and check per-action capabilities (including the uuid for read and edit) with the documented error co",
+   "Creating an application password returns 201 with a Location header and exposes new_password only in that response.",
+   "Deleting all application passwords returns deleted true and the count.",
+   "Attachment sideload validates image_size against sizes registered at request time and records files in _wp_sideloaded_file.",
+   "Attachment finalize accepts at most 100 sub_sizes with the documented entry fields.",
+   "Attachment create with an invalid or private url returns 400 rest_invalid_url.",
+   "Autosave create updates the parent directly only for an author's unlocked draft, otherwise it creates a per-user autosave revision.",
+   "Autosave revisions are created only when content or revisioned meta differs, and one autosave per author is overwritten.",
+   "Autosave reads return 404 rest_post_invalid_id or rest_post_no_autosave as documented.",
+   "Block directory search requires both install_plugins and activate_plugins.",
+   "Widgets get_item and delete_item return 404 rest_widget_not_found when the widget is in no sidebar.",
+   "The Tech Stack item PHP (1945), JavaScript (464) is replaced by Python 3.11 + FastAPI + PostgreSQL.",
+   "The 81 file-routed PHP route handlers are ported to FastAPI routing.",
+   "All database access uses parameterised queries and public API signatures stay unchanged.",
+   "Widgets create_item responds 201 with context=edit after saving into the requested sidebar, returning the save error on failure.",
+   "Widgets update_item runs the batch workaround, returns the save error on failure and reassigns the sidebar only when the param is present and different.",
+   "Widgets forced delete builds the response first, fires delete_widget and calls the widget update callback.",
+   "ImageModel destroy, save and shouldBeCropped follow the dossier rules.",
+   "ChoiceList initialize applies the type and data defaults, protocol stripping, random-current handling, defaultName by index, filename choice and url-match selec",
+   "ChoiceList orders newest first, handles the random choice and removes older duplicate crops."
+  ],
+  "gate_passed": false,
+  "levels": {
+   "refuted": 32
+  },
+  "unproven": [
+   "Widgets list permission passes if the sidebar or any sidebar is show_in_rest, or permissions_check passes.",
+   "Model metadata lookup prefers explicit metadata, raises on unknown ids, queries only unchecked explicit ids and caches the provider list for 86400 s under the v",
+   "A provider counts as configured only if listing model metadata succeeds, and any exception yields false.",
+   "Abilities list and categories pagination computes max_pages by ceiling, sends string headers and clamps the prev link.",
+   "Category slugs match the lowercase hyphenated pattern and category reads require the read capability.",
+   "Abilities list always forces meta.show_in_rest and returns 404 rest_ability_not_found for hidden abilities.",
+   "Abilities list schema is readonly, with description, required_capabilities, input_schema, output_schema and meta limited to view and edit contexts.",
+   "Ability run enforces the HTTP method by annotation, returning 405 rest_ability_invalid_method otherwise.",
+   "Ability run rejects input in the wrong location with 400 rest_ability_invalid_input_location.",
+   "Ability run permission failures return rest_ability_cannot_execute with 401 when logged out and 403 when logged in.",
+   "Ability run results keep empty objects as objects after output-schema preparation.",
+   "Widgets get_items returns empty for HEAD, filters sidebar strictly and skips widgets whose preparation errors.",
+   "Application password routes accept user_id as digits or me and check per-action capabilities (including the uuid for read and edit) with the documented error co",
+   "Creating an application password returns 201 with a Location header and exposes new_password only in that response.",
+   "Deleting all application passwords returns deleted true and the count.",
+   "Attachment sideload validates image_size against sizes registered at request time and records files in _wp_sideloaded_file.",
+   "Attachment finalize accepts at most 100 sub_sizes with the documented entry fields.",
+   "Attachment create with an invalid or private url returns 400 rest_invalid_url.",
+   "Autosave create updates the parent directly only for an author's unlocked draft, otherwise it creates a per-user autosave revision.",
+   "Autosave revisions are created only when content or revisioned meta differs, and one autosave per author is overwritten.",
+   "Autosave reads return 404 rest_post_invalid_id or rest_post_no_autosave as documented.",
+   "Block directory search requires both install_plugins and activate_plugins.",
+   "Widgets get_item and delete_item return 404 rest_widget_not_found when the widget is in no sidebar.",
+   "The Tech Stack item PHP (1945), JavaScript (464) is replaced by Python 3.11 + FastAPI + PostgreSQL.",
+   "The 81 file-routed PHP route handlers are ported to FastAPI routing.",
+   "All database access uses parameterised queries and public API signatures stay unchanged.",
+   "Widgets create_item responds 201 with context=edit after saving into the requested sidebar, returning the save error on failure.",
+   "Widgets update_item runs the batch workaround, returns the save error on failure and reassigns the sidebar only when the param is present and different.",
+   "Widgets forced delete builds the response first, fires delete_widget and calls the widget update callback.",
+   "ImageModel destroy, save and shouldBeCropped follow the dossier rules.",
+   "ChoiceList initialize applies the type and data defaults, protocol stripping, random-current handling, defaultName by index, filename choice and url-match selec",
+   "ChoiceList orders newest first, handles the random choice and removes older duplicate crops."
+  ],
+  "verified_gate_passed": false
+ }
+}

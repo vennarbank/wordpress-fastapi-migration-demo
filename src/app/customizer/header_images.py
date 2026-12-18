@@ -14,7 +14,9 @@ def validate_header_image(db: Session, attachment_id: int) -> dict[str, Any]:
     image = db.scalar(
         select(Content).where(Content.kind == "media", Content.id == attachment_id)
     )
+    if image is None:
+        raise HTTPException(status_code=404, detail={"code": "rest_attachment_invalid_id", "message": "Image not found"})
     mime_type = (image.extra or {}).get("mime_type")
-    if image is None or not isinstance(mime_type, str) or mime_type.split("/", 1)[0] != "image":
+    if not isinstance(mime_type, str) or mime_type.split("/", 1)[0] != "image":
         raise HTTPException(status_code=404, detail={"code": "rest_attachment_invalid_id", "message": "Image not found"})
     return {"id": image.id, "url": (image.extra or {}).get("url", ""), "title": image.title}

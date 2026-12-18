@@ -1,3 +1,4 @@
+import os
 from datetime import datetime, timedelta, timezone
 
 import jwt
@@ -7,7 +8,7 @@ from passlib.context import CryptContext
 
 # No source-controlled signing key: deployments must inject a managed key through
 # application configuration before enabling token issuance or verification.
-JWT_KEY: str | None = None
+JWT_KEY: str | None = os.environ.get("JWT_KEY") or None
 JWT_ALGORITHM = "HS256"
 TOKEN_LIFETIME = timedelta(minutes=30)
 PASSWORDS = CryptContext(schemes=["pbkdf2_sha256"], deprecated="auto")

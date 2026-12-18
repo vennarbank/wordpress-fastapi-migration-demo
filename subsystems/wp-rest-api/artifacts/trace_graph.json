@@ -1,0 +1,734 @@
+{
+ "job_id": "job-2ef84761",
+ "nodes": [
+  {
+   "id": "J:R1",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R10",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R11",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R2",
+   "kind": "verdict",
+   "label": "judge: met",
+   "data": {
+    "met": true
+   }
+  },
+  {
+   "id": "J:R3",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R4",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R5",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R6",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R7",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R8",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R9",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "R1",
+   "kind": "requirement",
+   "label": "The target service exposes the eight legacy handlers with verified paths, methods, and dynamic-route behavior.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R10",
+   "kind": "requirement",
+   "label": "Block rendering, block types, and synced patterns preserve validation, permissions, 404 behavior, response fields, links, and metadata promotion.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R11",
+   "kind": "requirement",
+   "label": "Comment routes preserve reaction validation, capability restrictions, query preparation, pagination, HEAD behavior, and aggregated reaction handling.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R2",
+   "kind": "requirement",
+   "label": "Unsupported base-controller operations return invalid-method with HTTP 405.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R3",
+   "kind": "requirement",
+   "label": "Widget reads, mutations, sidebar assignment, edit context, and deletion force behavior match the documented rules.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R4",
+   "kind": "requirement",
+   "label": "Ability categories and listings enforce the documented names, read capability, filters, pagination, HEAD behavior, and 404 behavior.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R5",
+   "kind": "requirement",
+   "label": "Ability execution enforces method selection, input locations, preparation ordering, authorization errors, and output preparation.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R6",
+   "kind": "requirement",
+   "label": "Application-password operations enforce capability checks, user resolution, creation response headers, update actions, and deletion counts.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R7",
+   "kind": "requirement",
+   "label": "Attachment routes and payloads enforce the documented enablement, action, image-size, metadata, MIME, count, and public-URL rules.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R8",
+   "kind": "requirement",
+   "label": "Autosave routes preserve parent resolution, permissions, draft-lock decisions, storage, comparison, ownership, schemas, and documented errors.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R9",
+   "kind": "requirement",
+   "label": "Block-directory, block-pattern category, and block-pattern endpoints preserve authorization, transformation, filtering, migration, serialization, and link behavior.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "design:context",
+   "kind": "design",
+   "label": "context_template",
+   "data": {}
+  },
+  {
+   "id": "design:integration",
+   "kind": "design",
+   "label": "integration_config",
+   "data": {}
+  },
+  {
+   "id": "design:prd",
+   "kind": "design",
+   "label": "requirements_artifact",
+   "data": {}
+  },
+  {
+   "id": "file:app/__init__.py",
+   "kind": "file",
+   "label": "app/__init__.py",
+   "data": {}
+  },
+  {
+   "id": "file:app/main.py",
+   "kind": "file",
+   "label": "app/main.py",
+   "data": {}
+  },
+  {
+   "id": "file:pyproject.toml",
+   "kind": "file",
+   "label": "pyproject.toml",
+   "data": {}
+  },
+  {
+   "id": "file:wp_rest_api.egg-info/PKG-INFO",
+   "kind": "file",
+   "label": "wp_rest_api.egg-info/PKG-INFO",
+   "data": {}
+  },
+  {
+   "id": "file:wp_rest_api.egg-info/SOURCES.txt",
+   "kind": "file",
+   "label": "wp_rest_api.egg-info/SOURCES.txt",
+   "data": {}
+  },
+  {
+   "id": "file:wp_rest_api.egg-info/dependency_links.txt",
+   "kind": "file",
+   "label": "wp_rest_api.egg-info/dependency_links.txt",
+   "data": {}
+  },
+  {
+   "id": "file:wp_rest_api.egg-info/requires.txt",
+   "kind": "file",
+   "label": "wp_rest_api.egg-info/requires.txt",
+   "data": {}
+  },
+  {
+   "id": "file:wp_rest_api.egg-info/top_level.txt",
+   "kind": "file",
+   "label": "wp_rest_api.egg-info/top_level.txt",
+   "data": {}
+  },
+  {
+   "id": "qa:1",
+   "kind": "qa_run",
+   "label": "qa: error",
+   "data": {
+    "status": "error"
+   }
+  },
+  {
+   "id": "review:1",
+   "kind": "review_finding",
+   "label": "review: approved",
+   "data": {
+    "status": "approved"
+   }
+  },
+  {
+   "id": "test:tests/test_core.py",
+   "kind": "test",
+   "label": "tests/test_core.py",
+   "data": {}
+  }
+ ],
+ "edges": [
+  {
+   "src": "R1",
+   "dst": "J:R1",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 The excerpt shows only partial route registration and is truncated before the complete handler definitions; eight handlers are not verified."
+  },
+  {
+   "src": "R1",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: service, legacy, verified"
+  },
+  {
+   "src": "R1",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: target, service, exposes, eight, legacy, handlers"
+  },
+  {
+   "src": "R1",
+   "dst": "test:tests/test_core.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: target, eight, legacy, handlers, verified, paths"
+  },
+  {
+   "src": "R1",
+   "dst": "test:tests/test_core.py",
+   "kind": "verified_by",
+   "confidence": "test-marker",
+   "evidence": "tests/test_core.py declares covers: R1; the test suite passed"
+  },
+  {
+   "src": "R10",
+   "dst": "J:R10",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 The evidence shows only a registered block-types route assertion and generic validation helpers; rendering, synced patterns, permissions, 404 behavior, links, and metadata promotion are not demonstrated."
+  },
+  {
+   "src": "R10",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: types, preserve"
+  },
+  {
+   "src": "R10",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: block, rendering, types, synced, patterns, preserve"
+  },
+  {
+   "src": "R10",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: block, types"
+  },
+  {
+   "src": "R10",
+   "dst": "test:tests/test_core.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: block, types, validation"
+  },
+  {
+   "src": "R10",
+   "dst": "test:tests/test_core.py",
+   "kind": "verified_by",
+   "confidence": "test-marker",
+   "evidence": "tests/test_core.py declares covers: R10; the test suite passed"
+  },
+  {
+   "src": "R11",
+   "dst": "J:R11",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 No comment-specific reaction validation, capability logic, query preparation, pagination, HEAD handling, or aggregation is shown."
+  },
+  {
+   "src": "R11",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: comment, routes, preserve, query"
+  },
+  {
+   "src": "R11",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: comment, routes, preserve, reaction, validation, capability"
+  },
+  {
+   "src": "R11",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: comment, routes, capability, query"
+  },
+  {
+   "src": "R11",
+   "dst": "test:tests/test_core.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: routes, validation"
+  },
+  {
+   "src": "R11",
+   "dst": "test:tests/test_core.py",
+   "kind": "verified_by",
+   "confidence": "test-marker",
+   "evidence": "tests/test_core.py declares covers: R11; the test suite passed"
+  },
+  {
+   "src": "R2",
+   "dst": "J:R2",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "met \u2014 unsupported_controller_operation is tested for HTTP 405 with detail code invalid-method, and the wildcard route methods are asserted."
+  },
+  {
+   "src": "R2",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: controller, return, method"
+  },
+  {
+   "src": "R2",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: unsupported, controller, operations, return, invalid, method"
+  },
+  {
+   "src": "R2",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: unsupported, controller, operations, return, invalid, method"
+  },
+  {
+   "src": "R2",
+   "dst": "test:tests/test_core.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: unsupported, controller, operations, invalid, method"
+  },
+  {
+   "src": "R2",
+   "dst": "test:tests/test_core.py",
+   "kind": "verified_by",
+   "confidence": "test-marker",
+   "evidence": "tests/test_core.py declares covers: R2; the test suite passed"
+  },
+  {
+   "src": "R3",
+   "dst": "J:R3",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 The evidence only shows generic entity routes; it does not demonstrate sidebar access, widget save/update/delete behavior, edit context, or force handling."
+  },
+  {
+   "src": "R3",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: widget, context"
+  },
+  {
+   "src": "R3",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: widget, reads, mutations, sidebar, assignment, context"
+  },
+  {
+   "src": "R3",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: widget, reads, context"
+  },
+  {
+   "src": "R4",
+   "dst": "J:R4",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 Only standalone validators and generic entity pagination/read capability are shown; category and ability-specific routes, filters, show_in_rest, pagination links, HEAD behavior, and 404 rules are not demonstrated."
+  },
+  {
+   "src": "R4",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: ability, categories, capability"
+  },
+  {
+   "src": "R4",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: ability, categories, listings, enforce, documented, names"
+  },
+  {
+   "src": "R4",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: ability, categories, names, capability"
+  },
+  {
+   "src": "R4",
+   "dst": "test:tests/test_core.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: ability, documented, names"
+  },
+  {
+   "src": "R4",
+   "dst": "test:tests/test_core.py",
+   "kind": "verified_by",
+   "confidence": "test-marker",
+   "evidence": "tests/test_core.py declares covers: R4; the test suite passed"
+  },
+  {
+   "src": "R5",
+   "dst": "J:R5",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 The excerpt does not show the ability execution implementation or its required validations and preparation flow."
+  },
+  {
+   "src": "R5",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: ability, method"
+  },
+  {
+   "src": "R5",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: ability, execution, method, selection, input, preparation"
+  },
+  {
+   "src": "R5",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: ability, method, input"
+  },
+  {
+   "src": "R5",
+   "dst": "test:tests/test_core.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: ability, method"
+  },
+  {
+   "src": "R6",
+   "dst": "J:R6",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 The excerpt only shows generic entity routes and does not demonstrate application-password-specific operations, headers, actions, or deletion counts."
+  },
+  {
+   "src": "R6",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: application, password"
+  },
+  {
+   "src": "R6",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: application, password, operations, enforce, capability, checks"
+  },
+  {
+   "src": "R6",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: application, password, operations, capability"
+  },
+  {
+   "src": "R7",
+   "dst": "J:R7",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 Although image-size and finalization helper functions are shown, the attachment routes, enablement, actions, metadata, count, and public-URL enforcement are not demonstrated."
+  },
+  {
+   "src": "R7",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: attachment, routes"
+  },
+  {
+   "src": "R7",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: attachment, routes, payloads, enforce, documented, enablement"
+  },
+  {
+   "src": "R7",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: attachment, routes, image"
+  },
+  {
+   "src": "R7",
+   "dst": "test:tests/test_core.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: routes, documented, image"
+  },
+  {
+   "src": "R7",
+   "dst": "test:tests/test_core.py",
+   "kind": "verified_by",
+   "confidence": "test-marker",
+   "evidence": "tests/test_core.py declares covers: R7; the test suite passed"
+  },
+  {
+   "src": "R8",
+   "dst": "J:R8",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 The autosave route declaration is truncated before its implementation, so the required behavior cannot be verified."
+  },
+  {
+   "src": "R8",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: autosave, routes, preserve, parent"
+  },
+  {
+   "src": "R8",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: autosave, routes, preserve, parent, resolution, permissions"
+  },
+  {
+   "src": "R8",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: autosave, routes, parent"
+  },
+  {
+   "src": "R8",
+   "dst": "test:tests/test_core.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: autosave, routes, parent"
+  },
+  {
+   "src": "R8",
+   "dst": "test:tests/test_core.py",
+   "kind": "verified_by",
+   "confidence": "test-marker",
+   "evidence": "tests/test_core.py declares covers: R8; the test suite passed"
+  },
+  {
+   "src": "R9",
+   "dst": "J:R9",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 The evidence only shows generic entity routes and a block-name validator; it does not demonstrate the specified block-directory or block-pattern behaviors."
+  },
+  {
+   "src": "R9",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: endpoints, preserve, authorization"
+  },
+  {
+   "src": "R9",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: block, directory, pattern, category, preserve, authorization"
+  },
+  {
+   "src": "R9",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: block, category, authorization"
+  },
+  {
+   "src": "R9",
+   "dst": "test:tests/test_core.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: block, category"
+  },
+  {
+   "src": "review:1",
+   "dst": "file:app/main.py",
+   "kind": "reviewed_by",
+   "confidence": "path",
+   "evidence": "app/main.py"
+  },
+  {
+   "src": "review:1",
+   "dst": "test:tests/test_core.py",
+   "kind": "reviewed_by",
+   "confidence": "path",
+   "evidence": "tests/test_core.py"
+  }
+ ],
+ "summary": {
+  "nodes": 36,
+  "edges": 61,
+  "requirements": 11,
+  "covered": 1,
+  "uncovered": [
+   "The target service exposes the eight legacy handlers with verified paths, methods, and dynamic-route behavior.",
+   "Block rendering, block types, and synced patterns preserve validation, permissions, 404 behavior, response fields, links, and metadata promotion.",
+   "Comment routes preserve reaction validation, capability restrictions, query preparation, pagination, HEAD behavior, and aggregated reaction handling.",
+   "Widget reads, mutations, sidebar assignment, edit context, and deletion force behavior match the documented rules.",
+   "Ability categories and listings enforce the documented names, read capability, filters, pagination, HEAD behavior, and 404 behavior.",
+   "Ability execution enforces method selection, input locations, preparation ordering, authorization errors, and output preparation.",
+   "Application-password operations enforce capability checks, user resolution, creation response headers, update actions, and deletion counts.",
+   "Attachment routes and payloads enforce the documented enablement, action, image-size, metadata, MIME, count, and public-URL rules.",
+   "Autosave routes preserve parent resolution, permissions, draft-lock decisions, storage, comparison, ownership, schemas, and documented errors.",
+   "Block-directory, block-pattern category, and block-pattern endpoints preserve authorization, transformation, filtering, migration, serialization, and link behav"
+  ],
+  "gate_passed": false,
+  "levels": {
+   "refuted": 10,
+   "verified": 1
+  },
+  "unproven": [
+   "The target service exposes the eight legacy handlers with verified paths, methods, and dynamic-route behavior.",
+   "Block rendering, block types, and synced patterns preserve validation, permissions, 404 behavior, response fields, links, and metadata promotion.",
+   "Comment routes preserve reaction validation, capability restrictions, query preparation, pagination, HEAD behavior, and aggregated reaction handling.",
+   "Widget reads, mutations, sidebar assignment, edit context, and deletion force behavior match the documented rules.",
+   "Ability categories and listings enforce the documented names, read capability, filters, pagination, HEAD behavior, and 404 behavior.",
+   "Ability execution enforces method selection, input locations, preparation ordering, authorization errors, and output preparation.",
+   "Application-password operations enforce capability checks, user resolution, creation response headers, update actions, and deletion counts.",
+   "Attachment routes and payloads enforce the documented enablement, action, image-size, metadata, MIME, count, and public-URL rules.",
+   "Autosave routes preserve parent resolution, permissions, draft-lock decisions, storage, comparison, ownership, schemas, and documented errors.",
+   "Block-directory, block-pattern category, and block-pattern endpoints preserve authorization, transformation, filtering, migration, serialization, and link behav"
+  ],
+  "verified_gate_passed": false
+ }
+}

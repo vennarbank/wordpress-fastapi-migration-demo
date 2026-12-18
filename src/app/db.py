@@ -1,10 +1,11 @@
+import os
 from collections.abc import Generator
 
 from sqlalchemy import create_engine
 from sqlalchemy.orm import DeclarativeBase, Session, sessionmaker
 
 # PostgreSQL is the sole database backend. Configuration is supplied by deployment.
-DATABASE_URL = "postgresql+psycopg://localhost/wordpress"
+DATABASE_URL = os.environ.get("DATABASE_URL", "postgresql+psycopg://localhost/wordpress")
 engine = create_engine(DATABASE_URL, pool_pre_ping=True)
 SessionLocal = sessionmaker(bind=engine, autoflush=False, expire_on_commit=False)
 

@@ -1,0 +1,6 @@
+Edited files:
+- app/main.py (3 hunk(s))
+- tests/test_core.py (1 hunk(s))
+
+Build: python -m compileall app
+Test: pytest -q

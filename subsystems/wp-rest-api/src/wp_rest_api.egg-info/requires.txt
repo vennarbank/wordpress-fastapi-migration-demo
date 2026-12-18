@@ -1,0 +1,9 @@
+fastapi<1,>=0.110
+uvicorn<1,>=0.29
+sqlalchemy<3,>=2
+psycopg[binary]<4,>=3
+PyJWT<3,>=2
+passlib[bcrypt]<2,>=1
+
+[test]
+pytest>=8

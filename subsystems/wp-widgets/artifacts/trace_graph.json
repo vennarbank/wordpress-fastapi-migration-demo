@@ -1,0 +1,732 @@
+{
+ "job_id": "job-cf738c6a",
+ "nodes": [
+  {
+   "id": "J:R1",
+   "kind": "verdict",
+   "label": "judge: met",
+   "data": {
+    "met": true
+   }
+  },
+  {
+   "id": "J:R10",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R11",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R2",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R3",
+   "kind": "verdict",
+   "label": "judge: met",
+   "data": {
+    "met": true
+   }
+  },
+  {
+   "id": "J:R4",
+   "kind": "verdict",
+   "label": "judge: met",
+   "data": {
+    "met": true
+   }
+  },
+  {
+   "id": "J:R5",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R6",
+   "kind": "verdict",
+   "label": "judge: met",
+   "data": {
+    "met": true
+   }
+  },
+  {
+   "id": "J:R7",
+   "kind": "verdict",
+   "label": "judge: met",
+   "data": {
+    "met": true
+   }
+  },
+  {
+   "id": "J:R8",
+   "kind": "verdict",
+   "label": "judge: met",
+   "data": {
+    "met": true
+   }
+  },
+  {
+   "id": "J:R9",
+   "kind": "verdict",
+   "label": "judge: met",
+   "data": {
+    "met": true
+   }
+  },
+  {
+   "id": "R1",
+   "kind": "requirement",
+   "label": "Widget registration runs the parent registration first, registers hooks once, and hooks preview scripts only in preview mode.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R10",
+   "kind": "requirement",
+   "label": "Both PHP file-routed handlers are ported to FastAPI routing, with dynamic route patterns manually confirmed.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R11",
+   "kind": "requirement",
+   "label": "Generated output is scanned separately for credential-shaped strings, and any detected strings block acceptance.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R2",
+   "kind": "requirement",
+   "label": "Legacy classification follows the documented visual, filter, text, parsing, element, and attribute rules.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R3",
+   "kind": "requirement",
+   "label": "On non-singular views, gallery id becomes -1 only when id and include are both empty; otherwise attributes are unchanged.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R4",
+   "kind": "requirement",
+   "label": "Visual mode is enabled and instance values upgraded exactly under the documented conditions.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R5",
+   "kind": "requirement",
+   "label": "Visual mode temporarily removes an existing widget_text do_shortcode filter and restores it at its original priority.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R6",
+   "kind": "requirement",
+   "label": "Rendering sets and restores the documented global post and installs and removes the gallery guard around content processing.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R7",
+   "kind": "requirement",
+   "label": "Title and text default to empty strings and pass through their documented filters.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R8",
+   "kind": "requirement",
+   "label": "Text processing applies visual, paragraph, shortcode, and shortcode-unautop behavior under the documented conditions.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R9",
+   "kind": "requirement",
+   "label": "Rendered output injects max-width style into matching video, iframe, object, and embed opening tags.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "design:context",
+   "kind": "design",
+   "label": "context_template",
+   "data": {}
+  },
+  {
+   "id": "design:integration",
+   "kind": "design",
+   "label": "integration_config",
+   "data": {}
+  },
+  {
+   "id": "design:prd",
+   "kind": "design",
+   "label": "requirements_artifact",
+   "data": {}
+  },
+  {
+   "id": "file:app/__init__.py",
+   "kind": "file",
+   "label": "app/__init__.py",
+   "data": {}
+  },
+  {
+   "id": "file:app/main.py",
+   "kind": "file",
+   "label": "app/main.py",
+   "data": {}
+  },
+  {
+   "id": "file:app/widget.py",
+   "kind": "file",
+   "label": "app/widget.py",
+   "data": {}
+  },
+  {
+   "id": "file:pytest.ini",
+   "kind": "file",
+   "label": "pytest.ini",
+   "data": {}
+  },
+  {
+   "id": "file:requirements.txt",
+   "kind": "file",
+   "label": "requirements.txt",
+   "data": {}
+  },
+  {
+   "id": "qa:1",
+   "kind": "qa_run",
+   "label": "qa: error",
+   "data": {
+    "status": "error"
+   }
+  },
+  {
+   "id": "review:1",
+   "kind": "review_finding",
+   "label": "review: approved",
+   "data": {
+    "status": "approved"
+   }
+  },
+  {
+   "id": "test:tests/test_widget.py",
+   "kind": "test",
+   "label": "tests/test_widget.py",
+   "data": {}
+  }
+ ],
+ "edges": [
+  {
+   "src": "R1",
+   "dst": "J:R1",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "met \u2014 register_widget calls parent_register() first, guards register_hooks() with hooks_registered, and calls register_preview() only when preview_mode is true."
+  },
+  {
+   "src": "R1",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: widget, registration, parent"
+  },
+  {
+   "src": "R1",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: widget, registration, parent, first, hooks, preview"
+  },
+  {
+   "src": "R1",
+   "dst": "file:app/widget.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: widget, registration, parent, first, hooks, preview"
+  },
+  {
+   "src": "R1",
+   "dst": "test:tests/test_widget.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: widget, registration, parent, first, hooks, preview"
+  },
+  {
+   "src": "R1",
+   "dst": "test:tests/test_widget.py",
+   "kind": "verified_by",
+   "confidence": "test-marker",
+   "evidence": "tests/test_widget.py declares covers: R1; the test suite passed"
+  },
+  {
+   "src": "R10",
+   "dst": "J:R10",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 the first handler has GET and POST routes, but the text-widget handler shown has only GET; no manual confirmation of dynamic route patterns is shown."
+  },
+  {
+   "src": "R10",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: fastapi, route"
+  },
+  {
+   "src": "R10",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: routed, handlers, ported, fastapi, route"
+  },
+  {
+   "src": "R10",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: fastapi, route"
+  },
+  {
+   "src": "R11",
+   "dst": "J:R11",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 the shown CI workflow runs compileall and pytest but has no credential-string scan."
+  },
+  {
+   "src": "R11",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: generated, shaped"
+  },
+  {
+   "src": "R11",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: output, strings, detected"
+  },
+  {
+   "src": "R2",
+   "dst": "J:R2",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 _Classifier only checks empty content in handle_endtag; an unclosed non-exempt element containing no text is not marked legacy, though the documented rule requires it."
+  },
+  {
+   "src": "R2",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: legacy, visual, filter"
+  },
+  {
+   "src": "R2",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: legacy, classification, follows, documented, visual, filter"
+  },
+  {
+   "src": "R2",
+   "dst": "file:app/widget.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: legacy, documented, visual, filter"
+  },
+  {
+   "src": "R2",
+   "dst": "test:tests/test_widget.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: legacy, visual, filter"
+  },
+  {
+   "src": "R2",
+   "dst": "test:tests/test_widget.py",
+   "kind": "verified_by",
+   "confidence": "test-marker",
+   "evidence": "tests/test_widget.py declares covers: R2; the test suite passed"
+  },
+  {
+   "src": "R3",
+   "dst": "J:R3",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "met \u2014 gallery_attrs assigns id: -1 only when not singular and both attrs.get(\"id\") and attrs.get(\"include\") are empty; otherwise it returns attrs."
+  },
+  {
+   "src": "R3",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: gallery, include"
+  },
+  {
+   "src": "R3",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: singular, views, gallery, include, empty, otherwise"
+  },
+  {
+   "src": "R3",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: include, empty"
+  },
+  {
+   "src": "R3",
+   "dst": "file:app/widget.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: singular, gallery, include, empty"
+  },
+  {
+   "src": "R3",
+   "dst": "test:tests/test_widget.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: singular, gallery, include"
+  },
+  {
+   "src": "R3",
+   "dst": "test:tests/test_widget.py",
+   "kind": "verified_by",
+   "confidence": "test-marker",
+   "evidence": "tests/test_widget.py declares covers: R3; the test suite passed"
+  },
+  {
+   "src": "R4",
+   "dst": "J:R4",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "met \u2014 visual_mode enables when both visual and filter are truthy or filter == \"content\" and upgrades enabled instances to filter=True, visual=True."
+  },
+  {
+   "src": "R4",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: visual, values"
+  },
+  {
+   "src": "R4",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: visual, enabled, instance, documented"
+  },
+  {
+   "src": "R4",
+   "dst": "file:app/widget.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: visual, enabled, instance, documented"
+  },
+  {
+   "src": "R4",
+   "dst": "test:tests/test_widget.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: visual, instance"
+  },
+  {
+   "src": "R4",
+   "dst": "test:tests/test_widget.py",
+   "kind": "verified_by",
+   "confidence": "test-marker",
+   "evidence": "tests/test_widget.py declares covers: R4; the test suite passed"
+  },
+  {
+   "src": "R5",
+   "dst": "J:R5",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 shortcode_filter_suppressed can remove and restore the callback, but render never invokes it."
+  },
+  {
+   "src": "R5",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: visual, widget, shortcode, filter"
+  },
+  {
+   "src": "R5",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: visual, temporarily, removes, existing, widget, shortcode"
+  },
+  {
+   "src": "R5",
+   "dst": "file:app/widget.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: visual, temporarily, existing, widget, shortcode, filter"
+  },
+  {
+   "src": "R5",
+   "dst": "test:tests/test_widget.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: visual, existing, widget, shortcode, filter"
+  },
+  {
+   "src": "R5",
+   "dst": "test:tests/test_widget.py",
+   "kind": "verified_by",
+   "confidence": "test-marker",
+   "evidence": "tests/test_widget.py declares covers: R5; the test suite passed"
+  },
+  {
+   "src": "R6",
+   "dst": "J:R6",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "met \u2014 render sets context[\"post\"], enables the gallery guard before processing, then restores the post and disables the guard in finally."
+  },
+  {
+   "src": "R6",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: gallery, guard"
+  },
+  {
+   "src": "R6",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: rendering, restores, documented, global, removes, gallery"
+  },
+  {
+   "src": "R6",
+   "dst": "file:app/widget.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: documented, gallery, guard"
+  },
+  {
+   "src": "R6",
+   "dst": "test:tests/test_widget.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: gallery, guard"
+  },
+  {
+   "src": "R6",
+   "dst": "test:tests/test_widget.py",
+   "kind": "verified_by",
+   "confidence": "test-marker",
+   "evidence": "tests/test_widget.py declares covers: R6; the test suite passed"
+  },
+  {
+   "src": "R7",
+   "dst": "J:R7",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "met \u2014 render uses empty-string defaults and passes title and text through title_filter and text_filter."
+  },
+  {
+   "src": "R7",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: default, through"
+  },
+  {
+   "src": "R7",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: title, default, empty, strings, through, documented"
+  },
+  {
+   "src": "R7",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: title, default, empty"
+  },
+  {
+   "src": "R7",
+   "dst": "file:app/widget.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: title, default, empty, documented, filters"
+  },
+  {
+   "src": "R7",
+   "dst": "test:tests/test_widget.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: title, filters"
+  },
+  {
+   "src": "R7",
+   "dst": "test:tests/test_widget.py",
+   "kind": "verified_by",
+   "confidence": "test-marker",
+   "evidence": "tests/test_widget.py declares covers: R7; the test suite passed"
+  },
+  {
+   "src": "R8",
+   "dst": "J:R8",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "met \u2014 render processes visual text through content_filter; legacy text conditionally applies shortcode handling and paragraph processing, including shortcode-unautop when auto-paragraphs are enabled."
+  },
+  {
+   "src": "R8",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: visual, shortcode, behavior"
+  },
+  {
+   "src": "R8",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: processing, applies, visual, paragraph, shortcode, unautop"
+  },
+  {
+   "src": "R8",
+   "dst": "file:app/widget.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: processing, applies, visual, paragraph, shortcode, unautop"
+  },
+  {
+   "src": "R8",
+   "dst": "test:tests/test_widget.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: visual, shortcode"
+  },
+  {
+   "src": "R8",
+   "dst": "test:tests/test_widget.py",
+   "kind": "verified_by",
+   "confidence": "test-marker",
+   "evidence": "tests/test_widget.py declares covers: R8; the test suite passed"
+  },
+  {
+   "src": "R9",
+   "dst": "J:R9",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "met \u2014 _inject_media_width matches all four tags and adds max-width:100% when absent."
+  },
+  {
+   "src": "R9",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: rendered, output, injects, width, style, matching"
+  },
+  {
+   "src": "R9",
+   "dst": "file:app/widget.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: width, style, video, iframe"
+  },
+  {
+   "src": "R9",
+   "dst": "test:tests/test_widget.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: width, style, video, iframe"
+  },
+  {
+   "src": "R9",
+   "dst": "test:tests/test_widget.py",
+   "kind": "verified_by",
+   "confidence": "test-marker",
+   "evidence": "tests/test_widget.py declares covers: R9; the test suite passed"
+  },
+  {
+   "src": "review:1",
+   "dst": "file:app/main.py",
+   "kind": "reviewed_by",
+   "confidence": "path",
+   "evidence": "app/main.py"
+  },
+  {
+   "src": "review:1",
+   "dst": "file:app/widget.py",
+   "kind": "reviewed_by",
+   "confidence": "path",
+   "evidence": "app/widget.py"
+  },
+  {
+   "src": "review:1",
+   "dst": "test:tests/test_widget.py",
+   "kind": "reviewed_by",
+   "confidence": "path",
+   "evidence": "tests/test_widget.py"
+  }
+ ],
+ "summary": {
+  "nodes": 33,
+  "edges": 65,
+  "requirements": 11,
+  "covered": 7,
+  "uncovered": [
+   "Both PHP file-routed handlers are ported to FastAPI routing, with dynamic route patterns manually confirmed.",
+   "Generated output is scanned separately for credential-shaped strings, and any detected strings block acceptance.",
+   "Legacy classification follows the documented visual, filter, text, parsing, element, and attribute rules.",
+   "Visual mode temporarily removes an existing widget_text do_shortcode filter and restores it at its original priority."
+  ],
+  "gate_passed": false,
+  "levels": {
+   "verified": 7,
+   "refuted": 4
+  },
+  "unproven": [
+   "Both PHP file-routed handlers are ported to FastAPI routing, with dynamic route patterns manually confirmed.",
+   "Generated output is scanned separately for credential-shaped strings, and any detected strings block acceptance.",
+   "Legacy classification follows the documented visual, filter, text, parsing, element, and attribute rules.",
+   "Visual mode temporarily removes an existing widget_text do_shortcode filter and restores it at its original priority."
+  ],
+  "verified_gate_passed": false
+ }
+}

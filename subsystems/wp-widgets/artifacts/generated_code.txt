@@ -1,0 +1,5 @@
+Edited files:
+- pytest.ini (full content)
+
+Build: python -m compileall app
+Test: pytest

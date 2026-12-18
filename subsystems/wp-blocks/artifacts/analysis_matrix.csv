@@ -1,0 +1,8 @@
+Area,Item/File/End point/Interface,Replace or keep it,Comments
+Tech Stack,PHP (118),Replace,Detected from source. Build tools: None detected. Target: Python 3.11 + FastAPI + PostgreSQL
+Database,None detected,N/A,"No DB driver, DB call or schema file found."
+Dependencies,0 detected,Review,Top: none
+API Endpoints,8 route handlers,Port,Port to target framework routing. By framework — PHP (file-routed): 8.
+Endpoints (PHP (file-routed)),8 route handlers,Port,Lexical PHP (file-routed) pattern match — confirm dynamic routes by hand.
+Authentication,See source,Replace,Modernize auth layer. Target: 
+Files,869 files,'-,Total files walked; 118 code files parsed.

@@ -1,0 +1,1533 @@
+{
+ "job_id": "job-a506fcb2",
+ "nodes": [
+  {
+   "id": "J:R1",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R10",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R11",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R12",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R13",
+   "kind": "verdict",
+   "label": "judge: met",
+   "data": {
+    "met": true
+   }
+  },
+  {
+   "id": "J:R14",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R15",
+   "kind": "verdict",
+   "label": "judge: met",
+   "data": {
+    "met": true
+   }
+  },
+  {
+   "id": "J:R16",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R17",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R18",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R19",
+   "kind": "verdict",
+   "label": "judge: met",
+   "data": {
+    "met": true
+   }
+  },
+  {
+   "id": "J:R2",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R20",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R21",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R22",
+   "kind": "verdict",
+   "label": "judge: met",
+   "data": {
+    "met": true
+   }
+  },
+  {
+   "id": "J:R23",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R24",
+   "kind": "verdict",
+   "label": "judge: met",
+   "data": {
+    "met": true
+   }
+  },
+  {
+   "id": "J:R25",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R3",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R4",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R5",
+   "kind": "verdict",
+   "label": "judge: met",
+   "data": {
+    "met": true
+   }
+  },
+  {
+   "id": "J:R6",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R7",
+   "kind": "verdict",
+   "label": "judge: met",
+   "data": {
+    "met": true
+   }
+  },
+  {
+   "id": "J:R8",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "J:R9",
+   "kind": "verdict",
+   "label": "judge: not met",
+   "data": {
+    "met": false
+   }
+  },
+  {
+   "id": "R1",
+   "kind": "requirement",
+   "label": "When id is present, render the widget using its discovered sidebar and return; otherwise return empty output for a missing idBase or unavailable widget key or object.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R10",
+   "kind": "requirement",
+   "label": "Render each result's inner blocks in its post context without dynamic rendering or block-support wrappers, wrap results in post-class list items, and add the post-specific data key when enhanced pagination is enabled.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R11",
+   "kind": "requirement",
+   "label": "Restore post data and return rendered items inside a ul.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R12",
+   "kind": "requirement",
+   "label": "Return empty output for trimmed-empty content; otherwise select the query and page as specified, return empty output when posts exist, and wrap content with the link-color class when configured.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R13",
+   "kind": "requirement",
+   "label": "Derive the next-page key and default page, render the escaped configured or localized label, and apply hidden-label aria-label and arrow behavior as specified.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R14",
+   "kind": "requirement",
+   "label": "Use the global next link for inherited queries with the configured maximum capped at the global maximum; for custom queries emit a link only under the specified page conditions and restore post data.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R15",
+   "kind": "requirement",
+   "label": "When enhanced pagination is enabled, add navigation, prefetch, and watch directives to the matching next link.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R16",
+   "kind": "requirement",
+   "label": "Derive the numbered-pagination page key, default an empty page to 1, and cast supplied midSize to integer.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R17",
+   "kind": "requirement",
+   "label": "Paginate inherited queries globally or custom queries using a temporary global substitution, applying the specified query maximum cap.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R18",
+   "kind": "requirement",
+   "label": "For custom numbered pagination, use the page key, clamp the page to at least 1, add cst on non-first pages, preserve a non-empty global paged parameter, and restore post data and the original global query.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R19",
+   "kind": "requirement",
+   "label": "Return empty output when pagination generation is empty; enhanced pagination assigns missing page-number keys and click-navigation directives.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R2",
+   "kind": "requirement",
+   "label": "Render widget instance data only when both encoded data and hash are present and the decoded data's WordPress hash matches; otherwise use an empty instance or return empty output on mismatch.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R20",
+   "kind": "requirement",
+   "label": "Derive the previous-page key and default page, render the escaped configured or localized label, and apply hidden-label aria-label and arrow behavior as specified.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R21",
+   "kind": "requirement",
+   "label": "Use the global previous link for inherited queries; for custom queries cap the configured maximum and emit a link only under the specified page conditions, restoring post data.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R22",
+   "kind": "requirement",
+   "label": "When enhanced pagination is enabled, add navigation, prefetch, and watch directives to the matching previous link.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R23",
+   "kind": "requirement",
+   "label": "For inherited queries use the global query and clamp the page to at least 1; otherwise derive the query key, default and cast the page, and build a block query.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R24",
+   "kind": "requirement",
+   "label": "Compute range start as zero for no results or (page minus 1) times page size plus 1 otherwise, and compute range end as the lesser of start plus page size minus one and total found posts.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R25",
+   "kind": "requirement",
+   "label": "For range-display show a single index when start equals end and otherwise show start\u2013end and total; for total-results and unrecognized types show the localized singular or plural result count.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R3",
+   "kind": "requirement",
+   "label": "Render the widget with its registered ID and name, capture its output, and return it.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R4",
+   "kind": "requirement",
+   "label": "A preview does nothing without a non-empty query parameter or edit_theme_options capability, and permitted requests define IFRAME_REQUEST, render the registered block, and exit.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R5",
+   "kind": "requirement",
+   "label": "Build the current URL from request host and URI using HTTPS for SSL, pass it as redirect only when redirectToCurrent is truthy, and set the wrapper class according to login status.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R6",
+   "kind": "requirement",
+   "label": "Only for logged-out users with non-empty displayLoginAsForm, render a login form and has-login-form class; in block themes apply button classes to a matching submit input.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R7",
+   "kind": "requirement",
+   "label": "Prepare featured-image cache when an inner block is a featured-image block, a qualifying cover block, or recursively contains one.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R8",
+   "kind": "requirement",
+   "label": "Derive the page key from queryId or query-page, default an empty page parameter to 1, cast supplied values to integer, select and rewind or construct the query as specified, and return empty output when there are no posts.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "R9",
+   "kind": "requirement",
+   "label": "Apply the specified flex or grid classes, including configured columns, link color, sanitized grid columns, and responsive-grid class where applicable.",
+   "data": {
+    "source": "acceptance_criteria"
+   }
+  },
+  {
+   "id": "design:context",
+   "kind": "design",
+   "label": "context_template",
+   "data": {}
+  },
+  {
+   "id": "design:integration",
+   "kind": "design",
+   "label": "integration_config",
+   "data": {}
+  },
+  {
+   "id": "design:prd",
+   "kind": "design",
+   "label": "requirements_artifact",
+   "data": {}
+  },
+  {
+   "id": "file:app/__init__.py",
+   "kind": "file",
+   "label": "app/__init__.py",
+   "data": {}
+  },
+  {
+   "id": "file:app/database.py",
+   "kind": "file",
+   "label": "app/database.py",
+   "data": {}
+  },
+  {
+   "id": "file:app/main.py",
+   "kind": "file",
+   "label": "app/main.py",
+   "data": {}
+  },
+  {
+   "id": "file:app/models.py",
+   "kind": "file",
+   "label": "app/models.py",
+   "data": {}
+  },
+  {
+   "id": "file:app/rendering.py",
+   "kind": "file",
+   "label": "app/rendering.py",
+   "data": {}
+  },
+  {
+   "id": "file:pytest.ini",
+   "kind": "file",
+   "label": "pytest.ini",
+   "data": {}
+  },
+  {
+   "id": "file:requirements.txt",
+   "kind": "file",
+   "label": "requirements.txt",
+   "data": {}
+  },
+  {
+   "id": "issue::jwt-authentication-and-rbac",
+   "kind": "issue",
+   "label": "Implement JWT Bearer authentication and role-based access control",
+   "data": {
+    "name": "jwt-authentication-and-rbac",
+    "title": "Implement JWT Bearer authentication and role-based access control",
+    "description": "",
+    "acceptance_criteria": [
+     "Protected operations reject requests with missing or invalid JWT Bearer tokens.",
+     "Authentication uses PyJWT and passlib and applies role- or capability-based authorization.",
+     "Widget preview authorization checks the edit_theme_options capability.",
+     "Credentials and bearer tokens are not logged."
+    ],
+    "depends_on": [
+     "python-fastapi-postgresql-foundation"
+    ],
+    "provides": [],
+    "files_to_create": [],
+    "files_to_modify": [],
+    "focus_paths": [
+     "See source"
+    ],
+    "needs_deeper_qa": true,
+    "risk_rationale": "Authentication and authorization are security-sensitive and externally visible.",
+    "status": "passed",
+    "level": 1,
+    "build_attempts": 2,
+    "build_status": "passed"
+   }
+  },
+  {
+   "id": "issue::legacy-block-rendering-boundary",
+   "kind": "issue",
+   "label": "Preserve supplied widget, login, and query-block rendering behavior",
+   "data": {
+    "name": "legacy-block-rendering-boundary",
+    "title": "Preserve supplied widget, login, and query-block rendering behavior",
+    "description": "",
+    "acceptance_criteria": [
+     "Widget selection, instance hash validation, output capture, and preview authorization follow the supplied rendering rules.",
+     "Login/logout rendering preserves URL, redirect, wrapper-state, and login-form behavior.",
+     "Post-template, query-no-results, pagination, and query-total rendering preserve the supplied query, layout, accessibility, and output rules.",
+     "Block-rendering behavior does not create REST endpoints unless explicitly included in the finalized route contract."
+    ],
+    "depends_on": [
+     "python-fastapi-postgresql-foundation",
+     "jwt-authentication-and-rbac"
+    ],
+    "provides": [],
+    "files_to_create": [],
+    "files_to_modify": [],
+    "focus_paths": [
+     "PHP (118)"
+    ],
+    "needs_deeper_qa": true,
+    "risk_rationale": "Rendering is externally visible, and widget preview includes an authorization boundary.",
+    "status": "passed",
+    "level": 2,
+    "build_attempts": 1,
+    "build_status": "passed"
+   }
+  },
+  {
+   "id": "issue::python-fastapi-postgresql-foundation",
+   "kind": "issue",
+   "label": "Replace the PHP stack with a Python, FastAPI, and PostgreSQL foundation",
+   "data": {
+    "name": "python-fastapi-postgresql-foundation",
+    "title": "Replace the PHP stack with a Python, FastAPI, and PostgreSQL foundation",
+    "description": "",
+    "acceptance_criteria": [
+     "The target service runs on Python 3.11 and FastAPI, with PostgreSQL access through SQLAlchemy and psycopg or asyncpg.",
+     "GET /health returns a successful response when the service is available.",
+     "The repository builds and its tests pass after the PHP stack and code that depends on it are replaced or removed."
+    ],
+    "depends_on": [],
+    "provides": [],
+    "files_to_create": [],
+    "files_to_modify": [],
+    "focus_paths": [
+     "PHP (118)",
+     "Database"
+    ],
+    "needs_deeper_qa": true,
+    "risk_rationale": "This replaces the application stack and establishes an externally visible health route and persistence foundation.",
+    "status": "passed",
+    "level": 0,
+    "build_attempts": 1,
+    "build_status": "passed"
+   }
+  },
+  {
+   "id": "issue::wordpress-resource-api",
+   "kind": "issue",
+   "label": "Implement PostgreSQL-backed WordPress-compatible resource routes",
+   "data": {
+    "name": "wordpress-resource-api",
+    "title": "Implement PostgreSQL-backed WordPress-compatible resource routes",
+    "description": "",
+    "acceptance_criteria": [
+     "The service exposes WordPress-compatible route families under /wp-json/wp/v2/ for posts, pages, users, comments, categories, tags, media, widgets, and options.",
+     "The nine specified entities have PostgreSQL-backed persisted representations with stable primary identifiers.",
+     "Request input is validated at API boundaries, database access uses parameterized queries, and errors do not cause data loss.",
+     "No routes or contracts are inferred from the aggregate count of eight legacy handlers."
+    ],
+    "depends_on": [
+     "python-fastapi-postgresql-foundation",
+     "jwt-authentication-and-rbac"
+    ],
+    "provides": [],
+    "files_to_create": [],
+    "files_to_modify": [],
+    "focus_paths": [
+     "8 route handlers",
+     "Database"
+    ],
+    "needs_deeper_qa": true,
+    "risk_rationale": "This adds externally visible API behavior and PostgreSQL persistence, including user and media resources.",
+    "status": "passed",
+    "level": 2,
+    "build_attempts": 2,
+    "build_status": "passed"
+   }
+  },
+  {
+   "id": "qa:1",
+   "kind": "qa_run",
+   "label": "qa: error",
+   "data": {
+    "status": "error"
+   }
+  },
+  {
+   "id": "review:1",
+   "kind": "review_finding",
+   "label": "review: error",
+   "data": {
+    "status": "error"
+   }
+  },
+  {
+   "id": "test:tests/test_health.py",
+   "kind": "test",
+   "label": "tests/test_health.py",
+   "data": {}
+  },
+  {
+   "id": "test:tests/test_resource_routes.py",
+   "kind": "test",
+   "label": "tests/test_resource_routes.py",
+   "data": {}
+  }
+ ],
+ "edges": [
+  {
+   "src": "R1",
+   "dst": "J:R1",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 render_widget accepts a pre-supplied sidebar but does not discover it, and no widget-key/object lookup is shown."
+  },
+  {
+   "src": "R1",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: present, widget"
+  },
+  {
+   "src": "R1",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: present, render, widget, discovered, sidebar, return"
+  },
+  {
+   "src": "R1",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: widget, return, empty"
+  },
+  {
+   "src": "R1",
+   "dst": "file:app/rendering.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: render, widget, sidebar, return"
+  },
+  {
+   "src": "R1",
+   "dst": "test:tests/test_health.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: present, widget, return"
+  },
+  {
+   "src": "R10",
+   "dst": "J:R10",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 list-item wrapping and enhanced data-wp-key are shown, but the evidence does not demonstrate rendering without dynamic rendering or block-support wrappers."
+  },
+  {
+   "src": "R10",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: result, blocks, context, without"
+  },
+  {
+   "src": "R10",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: render, result, inner, blocks, context, without"
+  },
+  {
+   "src": "R10",
+   "dst": "file:app/rendering.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: render, result, inner, blocks, rendering"
+  },
+  {
+   "src": "R11",
+   "dst": "J:R11",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 post_template returns a <ul> but contains no post-data restoration mechanism."
+  },
+  {
+   "src": "R11",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: return, inside"
+  },
+  {
+   "src": "R11",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: restore, return, rendered, items, inside"
+  },
+  {
+   "src": "R11",
+   "dst": "file:app/rendering.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: return, items"
+  },
+  {
+   "src": "R12",
+   "dst": "J:R12",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 no_results checks content and has_posts, but does not select a query or derive/use the page."
+  },
+  {
+   "src": "R12",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: empty, query"
+  },
+  {
+   "src": "R12",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: return, empty, output, trimmed, content, otherwise"
+  },
+  {
+   "src": "R12",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: return, empty, content, select"
+  },
+  {
+   "src": "R12",
+   "dst": "file:app/rendering.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: return, output, content, query"
+  },
+  {
+   "src": "R13",
+   "dst": "J:R13",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "met \u2014 page_key, page_number, and pagination_label implement query-key derivation, default page 1, HTML escaping, hidden-label aria-label, and arrow handling."
+  },
+  {
+   "src": "R13",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: derive, render"
+  },
+  {
+   "src": "R13",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: derive, default, render, escaped, configured, localized"
+  },
+  {
+   "src": "R13",
+   "dst": "file:app/rendering.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: default, render, label"
+  },
+  {
+   "src": "R14",
+   "dst": "J:R14",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 next_link uses global_maximum directly instead of capping the configured maximum with it, and provides no custom-query page-condition or post-data restoration behavior."
+  },
+  {
+   "src": "R14",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: global, inherited, queries, configured, maximum, custom"
+  },
+  {
+   "src": "R14",
+   "dst": "file:app/rendering.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: global, inherited, maximum"
+  },
+  {
+   "src": "R15",
+   "dst": "J:R15",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "met \u2014 pagination_link adds click navigation, mouseenter prefetch, and watch directives when enhanced=True; next_link passes that flag through."
+  },
+  {
+   "src": "R15",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: enhanced, pagination, enabled, navigation, prefetch, watch"
+  },
+  {
+   "src": "R15",
+   "dst": "file:app/rendering.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: enhanced, pagination, prefetch, watch, directives"
+  },
+  {
+   "src": "R16",
+   "dst": "J:R16",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 page_key and page_number provide key derivation and empty-page defaulting, but no supplied midSize handling is shown."
+  },
+  {
+   "src": "R16",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: pagination, supplied, integer"
+  },
+  {
+   "src": "R16",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: derive, numbered, pagination, default, empty, supplied"
+  },
+  {
+   "src": "R16",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: default, empty"
+  },
+  {
+   "src": "R16",
+   "dst": "file:app/models.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: default, integer"
+  },
+  {
+   "src": "R16",
+   "dst": "file:app/rendering.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: numbered, pagination, default, supplied"
+  },
+  {
+   "src": "R17",
+   "dst": "J:R17",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 no inherited/custom query pagination or temporary global substitution is shown."
+  },
+  {
+   "src": "R17",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: paginate, inherited, queries, custom, global"
+  },
+  {
+   "src": "R17",
+   "dst": "file:app/rendering.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: inherited, global"
+  },
+  {
+   "src": "R18",
+   "dst": "J:R18",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 numbered_pagination clamps the page and adds cst on later pages, but does not show preserving a global paged parameter or restoring post data and the original query."
+  },
+  {
+   "src": "R18",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: pagination, pages"
+  },
+  {
+   "src": "R18",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: custom, numbered, pagination, clamp, least, first"
+  },
+  {
+   "src": "R18",
+   "dst": "file:app/rendering.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: numbered, pagination"
+  },
+  {
+   "src": "R19",
+   "dst": "J:R19",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "met \u2014 numbered_pagination returns \"\" when total <= 1 and adds data-wp-key and click-navigation directives when enhanced."
+  },
+  {
+   "src": "R19",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: pagination, missing"
+  },
+  {
+   "src": "R19",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: return, empty, output, pagination, generation, enhanced"
+  },
+  {
+   "src": "R19",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: return, empty"
+  },
+  {
+   "src": "R19",
+   "dst": "file:app/rendering.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: return, output, pagination, enhanced"
+  },
+  {
+   "src": "R19",
+   "dst": "test:tests/test_health.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: return, missing"
+  },
+  {
+   "src": "R2",
+   "dst": "J:R2",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 the implementation passes raw decoded bytes as instance and computes a plain MD5 over decoded.decode(\"latin1\") + hash_key, without demonstrating WordPress hash semantics or instance decoding."
+  },
+  {
+   "src": "R2",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: widget, present"
+  },
+  {
+   "src": "R2",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: render, widget, instance, encoded, present, decoded"
+  },
+  {
+   "src": "R2",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: widget, instance, wordpress"
+  },
+  {
+   "src": "R2",
+   "dst": "file:app/models.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: present, wordpress"
+  },
+  {
+   "src": "R2",
+   "dst": "file:app/rendering.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: render, widget, instance, encoded, decoded, wordpress"
+  },
+  {
+   "src": "R2",
+   "dst": "test:tests/test_health.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: widget, present, wordpress"
+  },
+  {
+   "src": "R20",
+   "dst": "J:R20",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 page_key and page_number derive the key and default, but previous_link does not use them; configured labels are escaped, while the default \"Previous Page\" is not escaped."
+  },
+  {
+   "src": "R20",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: derive, previous, render"
+  },
+  {
+   "src": "R20",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: derive, previous, default, render, escaped, configured"
+  },
+  {
+   "src": "R20",
+   "dst": "file:app/rendering.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: previous, default, render, label"
+  },
+  {
+   "src": "R21",
+   "dst": "J:R21",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 previous_link ignores inherited global-query behavior and does not cap a configured maximum or restore post data."
+  },
+  {
+   "src": "R21",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: previous, configured"
+  },
+  {
+   "src": "R21",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: global, previous, inherited, queries, custom, configured"
+  },
+  {
+   "src": "R21",
+   "dst": "file:app/rendering.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: global, previous, inherited, maximum"
+  },
+  {
+   "src": "R22",
+   "dst": "J:R22",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "met \u2014 previous_link passes enhanced and previous=True to pagination_link, which adds all three directives."
+  },
+  {
+   "src": "R22",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: enhanced, pagination, enabled, navigation, prefetch, watch"
+  },
+  {
+   "src": "R22",
+   "dst": "file:app/rendering.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: enhanced, pagination, prefetch, watch, directives"
+  },
+  {
+   "src": "R23",
+   "dst": "J:R23",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 query_total clamps its page, but the shown code does not implement inherited global-query selection or custom block-query construction."
+  },
+  {
+   "src": "R23",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: query, derive"
+  },
+  {
+   "src": "R23",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: inherited, queries, global, query, clamp, least"
+  },
+  {
+   "src": "R23",
+   "dst": "file:app/rendering.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: inherited, global, query"
+  },
+  {
+   "src": "R24",
+   "dst": "J:R24",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "met \u2014 query_total computes start and end using the specified formulas."
+  },
+  {
+   "src": "R24",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: results, otherwise"
+  },
+  {
+   "src": "R24",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: range, start, results, otherwise, lesser"
+  },
+  {
+   "src": "R24",
+   "dst": "file:app/rendering.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: range, start, results"
+  },
+  {
+   "src": "R25",
+   "dst": "J:R25",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 range display uses a single index when equal, but the result count uses hard-coded English strings rather than localized singular or plural counts."
+  },
+  {
+   "src": "R25",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: display, total"
+  },
+  {
+   "src": "R25",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: range, display, single, index, start, equals"
+  },
+  {
+   "src": "R25",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: index, start"
+  },
+  {
+   "src": "R25",
+   "dst": "file:app/rendering.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: range, display, start, total"
+  },
+  {
+   "src": "R3",
+   "dst": "J:R3",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 render_widget directly invokes widget(widget_id, sidebar, instance or {}) and returns it; it does not demonstrate rendering with the registered ID and name or output capture."
+  },
+  {
+   "src": "R3",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: render, widget, registered"
+  },
+  {
+   "src": "R3",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: render, widget, registered, capture, output, return"
+  },
+  {
+   "src": "R3",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: widget, return"
+  },
+  {
+   "src": "R3",
+   "dst": "file:app/rendering.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: render, widget, output, return"
+  },
+  {
+   "src": "R3",
+   "dst": "test:tests/test_health.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: widget, registered, return"
+  },
+  {
+   "src": "R4",
+   "dst": "J:R4",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 preview_widget only checks parameter and can_edit and returns renderer(parameter); it does not define IFRAME_REQUEST, render the registered block, or exit."
+  },
+  {
+   "src": "R4",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: without, query, parameter, options"
+  },
+  {
+   "src": "R4",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: preview, nothing, without, empty, query, parameter"
+  },
+  {
+   "src": "R4",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: empty, options"
+  },
+  {
+   "src": "R4",
+   "dst": "file:app/rendering.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: preview, query, parameter, theme"
+  },
+  {
+   "src": "R4",
+   "dst": "test:tests/test_health.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: theme, options"
+  },
+  {
+   "src": "R4",
+   "dst": "test:tests/test_resource_routes.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: without, parameter"
+  },
+  {
+   "src": "R5",
+   "dst": "J:R5",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "met \u2014 loginout constructs https or http from host, uri, and ssl; conditionally returns the URL redirect; and sets logged-in or logged-out."
+  },
+  {
+   "src": "R5",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: current, request"
+  },
+  {
+   "src": "R5",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: build, current, request, https, redirect, redirecttocurrent"
+  },
+  {
+   "src": "R5",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: current, request"
+  },
+  {
+   "src": "R5",
+   "dst": "file:app/rendering.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: current, https, redirect"
+  },
+  {
+   "src": "R6",
+   "dst": "J:R6",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 The form and has-login-form are conditional on logged-out state and display_login_as_form, but block-theme handling unconditionally adds only class=\"wp-element-button\" to the generated submit input and does not demonstrate matching the specified type and name or applying configured button classes."
+  },
+  {
+   "src": "R6",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: users, login, class, block"
+  },
+  {
+   "src": "R6",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: logged, users, empty, displayloginasform, render, login"
+  },
+  {
+   "src": "R6",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: users, empty, class"
+  },
+  {
+   "src": "R6",
+   "dst": "file:app/models.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: users, class"
+  },
+  {
+   "src": "R6",
+   "dst": "file:app/rendering.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: logged, render, login, class, block"
+  },
+  {
+   "src": "R7",
+   "dst": "J:R7",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "met \u2014 needs_featured_image_cache detects core/post-featured-image, qualifying core/cover blocks with useFeaturedImage, and recursively checks innerBlocks."
+  },
+  {
+   "src": "R7",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: block, cover"
+  },
+  {
+   "src": "R7",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: prepare, featured, image, cache, inner, block"
+  },
+  {
+   "src": "R7",
+   "dst": "file:app/rendering.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: featured, image, cache, inner, block, cover"
+  },
+  {
+   "src": "R8",
+   "dst": "J:R8",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 page_key and page_number are implemented, but no query selection, rewind, query construction, or no-post query handling is shown."
+  },
+  {
+   "src": "R8",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: query, parameter, supplied"
+  },
+  {
+   "src": "R8",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: derive, queryid, query, default, empty, parameter"
+  },
+  {
+   "src": "R8",
+   "dst": "file:app/main.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: default, empty"
+  },
+  {
+   "src": "R8",
+   "dst": "file:app/rendering.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: query, default, parameter, supplied"
+  },
+  {
+   "src": "R8",
+   "dst": "test:tests/test_resource_routes.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: parameter, values"
+  },
+  {
+   "src": "R9",
+   "dst": "J:R9",
+   "kind": "judged",
+   "confidence": "judge",
+   "evidence": "not met \u2014 flex, columns, link color, and sanitization are shown, but minimum column width adds are-vertically-aligned-center instead of the required responsive-grid class."
+  },
+  {
+   "src": "R9",
+   "dst": "design:integration",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: specified, columns"
+  },
+  {
+   "src": "R9",
+   "dst": "design:prd",
+   "kind": "refines",
+   "confidence": "lexical",
+   "evidence": "terms: apply, specified, classes, configured, columns, color"
+  },
+  {
+   "src": "R9",
+   "dst": "file:app/rendering.py",
+   "kind": "implemented_by",
+   "confidence": "lexical",
+   "evidence": "terms: classes, columns, color"
+  },
+  {
+   "src": "R9",
+   "dst": "test:tests/test_health.py",
+   "kind": "tested_by",
+   "confidence": "lexical",
+   "evidence": "terms: specified, columns"
+  },
+  {
+   "src": "issue::jwt-authentication-and-rbac",
+   "dst": "issue::legacy-block-rendering-boundary",
+   "kind": "depends_on",
+   "confidence": "declared",
+   "evidence": ""
+  },
+  {
+   "src": "issue::jwt-authentication-and-rbac",
+   "dst": "issue::wordpress-resource-api",
+   "kind": "depends_on",
+   "confidence": "declared",
+   "evidence": ""
+  },
+  {
+   "src": "issue::python-fastapi-postgresql-foundation",
+   "dst": "issue::jwt-authentication-and-rbac",
+   "kind": "depends_on",
+   "confidence": "declared",
+   "evidence": ""
+  },
+  {
+   "src": "issue::python-fastapi-postgresql-foundation",
+   "dst": "issue::legacy-block-rendering-boundary",
+   "kind": "depends_on",
+   "confidence": "declared",
+   "evidence": ""
+  },
+  {
+   "src": "issue::python-fastapi-postgresql-foundation",
+   "dst": "issue::wordpress-resource-api",
+   "kind": "depends_on",
+   "confidence": "declared",
+   "evidence": ""
+  }
+ ],
+ "summary": {
+  "nodes": 68,
+  "edges": 123,
+  "requirements": 25,
+  "covered": 7,
+  "uncovered": [
+   "When id is present, render the widget using its discovered sidebar and return; otherwise return empty output for a missing idBase or unavailable widget key or o",
+   "Render each result's inner blocks in its post context without dynamic rendering or block-support wrappers, wrap results in post-class list items, and add the po",
+   "Restore post data and return rendered items inside a ul.",
+   "Return empty output for trimmed-empty content; otherwise select the query and page as specified, return empty output when posts exist, and wrap content with the",
+   "Use the global next link for inherited queries with the configured maximum capped at the global maximum; for custom queries emit a link only under the specified",
+   "Derive the numbered-pagination page key, default an empty page to 1, and cast supplied midSize to integer.",
+   "Paginate inherited queries globally or custom queries using a temporary global substitution, applying the specified query maximum cap.",
+   "For custom numbered pagination, use the page key, clamp the page to at least 1, add cst on non-first pages, preserve a non-empty global paged parameter, and res",
+   "Render widget instance data only when both encoded data and hash are present and the decoded data's WordPress hash matches; otherwise use an empty instance or r",
+   "Derive the previous-page key and default page, render the escaped configured or localized label, and apply hidden-label aria-label and arrow behavior as specifi",
+   "Use the global previous link for inherited queries; for custom queries cap the configured maximum and emit a link only under the specified page conditions, rest",
+   "For inherited queries use the global query and clamp the page to at least 1; otherwise derive the query key, default and cast the page, and build a block query.",
+   "For range-display show a single index when start equals end and otherwise show start\u2013end and total; for total-results and unrecognized types show the localized ",
+   "Render the widget with its registered ID and name, capture its output, and return it.",
+   "A preview does nothing without a non-empty query parameter or edit_theme_options capability, and permitted requests define IFRAME_REQUEST, render the registered",
+   "Only for logged-out users with non-empty displayLoginAsForm, render a login form and has-login-form class; in block themes apply button classes to a matching su",
+   "Derive the page key from queryId or query-page, default an empty page parameter to 1, cast supplied values to integer, select and rewind or construct the query ",
+   "Apply the specified flex or grid classes, including configured columns, link color, sanitized grid columns, and responsive-grid class where applicable."
+  ],
+  "gate_passed": false,
+  "levels": {
+   "refuted": 18,
+   "judged": 7
+  },
+  "unproven": [
+   "When id is present, render the widget using its discovered sidebar and return; otherwise return empty output for a missing idBase or unavailable widget key or o",
+   "Render each result's inner blocks in its post context without dynamic rendering or block-support wrappers, wrap results in post-class list items, and add the po",
+   "Restore post data and return rendered items inside a ul.",
+   "Return empty output for trimmed-empty content; otherwise select the query and page as specified, return empty output when posts exist, and wrap content with the",
+   "Use the global next link for inherited queries with the configured maximum capped at the global maximum; for custom queries emit a link only under the specified",
+   "Derive the numbered-pagination page key, default an empty page to 1, and cast supplied midSize to integer.",
+   "Paginate inherited queries globally or custom queries using a temporary global substitution, applying the specified query maximum cap.",
+   "For custom numbered pagination, use the page key, clamp the page to at least 1, add cst on non-first pages, preserve a non-empty global paged parameter, and res",
+   "Render widget instance data only when both encoded data and hash are present and the decoded data's WordPress hash matches; otherwise use an empty instance or r",
+   "Derive the previous-page key and default page, render the escaped configured or localized label, and apply hidden-label aria-label and arrow behavior as specifi",
+   "Use the global previous link for inherited queries; for custom queries cap the configured maximum and emit a link only under the specified page conditions, rest",
+   "For inherited queries use the global query and clamp the page to at least 1; otherwise derive the query key, default and cast the page, and build a block query.",
+   "For range-display show a single index when start equals end and otherwise show start\u2013end and total; for total-results and unrecognized types show the localized ",
+   "Render the widget with its registered ID and name, capture its output, and return it.",
+   "A preview does nothing without a non-empty query parameter or edit_theme_options capability, and permitted requests define IFRAME_REQUEST, render the registered",
+   "Only for logged-out users with non-empty displayLoginAsForm, render a login form and has-login-form class; in block themes apply button classes to a matching su",
+   "Derive the page key from queryId or query-page, default an empty page parameter to 1, cast supplied values to integer, select and rewind or construct the query ",
+   "Apply the specified flex or grid classes, including configured columns, link color, sanitized grid columns, and responsive-grid class where applicable."
+  ],
+  "verified_gate_passed": false
+ }
+}

@@ -1,3 +1,4 @@
+from datetime import datetime, timedelta, timezone
 from typing import Any
 import secrets
 
@@ -20,6 +21,8 @@ bearer = HTTPBearer(auto_error=False)
 JWT_SIGNING_KEY = secrets.token_urlsafe(32)
 JWT_ALGORITHM = "HS256"
 RESOURCE_KINDS = ("posts", "pages", "users", "comments", "categories", "tags", "media", "widgets", "options")
+ADMIN_ONLY_KINDS = {"users", "options"}
+TOKEN_LIFETIME = timedelta(minutes=30)
 
 
 class ResourceInput(BaseModel):
@@ -63,8 +66,9 @@ def verify_password(password: str, password_hash: str) -> bool:
 def create_access_token(subject: str, role: str, capabilities: list[str] | None = None) -> str:
     if not subject or not role:
         raise ValueError("Subject and role are required")
+    now = datetime.now(timezone.utc)
     return jwt.encode(
-        {"sub": subject, "role": role, "capabilities": capabilities or []},
+        {"sub": subject, "role": role, "capabilities": capabilities or [], "iat": now, "exp": now + TOKEN_LIFETIME},
         JWT_SIGNING_KEY,
         algorithm=JWT_ALGORITHM,
     )
@@ -122,6 +126,20 @@ def health():
     return {"status": "ok"}
 
 
+def optional_claims(credentials: HTTPAuthorizationCredentials | None = Depends(bearer)) -> dict[str, Any] | None:
+    if credentials is None:
+        return None
+    return current_claims(credentials)
+
+
+def require_kind_permission(kind: str, claims: dict[str, Any] | None) -> None:
+    if kind in ADMIN_ONLY_KINDS:
+        if claims is None:
+            raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Bearer token required", headers={"WWW-Authenticate": "Bearer"})
+        if claims.get("role") != "administrator":
+            raise HTTPException(status_code=403, detail="Administrator role required")
+
+
 @app.get("/wp-json/wp/v2/posts")
 @app.get("/wp-json/wp/v2/pages")
 @app.get("/wp-json/wp/v2/users")
@@ -131,10 +149,11 @@ def health():
 @app.get("/wp-json/wp/v2/media")
 @app.get("/wp-json/wp/v2/widgets")
 @app.get("/wp-json/wp/v2/options")
-def list_resources(request: Request, kind: str = "", db: Session = Depends(get_db)):
+def list_resources(request: Request, kind: str = "", claims: dict[str, Any] | None = Depends(optional_claims), db: Session = Depends(get_db)):
     kind = route_kind(request, kind)
     if kind not in RESOURCE_KINDS:
         raise HTTPException(status_code=404, detail="Unknown resource")
+    require_kind_permission(kind, claims)
     rows = db.scalars(select(Resource).where(Resource.kind == kind).order_by(Resource.id)).all()
     return [row.data for row in rows]
 
@@ -148,10 +167,11 @@ def list_resources(request: Request, kind: str = "", db: Session = Depends(get_d
 @app.get("/wp-json/wp/v2/media/{resource_id}")
 @app.get("/wp-json/wp/v2/widgets/{resource_id}")
 @app.get("/wp-json/wp/v2/options/{resource_id}")
-def get_resource(request: Request, resource_id: str, kind: str = "", db: Session = Depends(get_db)):
+def get_resource(request: Request, resource_id: str, kind: str = "", claims: dict[str, Any] | None = Depends(optional_claims), db: Session = Depends(get_db)):
     kind = route_kind(request, kind)
     if kind not in RESOURCE_KINDS:
         raise HTTPException(status_code=404, detail="Unknown resource")
+    require_kind_permission(kind, claims)
     row = find_resource(db, kind, resource_id)
     if row is None:
         raise HTTPException(status_code=404, detail="Resource not found")
@@ -167,10 +187,11 @@ def get_resource(request: Request, resource_id: str, kind: str = "", db: Session
 @app.post("/wp-json/wp/v2/media", status_code=201)
 @app.post("/wp-json/wp/v2/widgets", status_code=201)
 @app.post("/wp-json/wp/v2/options", status_code=201)
-def create_resource(request: Request, payload: ResourceInput, kind: str = "", _: dict = Depends(require_editor), db: Session = Depends(get_db)):
+def create_resource(request: Request, payload: ResourceInput, kind: str = "", claims: dict = Depends(require_editor), db: Session = Depends(get_db)):
     kind = route_kind(request, kind)
     if kind not in RESOURCE_KINDS:
         raise HTTPException(status_code=404, detail="Unknown resource")
+    require_kind_permission(kind, claims)
     data = payload.model_dump()
     resource_id = str(data.pop("id", None) or "")
     resource_id = validate_resource_id(resource_id)
@@ -193,10 +214,11 @@ def create_resource(request: Request, payload: ResourceInput, kind: str = "", _:
 @app.put("/wp-json/wp/v2/media/{resource_id}")
 @app.put("/wp-json/wp/v2/widgets/{resource_id}")
 @app.put("/wp-json/wp/v2/options/{resource_id}")
-def replace_resource(request: Request, resource_id: str, payload: ResourceInput, kind: str = "", _: dict = Depends(require_editor), db: Session = Depends(get_db)):
+def replace_resource(request: Request, resource_id: str, payload: ResourceInput, kind: str = "", claims: dict = Depends(require_editor), db: Session = Depends(get_db)):
     kind = route_kind(request, kind)
     if kind not in RESOURCE_KINDS:
         raise HTTPException(status_code=404, detail="Unknown resource")
+    require_kind_permission(kind, claims)
     row = find_resource(db, kind, resource_id)
     if row is None:
         raise HTTPException(status_code=404, detail="Resource not found")
@@ -216,10 +238,11 @@ def replace_resource(request: Request, resource_id: str, payload: ResourceInput,
 @app.delete("/wp-json/wp/v2/media/{resource_id}", status_code=204)
 @app.delete("/wp-json/wp/v2/widgets/{resource_id}", status_code=204)
 @app.delete("/wp-json/wp/v2/options/{resource_id}", status_code=204)
-def delete_resource(request: Request, resource_id: str, kind: str = "", _: dict = Depends(require_editor), db: Session = Depends(get_db)):
+def delete_resource(request: Request, resource_id: str, kind: str = "", claims: dict = Depends(require_editor), db: Session = Depends(get_db)):
     kind = route_kind(request, kind)
     if kind not in RESOURCE_KINDS:
         raise HTTPException(status_code=404, detail="Unknown resource")
+    require_kind_permission(kind, claims)
     row = find_resource(db, kind, resource_id)
     if row is None:
         raise HTTPException(status_code=404, detail="Resource not found")
